@@ -5,8 +5,8 @@ export default defineConfig({
   site: 'https://www.geriatriciansguide.com',
   integrations: [
     sitemap({
-      /* Keep the noindex thank-you pages out of the sitemap. */
-      filter: (page) => !/\/thanks\/?$/.test(page),
+      /* Keep the noindex thank-you and order-complete pages out of the sitemap. */
+      filter: (page) => !/\/(thanks|order-complete)\/?$/.test(page),
       /* Canonical form has no trailing slash (home stays "/"). */
       serialize: (item) => {
         const u = new URL(item.url);

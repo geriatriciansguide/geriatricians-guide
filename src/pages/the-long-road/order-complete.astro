@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Order Complete · The Geriatrician's Guide";
+const description = "Your copy of The Long Road is on its way to your inbox.";
+---
+<BaseLayout title={title} description={description} noindex={true}>
+  <div class="wrap section tk" data-screen-label="Order complete">
+
+    <p class="eyebrow">Order Complete</p>
+    <h1>Thank you. The Long Road is on its way.</h1>
+    <div class="tk__rule"></div>
+
+    <p class="tk__body">Your download links for the book and the printable tools that come with it are in an email from <strong>dr.genualdi@geriatriciansguide.com</strong>. It usually arrives within a few minutes. Keep that email: the links work whenever you need to download again.</p>
+
+    <div class="tk__spam">
+      <p>Don&rsquo;t see it in a few minutes? Check your spam or promotions folder, and add the address to your contacts. Still nothing after an hour? Write to <a href="mailto:dr.genualdi@geriatriciansguide.com">dr.genualdi@geriatriciansguide.com</a> with the email address you used at checkout, and I&rsquo;ll send the links directly.</p>
+    </div>
+
+    <p class="tk__label">About your receipt</p>
+    <p class="tk__note">Your payment receipt arrives in a separate email from Link, the checkout service that processes our payments through Stripe. On your card statement, the charge appears as <strong>LINK.COM*</strong> followed by our name.</p>
+
+    <p class="tk__label">Where to start</p>
+    <p class="tk__note">The book is written to be read out of order. Every chapter opens with what it answers and who it&rsquo;s for, so start with the part that matches where you are right now. If you&rsquo;re still deciding whether a move is needed at all, the free <a href="/is-it-time">Is It Time? assessment</a> takes about ten minutes.</p>
+
+    <!-- Dev note: this page is unlisted (noindex, no nav link, kept out of the sitemap in
+         astro.config.mjs). It is the Stripe Payment Link's after-payment redirect. It holds no
+         files: the book and kit PDFs are delivered by the Kit purchase automation email, so
+         nothing paid is exposed by visiting this URL. -->
+
+  </div>
+</BaseLayout>
+
+<style>
+  .tk { max-width: 800px; }
+  .tk .eyebrow { font-size: 12.5px; letter-spacing: 0.18em; }
+  .tk h1 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(38px, 6.5vw, 56px); line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin-top: 14px; }
+  .tk__rule { width: 96px; height: var(--rule-terra); background: var(--terra); margin: 26px 0 0; }
+  .tk__body { font-family: var(--font-sans); font-weight: 400; font-size: 17px; color: var(--ink); line-height: 1.8; margin-top: 18px; text-wrap: pretty; }
+  .tk__spam { background: var(--midnight-tint); border-left: 2px solid var(--faint); border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin-top: 32px; }
+  .tk__spam p { font-family: var(--font-sans); font-weight: 400; font-size: 15px; color: var(--ink); line-height: 1.7; margin: 0; }
+  .tk__spam a, .tk__note a { color: inherit; text-decoration: underline; text-decoration-color: var(--terra); text-underline-offset: 2px; }
+  .tk__label { font-family: var(--font-sans); font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; font-size: 13px; color: var(--terra); display: flex; align-items: center; gap: 16px; margin: 44px 0 14px; }
+  .tk__label::after { content: ""; flex: 1; height: 1px; background: var(--hairline); }
+  .tk__note { font-family: var(--font-sans); font-weight: 400; font-size: 16px; color: var(--ink); line-height: 1.75; margin: 0; text-wrap: pretty; }
+</style>

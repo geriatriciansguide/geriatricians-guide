@@ -1,4 +1,5 @@
 ---
+import { CHECKOUT_URL } from '../data/checkout';
 import BaseLayout from '../layouts/BaseLayout.astro';
 const title = "The Long Road — The Geriatrician's Guide";
 const description = "A guide to senior living decisions written by a Stanford-trained geriatrician. One book for all stages.";
@@ -13,7 +14,7 @@ const description = "A guide to senior living decisions written by a Stanford-tr
         <p class="product-hero__sub">The guidance a geriatrician gives when no one&rsquo;s paying him to steer you &mdash; from the first worrying signs through touring, memory care, and hospice. What to ask, what each choice really costs, and how to decide with confidence instead of guilt.</p>
         <div class="buy-box">
           <p class="product-hero__price">$97 <span class="product-hero__price-note">one-time payment</span></p>
-          <a class="btn btn--accent" href="https://geriatriciansguide.lemonsqueezy.com/checkout/buy/4c504e54-2b51-48a7-9fd5-b96570ded12d">Buy Now
+          <a class="btn btn--accent" href={CHECKOUT_URL}>Buy Now
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <div class="buy-terms">
