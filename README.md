@@ -86,7 +86,7 @@ automatically by `BlogPostLayout.astro` — you no longer hand-write `<p class="
 Search the codebase for these comments:
 - `<!-- KIT (CONVERTKIT) CREATOR-PIPELINE EMBED CODE HERE -->` — `src/pages/tour-kit.astro`,
   `src/pages/starting-the-conversation.astro`, `src/scripts/is-it-time.js`
-- `<!-- LEMON SQUEEZY PRODUCT URL HERE -->` — `src/pages/the-long-road.astro` (the buy button `href`)
+- Stripe payment link for The Long Road — the buy button `href` in `src/pages/the-long-road.astro` and the Get Instant Access button in `src/pages/the-long-road/thanks.astro`
 - `<!-- FREE CHAPTER LINK HERE -->` — `src/pages/the-long-road.astro`
 - `<!-- PLAUSIBLE SCRIPT TAG HERE -->` — `src/layouts/BaseLayout.astro`
 - `<!-- REPLACE author-placeholder.jpg WITH BLUE BLAZER PORTRAIT -->` — `src/pages/about.astro`

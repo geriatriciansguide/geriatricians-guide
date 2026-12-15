@@ -5,7 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <div class="wrap section legal">
 <p class="legal__eyebrow">LEGAL</p>
 <h1>Privacy Policy</h1>
-<p class="legal__meta">Last modified: October 8, 2026</p>
+<p class="legal__meta">Last modified: [publish date]</p>
 <div class="legal__rule"></div>
 
 <h2>Section 1: Overview and Core Separation from Clinical Health Records</h2>
@@ -16,9 +16,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <p>We limit data collection to information that is reasonably necessary to provide educational materials, process commercial transactions, and deliver communications. The platform collects the following categories of data:</p>
 <ul>
 <li><b>Contact Data (via Kit):</b> We collect email addresses provided by users when subscribing to our newsletter, downloading free lead magnets, or accessing gated tools. Our email list and marketing communications are managed securely via our third-party processor, <b>Kit</b> (formerly ConvertKit).</li>
+<li><b>Kit Signup Forms and Visitor ID:</b> When certain signup pages on the Websites load, the Kit signup form code on those pages sends Kit a form-view request before you sign up or submit anything. The request includes the page address, the page you came from, and a random visitor ID that is saved in your browser&rsquo;s local storage (not a cookie). If you later submit your email address, the same visitor ID is sent to Kit with it. Kit&rsquo;s handling of this information is governed by its own privacy policy.</li>
 <li><b>Identity Data:</b> First and last names provided voluntarily when downloading materials or completing a purchase.</li>
-<li><b>Financial Transaction Data:</b> Credit card details and billing addresses required to complete digital ebook purchases. All financial transactions are transmitted directly via encrypted protocols to our third-party payment processor, Lemon Squeezy, which acts as the Merchant of Record for our digital product sales. The Company does not store raw financial data on its own servers.</li>
-<li><b>Technical Tracking Data:</b> We do not currently use cookie-based analytics, advertising, or retargeting tools on the Websites. If we use website analytics now or in the future, we will limit them to privacy-focused, cookieless tools (such as Fathom or Plausible) that may collect Internet protocol (IP) addresses, browser types, and website interaction metrics to monitor and improve website functionality, and we will update this Privacy Policy if our practices change. Our web host may also keep standard server logs. Our third-party service providers (such as Kit and Lemon Squeezy) may use cookies or similar technologies on their own forms, pages, and emails (for example, to confirm that an email was opened), which are governed by their own privacy policies. We do not track your activity over time across other websites, and we do not allow third-party advertising or analytics providers to do so through the Websites, so we do not respond differently to &quot;Do Not Track&quot; browser signals.</li>
+<li><b>Direct Email Messages:</b> If you email us directly, we receive your email address, your name if you include it, and the contents of your message. We use that information only to respond to you.</li>
+<li><b>Financial Transaction Data:</b> Credit card details and billing addresses required to complete digital ebook purchases. All financial transactions are transmitted directly via encrypted protocols to our third-party payment processor, Stripe (through its Managed Payments service), with Link acting as the Merchant of Record for our digital product sales. The Company does not store raw financial data on its own servers.</li>
+<li><b>Technical Tracking Data:</b> We do not currently use cookie-based analytics, advertising, or retargeting tools on the Websites. If we use website analytics now or in the future, we will limit them to privacy-focused, cookieless tools (such as Fathom or Plausible) that may collect Internet protocol (IP) addresses, browser types, and website interaction metrics to monitor and improve website functionality, and we will update this Privacy Policy if our practices change. Our web host may also keep standard server logs. Our third-party service providers (such as Kit and Stripe) may use cookies or similar technologies on their own forms, pages, and emails (for example, to confirm that an email was opened), which are governed by their own privacy policies. We do not track your activity over time across other websites, and we do not allow third-party advertising or analytics providers to do so through the Websites, so we do not respond differently to &quot;Do Not Track&quot; browser signals.</li>
 </ul>
 
 <h2>Section 3: Interactive Assessment Tool (&quot;Is It Time?&quot;)</h2>
@@ -26,7 +28,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <ul>
 <li><b>Session Storage Only; No Server-Side Storage:</b> The &quot;Is It Time?&quot; tool temporarily utilizes your browser's session storage strictly to prevent data loss if you refresh the page. All inputs are permanently cleared the moment you close your browser tab. We do not use persistent cookies for this tool, and your specific assessment answers are never transmitted to or stored on our servers.</li>
 <li>All responses selected during the quiz are processed dynamically in the browser to generate your immediate educational outcome and are permanently discarded when you close your browser tab. We do not track, aggregate, or retain your specific answers regarding your loved one&rsquo;s health or capabilities.</li>
-<li>To access the tool's results, you will be required to affirmatively consent to our <a href="/terms">Terms of Use</a> by clicking a required checkbox (clickwrap agreement). If you choose to provide an email address, it is securely routed to our email processor (Kit) to deliver your results and related educational materials, but your specific quiz answers are never tied to this email in our records.</li>
+<li>To access the tool's results, you will be required to affirmatively consent to our <a href="/terms">Terms of Use</a> by clicking a required checkbox (clickwrap agreement). If you choose to provide an email address, it is securely routed to our email processor (Kit) to deliver your results and related educational materials, but your specific quiz answers are never tied to this email in our records. Answering the quiz questions does not send a request or write anything to your browser&rsquo;s local storage. If you choose to submit your email address to receive your results, a random visitor ID is sent to Kit with it, and is saved in your browser&rsquo;s local storage if you do not already have one (see Section 2). Your assessment answers are never sent.</li>
 </ul>
 
 <h2>Section 4: Purpose and Utilization of Collected Data</h2>
@@ -35,13 +37,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <li>Fulfilling and delivering commercial orders for digital ebooks and downloads.</li>
 <li>Delivering administrative updates, guides, and educational rubrics you have requested.</li>
 <li>Sending promotional newsletters and marketing communications via Kit, subject to your explicit right to opt out at any time.</li>
+<li>Responding to messages you send us by email.</li>
 </ul>
 
 <h2>Section 5: Disclosures to Third Parties</h2>
 <p>The Geriatrician&rsquo;s Guide LLC does not sell, lease, or trade user data to third-party data brokers. Personal data is shared exclusively with authorized third-party service providers acting as data processors under binding corporate contracts. These include:</p>
 <ul>
-<li><b>Kit:</b> For the secure processing, segmentation, and delivery of our email newsletters and digital guides.</li>
-<li><b>Lemon Squeezy (Merchant of Record):</b> For the secure processing of payments and taxes on our digital product sales. Lemon Squeezy collects and uses your payment information under its own privacy policy.</li>
+<li><b>Kit:</b> For the secure processing, segmentation, and delivery of our email newsletters and digital guides. When you buy an ebook, your purchase information, such as your name, email address, and the product you bought, is also shared with Kit through Stripe&rsquo;s integration so that we can tag your purchase and deliver your ebook.</li>
+<li><b>Stripe and Link (Merchant of Record):</b> For the secure processing of payments and taxes on our digital product sales. Stripe and Link collect and use your payment information under their own terms and privacy policies.</li>
 <li><b>Website Hosting Providers:</b> To maintain the operational functionality of the website.</li>
 </ul>
 <p>All processors are contractually restricted from using user data for any purpose outside the explicit service boundaries defined by the Company.</p>
@@ -58,7 +61,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <div class="legal__contact">
 <p><b>Contact Us:</b><br>The Geriatrician&rsquo;s Guide LLC<br>By e-mail: <a href="mailto:dr.genualdi@geriatriciansguide.com">dr.genualdi@geriatriciansguide.com</a></p>
-<p class="legal__copy">Copyright &copy; 2026 The Geriatrician&rsquo;s Guide LLC<br>Effective Date: Upon publication of this policy on the Websites. Last Modified: October 8, 2026</p>
+<p class="legal__copy">Copyright &copy; 2026 The Geriatrician&rsquo;s Guide LLC<br>Effective Date: Upon publication of this policy on the Websites. Last Modified: [publish date]</p>
 </div>
   </div>
 </BaseLayout>
