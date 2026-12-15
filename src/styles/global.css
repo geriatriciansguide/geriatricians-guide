@@ -1089,7 +1089,7 @@ html .article .post-body .post-cta a,html[data-reading="dark"] .article .post-bo
 .buy-box{max-width:440px;margin:28px 0 0}
 .buy-box .product-hero__price{flex-direction:row;align-items:baseline;gap:12px;margin:0 0 16px;font-size:30px;color:var(--ink)}
 .buy-box .product-hero__price-note{text-transform:none;letter-spacing:0;font-size:15px;color:var(--muted)}
-.buy-terms{display:flex;flex-direction:column;gap:8px;margin:22px 0 0;padding:16px 0;border-top:1px solid rgba(26,44,64,0.12);border-bottom:1px solid rgba(26,44,64,0.12);font-family:var(--font-sans);font-weight:400;font-size:14px;line-height:1.6;color:var(--muted);text-wrap:pretty}
+.buy-terms{display:flex;flex-direction:column;gap:8px;margin:22px 0 0;padding:14px 0 0;border-top:1px solid rgba(26,44,64,0.12);font-family:var(--font-sans);font-weight:300;font-size:15px;line-height:1.7;color:#606C7A;text-wrap:pretty}
 .buy-terms p{margin:0}
 .buy-terms a{color:inherit;text-decoration:underline;text-decoration-color:rgba(26,44,64,0.3);text-underline-offset:2px}.buy-terms a:hover{color:var(--ink);text-decoration-color:var(--terra)}
 
