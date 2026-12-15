@@ -25,7 +25,9 @@ const canonical = new URL(Astro.url.pathname.replace(/\/+$/, '') || '/', Astro.s
 
     <!-- PLAUSIBLE SCRIPT TAG HERE -->
 
-    <!-- Netlify Identity: lets invite/login links open the /admin writing dashboard -->
+    {Astro.url.pathname === '/' && (
+      <Fragment>
+    <!-- Netlify Identity: lets invite/login links open the /admin writing dashboard. Home page only, so no third-party script loads on Is It Time or the buy pages. -->
     <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
     <script is:inline>
       if (window.netlifyIdentity) {
@@ -38,6 +40,8 @@ const canonical = new URL(Astro.url.pathname.replace(/\/+$/, '') || '/', Astro.s
         });
       }
     </script>
+      </Fragment>
+    )}
 
     <slot name="head" />
     <link rel="icon" href="/favicon.ico" />

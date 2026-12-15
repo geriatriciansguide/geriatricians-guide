@@ -1,4 +1,5 @@
 ---
+import { CHECKOUT_URL } from '../../data/checkout';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const title = "Your Email Is Confirmed · The Geriatrician's Guide";
@@ -41,9 +42,9 @@ const description = "Download Chapter 11 of The Long Road.";
         <h2 class="tk__book-title">The Long Road</h2>
         <p>Chapter 11 is one of 41, across six parts &mdash; from the first worrying signs through touring, contracts, memory care, and hospice. Written to be read out of order. Every chapter opens with what it answers and who it&rsquo;s for, and closes with one action worth taking this week.</p>
         <p class="tk__book-price">$97 <span>one-time payment</span></p>
-        <a class="btn btn--accent" href="https://geriatriciansguide.lemonsqueezy.com/checkout/buy/4c504e54-2b51-48a7-9fd5-b96570ded12d">Get Instant Access <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <p class="buy-agree">By clicking Get Instant Access, you agree to the <a href="/terms">Terms of Use</a> and <a href="/privacy">Privacy Policy</a>.</p>
+        <a class="btn btn--accent" href={CHECKOUT_URL}>Get Instant Access <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         <div class="buy-terms">
-          <p>By clicking Get Instant Access, you agree to the <a href="/terms">Terms of Use</a> and <a href="/privacy">Privacy Policy</a>.</p>
           <p>All sales final, except as provided in Link&rsquo;s refund policy. By purchasing, you represent that you are at least 18 years old. Your card or bank statement will show this charge as LINK.COM*.</p>
         </div>
       </div>
@@ -84,6 +85,7 @@ const description = "Download Chapter 11 of The Long Road.";
   .tk__book-text p { font-family: var(--font-sans); font-weight: 400; font-size: 16px; color: var(--muted); line-height: 1.75; margin-top: 14px; text-wrap: pretty; }
   .tk__book-text p.tk__book-price { font-family: var(--font-serif); font-weight: 500; font-size: 26px; color: var(--golden); margin: 22px 0 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
   .tk__book-text p.tk__book-price span { font-family: var(--font-sans); font-weight: 400; font-size: 12.5px; letter-spacing: 0.06em; color: var(--muted); text-transform: uppercase; }
+  .tk__book-text p.buy-agree { font-size: 15px; line-height: 1.6; margin: 0 0 14px; }
   .tk__book-text .buy-terms p { font: inherit; color: inherit; margin-top: 0; }
   @media (max-width: 560px) { .tk__book { grid-template-columns: 1fr; } .tk__book-cover { max-width: 160px; } }
 </style>
