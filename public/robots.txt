@@ -2,7 +2,7 @@
 # All crawlers are allowed, including AI search and training crawlers
 # (OAI-SearchBot, GPTBot, ChatGPT-User, Claude-SearchBot, ClaudeBot,
 # PerplexityBot, Google-Extended, Applebot-Extended, CCBot).
-# Nothing paid is hosted on this site; the book is delivered through checkout.
+# Nothing paid is hosted on this site; the book is delivered by email after checkout.
 
 User-agent: *
 Disallow: /admin/
