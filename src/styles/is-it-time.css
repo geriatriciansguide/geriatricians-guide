@@ -354,3 +354,6 @@
 .iit-email-body { font-family: var(--font-sans); font-weight: 400; font-size: 19px; color: var(--ink); line-height: 1.75; margin-top: 24px; text-wrap: pretty; }
 .iit-email-body + .iit-mailme { margin-top: 32px; }
 
+
+/* The script fills this in: holding the space keeps the footer from jumping. */
+.iit { min-height: 100vh; }

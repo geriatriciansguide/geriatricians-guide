@@ -31,8 +31,8 @@
   --on-dark-body: rgba(245, 240, 230, 0.86);
   --on-dark-soft: rgba(245, 240, 230, 0.62);
 
-  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Lora', 'Lora Fallback', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Source Sans 3', 'Source Sans Fallback', system-ui, -apple-system, sans-serif;
 
   --radius: 2px;
   --site-max: 1100px;
