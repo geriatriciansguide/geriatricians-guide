@@ -51,7 +51,7 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
   let body = raw.trim()
     .replace(/^# .*\n+/, '')
     .replace(/https?:\/\/(?:www\.)?geriatriciansguide\.com(?=[/)"\s])\/?/g, '/')
-    .replace(/(\[(?:[^\]]*Chapter 11[^\]]*|free)\])\(\/the-long-road\)/g, '$1(/the-long-road#free-chapter)')
+    .replace(/(\[(?:[^\]]*Chapter 11[^\]]*|[^\]]*\bfree)\])\(\/the-long-road\)/g, '$1(/the-long-road#free-chapter)')
     .replace(/\n---\s*\n+\*(?:[^*]|\n)*Genualdi(?:[^*]|\n)*\*\s*$/, '');
   if (/^\*[^*]*Genualdi/m.test(body.slice(-900))) warn(file, 'the closing bio was not recognized, remove it by hand');
 

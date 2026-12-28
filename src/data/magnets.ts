@@ -87,7 +87,7 @@ export const MAGNETS: Magnet[] = [
     formLine: 'Enter your email and download all four tools right away.',
     insideLabel: 'What’s in the kit',
     inside: [
-      { title: 'The Tour Day Checklist', text: 'All 57 questions, with what a strong answer sounds like and what a weak one signals. Read it before you schedule anything.' },
+      { title: 'The Tour Day Checklist', text: 'All 57 questions, with the reasoning and the warning signs behind them. Read it before you schedule anything.' },
       { title: 'The Tour Day Card', text: 'The same questions on one folded page, so you’re not trying to hold all of it in your head while you walk.' },
       { title: 'The Tour Notes', text: 'Where you write down what you see and hear, section by section, before one community blurs into the next.' },
       { title: 'The Community Scorecard', text: 'A fresh one for each community. Score all seven criteria soon after the visit, then lay your finalists side by side.' },

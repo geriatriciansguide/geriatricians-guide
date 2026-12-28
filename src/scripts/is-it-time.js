@@ -290,7 +290,7 @@ function screenEmail() {
       <div class="iit-mailme__rule"></div>
       <div class="iit-mailme__inner">
         <p class="iit-mailme__label">Enter your email to continue</p>
-        <p class="iit-mailme__sub">I\u2019ll also send a few short follow-up notes on what usually comes next. No spam, no placement calls. Unsubscribe anytime.</p>
+        <p class="iit-mailme__sub">I\u2019ll also send a few short follow-up notes on what usually comes next, including about my book. No spam, no placement calls. Unsubscribe anytime.</p>
 
         <p class="clickwrap clickwrap--dark clickwrap--above">By clicking Show my results, you agree to the <a href="${TERMS_HREF}">Terms of Use</a> and <a href="${TERMS_HREF.replace('terms','privacy')}">Privacy Policy</a>.</p>
         <!-- Kit form 9942282 \u2014 tags the reader for a few follow-up emails. No assessment

@@ -30,7 +30,7 @@ If you're working out how to pay for assisted living, the math stops most people
 
 ## What number am I actually trying to cover?
 
-Before sourcing the money, pin down the real cost, which starts with knowing what level of care you're actually funding, since that drives the number more than anything else. The advertised price is a starting point, not the total. The full monthly cost is the base rate plus every care fee for your loved one's actual needs, and it rises as care needs grow. Build your plan around what the cost could become over several years, not today's quoted floor. The money has to last as long as the care does. (Chapter 11 of *The Long Road* shows how to find the real number, and [it's free](/the-long-road).<!--if:levels-of-care--> [Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care) explains why it rises.<!--/if-->)
+Before sourcing the money, pin down the real cost, which starts with knowing what level of care you're actually funding, since that drives the number more than anything else. The advertised price is a starting point, not the total. The full monthly cost is the base rate plus every care fee for your loved one's actual needs, and it rises as care needs grow. Build your plan around what the cost could become over several years, not today's quoted floor. The money has to last as long as the care does. (Chapter 11 of *The Long Road* shows how to find the real number, and [it's free](/the-long-road#free-chapter).<!--if:levels-of-care--> [Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care) explains why it rises.<!--/if-->)
 
 ## Can private savings and income cover it?
 

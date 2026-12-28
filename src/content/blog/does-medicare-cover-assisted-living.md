@@ -48,7 +48,7 @@ Let's be exact about the gaps, because these are the expensive ones.
 
 There is one narrow exception, for dementia. A Medicare pilot called [GUIDE](https://www.cms.gov/priorities/innovation/innovation-models/guide), scheduled to run until 2032, gives people with dementia a care navigator, a care plan and a 24-hour support line through participating practices. For some people living at home with an unpaid caregiver, it also pays for a small yearly amount of respite care. It requires Original Medicare. People in assisted living may qualify for the program but not for the respite. People living in a memory care unit or long-term in a nursing home, and people on hospice, aren't eligible at all. Ask your loved one's doctor whether a practice near you participates.
 
-Outside that, for a person who needs ongoing help to live safely, Medicare pays for essentially none of the cost of that help. That's the gap people have to plan around. Chapter 11 of *The Long Road* shows how big it is and why it grows, and [the chapter is free](/the-long-road).
+Outside that, for a person who needs ongoing help to live safely, Medicare pays for essentially none of the cost of that help. That's the gap people have to plan around. Chapter 11 of *The Long Road* shows how big it is and why it grows, and [the chapter is free](/the-long-road#free-chapter).
 
 ## What does Medicare still cover in assisted living or memory care?
 
