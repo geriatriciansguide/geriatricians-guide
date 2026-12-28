@@ -7,20 +7,20 @@ topic: "Hard Conversations"
 order: 6
 faq:
   - q: "What should I get straight before the first conversation?"
-    a: "Three things, briefly; the full approach is in Chapter 7 of The Long Road and the free guide linked at the end."
+    a: "Three things, briefly. The free Starting the Conversation guide covers the preparation in six short steps, and Chapter 7 of The Long Road goes deeper."
   - q: "What exactly can I say to start?"
-    a: "The reflex is to open with the conclusion (“I think you need assisted living”) before the two of you have even agreed there’s a problem. That hands over a verdict, and verdicts get rejected. Open with what you’ve noticed and how it’s sitting with you."
+    a: "The reflex is to open with the conclusion (“I think you need assisted living”) before the two of you have even agreed there’s a problem. That hands over a verdict, and verdicts get rejected. Each of these starts a step earlier."
   - q: "What do I say when they say no?"
     a: "Expect a no the first time. A “no” tells you which fear to address next. Here are the objections I hear about most, with something to try and something to avoid for each."
   - q: "What if the conversation goes badly?"
     a: "Sometimes it ends in tears or someone leaving the room. How you leave matters as much as what you said."
   - q: "What if they genuinely can’t see the problem?"
-    a: "Some people say they’re fine because they don’t want to accept what they can see. That’s denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain’s ability to notice its own decline. That’s called anosognosia. It affects about half of people living with Alzheimer’s, grows more common as the disease advances, and is characteristic of some other dementias."
-  - q: "What if they flatly refuse?"
-    a: "A competent adult is allowed to make choices you never would, and their preferences should win wherever they safely can. Safety has a ceiling, though. When the danger is concrete (falls that keep happening, medications taken wrong, thinking that has made living alone unsafe), say so once, plainly, and then stop: “This is your decision. I need you to know I’m frightened after the last fall, and I couldn’t live with myself if I didn’t tell you.”"
+    a: "Some people say they’re fine because they don’t want to accept what they can see. That’s denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain’s ability to notice its own decline. That’s called anosognosia. Estimates run from about 40% to 90% of people with Alzheimer’s dementia, rising as the disease advances. It’s also characteristic of some other dementias."
+  - q: "What if a parent flatly refuses assisted living?"
+    a: "An adult who can understand a decision and its risks is allowed to make choices you never would. Clinicians call that ability decision-making capacity. It’s judged one decision at a time, and a dementia diagnosis doesn’t erase it. If your loved one has capacity and the danger is concrete (falls that keep happening, medications taken wrong), say so once, plainly, and then stop: “This is your decision. I need you to know I’m frightened after the last fall, and I couldn’t live with myself if I didn’t tell you.”"
 ---
 
-If you're working out how to talk about assisted living with a parent who doesn't want to hear it, start with a smaller goal than the one you've been rehearsing. The first conversation only has to make the subject speakable and leave room for a second one. People who go in needing agreement usually get resistance instead.
+If you're working out how to talk about assisted living with a parent who doesn't want to hear it, start with a smaller goal than the one you've been rehearsing. The first conversation only has to make the subject speakable and leave room for a second one. People who go in needing agreement usually get resistance instead. So open with what you've noticed and how it's sitting with you, leave your conclusion out of it, and when they say no, find out what they're protecting before you answer.
 
 You plan to sit your loved one down and make the case for a move. They hear *you can't take care of yourself anymore*, shut down, and the subject doesn't come up again for months, until a fall makes the decision for everyone. (If you're still deciding whether it's time, start with the [signs someone shouldn't live alone](/blog/signs-someone-shouldnt-live-alone).)
 
@@ -28,7 +28,7 @@ I've watched this pattern many times. What predicts how it goes is less the stre
 
 ## What should I get straight before the first conversation?
 
-Three things, briefly; the full approach is in Chapter 7 of *The Long Road* and the free guide linked at the end.
+Three things, briefly. The free [*Starting the Conversation*](/starting-the-conversation) guide covers the preparation in six short steps, and Chapter 7 of *The Long Road* goes deeper.
 
 **Know what they're protecting.** When an older adult pushes back, they're rarely refusing help. They're protecting something specific: the house as proof they can still run their own life, the right to decide, or the fear of being a weight on you. Find out which one, and answer that.
 
@@ -38,7 +38,7 @@ Three things, briefly; the full approach is in Chapter 7 of *The Long Road* and 
 
 ## What exactly can I say to start?
 
-The reflex is to open with the conclusion ("I think you need assisted living") before the two of you have even agreed there's a problem. That hands over a verdict, and verdicts get rejected. Open with what you've noticed and how it's sitting with you.
+The reflex is to open with the conclusion ("I think you need assisted living") before the two of you have even agreed there's a problem. That hands over a verdict, and verdicts get rejected. Each of these starts a step earlier.
 
 - **The "I" statement:** *"I lie awake some nights worrying about you here on your own. I'd sleep better if we sorted this out together."*
 - **The gentle observation:** *"The stairs have looked harder lately. I'm not trying to run your life. I just want to understand how things are really going."*
@@ -136,17 +136,21 @@ Sometimes it ends in tears or someone leaving the room. How you leave matters as
 
 *Avoid:* following them into the next room to finish your point, or the long text that night restating your case. Both tell them the subject is a campaign.
 
-Plan on several conversations, with ordinary calls and visits in between that never touch the subject. Those visits show your loved one that saying no won't cost them you.
+One sentence always gets a follow-up: "I'd rather be dead." It may be a figure of speech. Ask anyway: *"Are you thinking about ending your life?"* Asking doesn't plant the idea. If the answer is yes, or you aren't sure, stay with them and call or text 988. If they have a plan or a weapon at hand, call 911.
+
+Plan on several conversations, with ordinary calls and visits in between that never touch the subject.
 
 ## What if they genuinely can't see the problem?
 
-Some people say they're fine because they don't want to accept what they can see. That's denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain's ability to notice its own decline. That's called **anosognosia**. It affects about half of people living with Alzheimer's, grows more common as the disease advances, and is characteristic of some other dementias.
+Some people say they're fine because they don't want to accept what they can see. That's denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain's ability to notice its own decline. That's called **anosognosia**. Estimates run from [about 40% to 90% of people with Alzheimer's dementia](https://pmc.ncbi.nlm.nih.gov/articles/PMC8370471), rising as the disease advances. It's also characteristic of some other dementias.
 
-None of the scripts above will work on anosognosia, because it isn't a disagreement. If months of clear, worsening evidence keep going nowhere, ask their doctor about it. It calls for a different approach altogether, and Chapter 7 of *The Long Road* walks through it.
+None of the scripts above will work on anosognosia, because it isn't a disagreement. If months of clear, worsening evidence keep going nowhere, ask their doctor about it. It calls for a different approach altogether, and Chapter 7 of *The Long Road* walks through it.<!--if:early-signs-cognitive-decline--> ([Early Signs of Cognitive Decline That Don't Look Like Memory Loss](/blog/early-signs-cognitive-decline) covers what else to look for before that appointment.)<!--/if-->
 
-## What if they flatly refuse?
+## What if a parent flatly refuses assisted living?
 
-A competent adult is allowed to make choices you never would, and their preferences should win wherever they safely can. Safety has a ceiling, though. When the danger is concrete (falls that keep happening, medications taken wrong, thinking that has made living alone unsafe), say so once, plainly, and then stop: *"This is your decision. I need you to know I'm frightened after the last fall, and I couldn't live with myself if I didn't tell you."*
+An adult who can understand a decision and its risks is allowed to make choices you never would. Clinicians call that ability decision-making capacity. It's judged one decision at a time, and a dementia diagnosis doesn't erase it. If your loved one has capacity and the danger is concrete (falls that keep happening, medications taken wrong), say so once, plainly, and then stop: *"This is your decision. I need you to know I'm frightened after the last fall, and I couldn't live with myself if I didn't tell you."*
+
+If you doubt your loved one can weigh this particular choice, ask their doctor to assess it. If your loved one can't make this decision, the next step runs through the person they named to act for them, or an elder law attorney if they never named one. If they can't keep themselves safe and refuse all help, Adult Protective Services can look into it, and the [Eldercare Locator](https://eldercare.acl.gov) (1-800-677-1116) has the local number. Immediate danger means 911.
 
 Avoid the ultimatum: "If you won't move, I can't keep coming over every day." Your limits are real and may need saying someday, but used as leverage they end conversations. A trusted third voice, their longtime doctor or an old friend, can sometimes say what you can't.
 
@@ -157,7 +161,7 @@ You won't get this perfect, and you don't need to. Start, open with what worries
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Before your next conversation, reread the framework.</p>
 
-This post gives you the words. *Starting the Conversation* is the free six-step preparation guide behind them: the order to take things in, a say-this, not-this table for leading with feeling, how to use the *Is It Time?* gap, and the one exercise I'd ask you to do before every conversation. One step per page, short enough to reread before you walk in.
+This post gives you the words. *Starting the Conversation* is the free six-step preparation guide behind them: the order to take things in, a say-this, not-this table for leading with feeling, how to use the *Is It Time?* gap, and the one exercise I'd ask you to do before every conversation. Six steps, short enough to reread before you walk in.
 
 <p><a class="btn btn--on-dark" href="/starting-the-conversation">Get the guide</a></p>
 

@@ -4,49 +4,43 @@
  *   <!--if:some-slug--> ... <!--/if-->           shown once /blog/some-slug is live
  *   <!--unless:some-slug--> ... <!--/unless-->   shown until /blog/some-slug is live
  *
- * Both work inside a paragraph or around whole blocks. A link to an article that is
- * not live yet, outside any marker, is reduced to its text so it can never 404.
+ * They can sit inside a paragraph, around whole blocks, or start in one paragraph and end
+ * in another, because they are settled on the text before it is parsed as Markdown.
+ * They cannot be nested. A link to an article that is not live yet, outside any marker,
+ * is reduced to its text so it can never 404.
  */
 import { liveSlugs } from './release.mjs';
 
-const OPEN = /^<!--\s*(if|unless):([a-z0-9-]+)\s*-->$/;
-const CLOSE = /^<!--\s*\/(if|unless)\s*-->$/;
+const MARKER = /<!--\s*(\/?)(if|unless)(?::([a-z0-9-]+))?\s*-->/g;
 const POST_LINK = /^\/blog\/([a-z0-9-]+)(?:#.*)?$/;
 
-export default function remarkRelease() {
-  return (tree, file) => {
-    const live = liveSlugs();
+/** Removes the markers, along with whatever they hide. */
+export function applyMarkers(text, live) {
+  let out = '', at = 0, open = null;
+  for (const m of text.matchAll(MARKER)) {
+    const [tag, slash, kind, slug] = m;
+    if (slash ? open?.kind !== kind : open || !slug) throw new Error(`Release marker ${tag} is out of place${open ? ` (${open.tag} is open)` : ''}`);
+    if (!open || open.shown) out += text.slice(at, m.index);
+    at = m.index + tag.length;
+    open = slash ? null : { kind, tag, shown: live.has(slug) === (kind === 'if') };
+  }
+  if (open) throw new Error(`Release marker ${open.tag} is never closed`);
+  return out + text.slice(at);
+}
 
+export default function remarkRelease() {
+  const parse = this.parser;
+  this.parser = (text, file) => parse(applyMarkers(text, liveSlugs()), file);
+
+  return (tree) => {
+    const live = liveSlugs();
     const walk = (node) => {
       if (!node.children) return;
-      const out = [];
-      let hiding = null; // the marker kind currently hiding content
-      let open = null;
-      for (const child of node.children) {
-        if (child.type === 'html') {
-          const start = child.value.trim().match(OPEN);
-          if (start) {
-            if (open) file.fail(`Release marker "${start[2]}" opens inside another one`, child);
-            open = start[1];
-            const shown = live.has(start[2]) === (start[1] === 'if');
-            hiding = shown ? null : start[1];
-            continue;
-          }
-          const end = child.value.trim().match(CLOSE);
-          if (end) {
-            if (open !== end[1]) file.fail(`Release marker closes "${end[1]}" but "${open}" is open`, child);
-            open = hiding = null;
-            continue;
-          }
-        }
-        if (hiding) continue;
+      node.children = node.children.flatMap((child) => {
         walk(child);
         const target = child.type === 'link' && child.url.match(POST_LINK);
-        if (target && target[1] !== 'topic' && !live.has(target[1])) out.push(...child.children);
-        else out.push(child);
-      }
-      if (open) file.fail(`Release marker "${open}" is never closed`, node);
-      node.children = out;
+        return target && target[1] !== 'topic' && !live.has(target[1]) ? child.children : [child];
+      });
     };
     walk(tree);
   };

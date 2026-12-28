@@ -36,9 +36,10 @@ function frontmatter(text) {
 }
 
 /* The FAQ markup is read off the article itself, so it always matches what the page says:
-   every heading that asks a question, answered by the first paragraph under it. */
+   every heading that asks a question, answered by the first paragraph under it. Wording that
+   changes with release dates is left out. */
 function faqFrom(body) {
-  const text = body.replace(/<!--[\s\S]*?-->/g, '').replace(/<aside[\s\S]*?<\/aside>/g, '');
+  const text = body.replace(/<!--(if|unless):[\s\S]*?<!--\/\1-->/g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<aside[\s\S]*?<\/aside>/g, '');
   return [...text.matchAll(/^## (.+\?)\s*\n+([^\n]+)/gm)]
     .map(([, q, a]) => ({ q: strip(q), a: strip(a) }))
     .filter(({ a }) => a.length > 60 && !/:$/.test(a));
@@ -50,7 +51,7 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
   let body = raw.trim()
     .replace(/^# .*\n+/, '')
     .replace(/https?:\/\/(?:www\.)?geriatriciansguide\.com(?=[/)"\s])\/?/g, '/')
-    .replace(/(\[[^\]]*Chapter 11[^\]]*\])\(\/the-long-road\)/g, '$1(/the-long-road#free-chapter)')
+    .replace(/(\[(?:[^\]]*Chapter 11[^\]]*|free)\])\(\/the-long-road\)/g, '$1(/the-long-road#free-chapter)')
     .replace(/\n---\s*\n+\*(?:[^*]|\n)*Genualdi(?:[^*]|\n)*\*\s*$/, '');
   if (/^\*[^*]*Genualdi/m.test(body.slice(-900))) warn(file, 'the closing bio was not recognized, remove it by hand');
 

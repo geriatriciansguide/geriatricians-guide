@@ -1,12 +1,12 @@
 ---
-title: "Questions to Ask on an Assisted Living Tour"
+title: "16 Questions to Ask on an Assisted Living Tour, From a Geriatrician"
 slug: "questions-to-ask-assisted-living-tour"
 pubDate: 2027-01-04
-description: "A geriatrician’s questions to ask on an assisted living tour that actually predict safety, most of which never come up on the standard sales walkthrough."
+description: "A geriatrician’s 16 questions to ask on an assisted living tour: overnight staffing, medications, falls, the real cost, and when a resident must leave."
 topic: "Choosing a Community"
 order: 1
 faq:
-  - q: "What is an assisted living tour actually for?"
+  - q: "What should I know before the tour?"
     a: "A tour is, among other things, a sales appointment, and there’s nothing wrong with that. Every community does it, the way any organization puts its best foot forward for a visitor. But it’s useful to name, because it tells you what a tour is good for and what it isn’t. The person showing you around usually works in marketing or community relations. They’re frequently warm, knowledgeable people who care about the place. They’re also, generally, not the people who will be on the floor at 2 a.m. when your loved one needs help, which is why some of your questions need to be answered by other people. I take no money from any community or placement service, so nothing here is written to get you to sign."
   - q: "What should I ask about staffing?"
     a: "In my experience, staffing predicts care quality more reliably than anything else you can ask about on a tour. It’s also the topic communities have the most practice deflecting, so press for hard numbers."
@@ -19,20 +19,28 @@ faq:
   - q: "What should I ask about falls and emergencies?"
     a: "“Walk me through exactly what happens when a resident falls.” Listen for specifics: who responds, how fast, who gets called, how the family is notified, whether and when a resident goes to the hospital. The quality of this answer tells you whether there’s a real protocol or improvisation."
   - q: "What should I ask about cost and the contract?"
-    a: "“What’s the full monthly cost for someone with my loved one’s specific needs — base rent plus every care fee?” Get a real number for your situation, not the brochure’s starting price. The national average for assisted living is about $6,200 a month as of 2026, and the figure on the marketing sheet is almost always the floor."
+    a: "“What’s the full monthly cost for someone with my loved one’s specific needs — base rent plus every care fee?” Get a real number for your situation, not the brochure’s starting price. The national median for assisted living is about $6,200 a month (CareScout’s 2025 survey), and the figure on the marketing sheet is almost always the floor."
   - q: "What should I look for that no one will point out?"
     a: "Some of the most useful information on a tour isn’t spoken: the smell, whether residents are engaged, and the corners off the route. Assisted Living Red Flags walks through how I read them."
   - q: "What should I do after the tour?"
-    a: "Before you leave, ask for the names of the executive director and the director of nursing. You’ll want them if you ever have to escalate something, and they’re easier to get on a pleasant afternoon than in the middle of a problem. They’ll also be able to answer more clinical questions that a tour guide might not be able to adequately address."
+    a: "Before you leave, ask for the names of the executive director and whoever oversees resident care. The title varies (wellness director, resident care director, director of nursing), so ask whether that person is a nurse. You’ll want them if you ever have to escalate something, and they’re easier to get on a pleasant afternoon than in the middle of a problem. They’ll also be able to answer more clinical questions that a tour guide might not be able to adequately address."
 ---
-
-Night staffing is one thing people almost never think to ask about on an assisted living tour. They have more coming at them than anyone could sort, and they're trying to keep the three different communities they saw that day straight. With all of that going on, it's understandable that they default to asking about what's right in front of them: the dining room, the activities calendar, the square footage of the apartment. The questions to ask on an assisted living tour that best predict whether a loved one will be safe tend not to come up on their own, partly because they're the less pleasant things to raise, and partly because nobody thinks to ask them until they've been through this once.
 
 A tour shows you a Tuesday at 11 a.m. Your loved one will also be living there on a Saturday at 11 p.m., and the variation between those two times is where many of the problems I've encountered actually live. It isn't that anyone is hiding the second one; it's that no visit puts it in front of you, so you have to ask.
 
-The questions below are grouped by subject. You may not get to all of them in a single visit, and you shouldn’t try. Focus on the ones that fit your loved one's situation. Pay as much attention to *how* a question gets answered as to the answer itself. A specific answer usually means someone has thought the problem through. A vague one isn't proof of anything, but it's worth noticing, and it's fair to follow up.
+**If you only have time for five questions to ask on an assisted living tour, start here:**
 
-## What is an assisted living tour actually for?
+1. What is your caregiver-to-resident ratio overnight?
+2. Who is the most clinically trained person in the building overnight?
+3. What exactly happens when a resident falls?
+4. What is the full monthly cost for someone with my loved one's needs, including every care fee?
+5. Under what circumstances can you ask a resident to leave?
+
+Night staffing is one thing people almost never think to ask about. They have more coming at them than anyone could sort, so it's understandable that they default to what's right in front of them: the dining room, the activities calendar, the square footage of the apartment.
+
+All sixteen questions are below, grouped by subject. You may not get to all of them in a single visit, and you shouldn’t try. Focus on the ones that fit your loved one's situation. Pay as much attention to *how* a question gets answered as to the answer itself. A specific answer usually means someone has thought the problem through. A vague one isn't proof of anything, but it's worth noticing, and it's fair to follow up.
+
+## What should I know before the tour?
 
 A tour is, among other things, a sales appointment, and there's nothing wrong with that. Every community does it, the way any organization puts its best foot forward for a visitor. But it's useful to name, because it tells you what a tour is good for and what it isn't. The person showing you around usually works in marketing or community relations. They're frequently warm, knowledgeable people who care about the place. They're also, generally, not the people who will be on the floor at 2 a.m. when your loved one needs help, which is why some of your questions need to be answered by other people. I take no money from any community or placement service, so nothing here is written to get you to sign.
 
@@ -56,13 +64,15 @@ In my experience, staffing predicts care quality more reliably than anything els
 
 *All patient stories are de-identified composites.*
 
+*Touring this week? The free [Tour Day Kit](/tour-kit) has all 57 of my questions, plus a pocket card to carry in and a scorecard for afterward.*
+
 ## What should I ask about how care changes over time?
 
 Your loved one's needs will change. These questions are about what happens when they do.
 
-**"How do you assess level of care, and how often is it reassessed?"** One of the more common financial models in assisted living is a base rent plus a care fee that scales with how much help a resident needs. Understand how they measure that, who decides, and how often it's revisited, because the answer drives what you'll pay later. [Chapter 11 of the book, free here](/the-long-road#free-chapter), shows how that bill climbs.
+**"How do you assess level of care, and how often is it reassessed?"** One of the more common financial models in assisted living is a base rent plus a care fee that scales with how much help a resident needs. Understand how they measure that, who decides, and how often it's revisited, because the answer drives what you'll pay later. [Chapter 11 of the book, free here](/the-long-road#free-chapter), shows how that bill climbs.<!--if:levels-of-care--> ([Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care) covers how the levels themselves are set.)<!--/if-->
 
-**"At what point would my loved one no longer be able to stay here?"** Every community has a ceiling: a point where a resident's needs exceed what it's licensed or willing to provide, and the resident must move. Ask where that ceiling is, and ask specifically about the things you can see coming: advancing dementia, assistance with transferring out of bed, or hospice. A community that can't support someone through a decline means a second move later, coming at the worst possible time.
+**"At what point would my loved one no longer be able to stay here?"** The state license sets one limit on the care a community can give, and its own policies may set a lower one. Ask where both fall, and ask specifically about the things you can see coming: advancing dementia, assistance with transferring out of bed, or hospice. A community that can't support someone through a decline means a second move later, coming at the worst possible time.
 
 **"If my loved one's dementia progresses, can they move to memory care here, or would they have to leave?"** If your loved one has any cognitive impairment, this is essential. Some communities have a secured memory care wing and can move a resident internally; others discharge. The difference decides whether a future change means a new hallway or a new building. ([Memory Care vs. Assisted Living](/blog/memory-care-vs-assisted-living) covers that distinction in depth.)
 
@@ -92,11 +102,11 @@ Dining gets plenty of attention on a tour, and almost none of the useful kind. Y
 
 ## What should I ask about cost and the contract?
 
-**"What's the full monthly cost for someone with my loved one's specific needs — base rent plus every care fee?"** Get a real number for *your* situation, not the brochure's starting price. The national average for assisted living is about $6,200 a month as of 2026, and the figure on the marketing sheet is almost always the floor.
+**"What's the full monthly cost for someone with my loved one's specific needs — base rent plus every care fee?"** Get a real number for *your* situation, not the brochure's starting price. The national median for assisted living is about $6,200 a month ([CareScout's 2025 survey](https://www.carescout.com/cost-of-care)), and the figure on the marketing sheet is almost always the floor.
 
 **"What's the community fee, is any of it refundable, and what does it cover?"** Most communities charge a one-time move-in fee of several thousand dollars. Know the amount and the terms before you fall for the place.
 
-**"Under what circumstances can you ask a resident to leave, and how much notice do I get?"** This lives in the contract, and it's among the clauses people most regret skipping. Ask for a blank copy to take home. Don't sign anything on the day of the tour.
+**"Under what circumstances can you ask a resident to leave, and how much notice do I get?"** This lives in the contract, and it's among the clauses people most regret skipping. Ask for a blank copy to take home. Don't sign anything on the day of the tour.<!--if:assisted-living-contract--> ([How to Read an Assisted Living Contract](/blog/assisted-living-contract) walks through the clauses that matter.)<!--/if-->
 
 ## The question almost no one asks: "Where else should I be looking?"
 
@@ -108,17 +118,17 @@ Some of the most useful information on a tour isn't spoken: the smell, whether r
 
 ## What should I do after the tour?
 
-Before you leave, ask for the names of the executive director and the director of nursing. You’ll want them if you ever have to escalate something, and they’re easier to get on a pleasant afternoon than in the middle of a problem. They'll also be able to answer more clinical questions that a tour guide might not be able to adequately address.
+Before you leave, ask for the names of the executive director and whoever oversees resident care. The title varies (wellness director, resident care director, director of nursing), so ask whether that person is a nurse. You’ll want them if you ever have to escalate something, and they’re easier to get on a pleasant afternoon than in the middle of a problem. They'll also be able to answer more clinical questions that a tour guide might not be able to adequately address.
 
 Then give yourself time before deciding anything. If something in the inspection record didn’t get a straight answer on the tour, that’s what to follow up on, in writing. This decision is difficult to reverse, and it deserves more than the momentum of a visit that went well. If you want to see where touring sits among everything else that's coming, [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions) lays out each stage in order.
 
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">These are sixteen questions. I wrote fifty-seven.</p>
 
-The free **Tour Day Kit** is the complete version: all 57, with the reasoning and the specific warning sign behind each one, organized the way I'd walk a building myself. It includes what this article doesn't get to: swallowing trouble and medical diets, memory care and elopement risk, activities and engagement, staff culture, Medicaid and long-term care insurance, what can happen to your loved one's room during a hospital stay. It also covers what to look up before you ever schedule a tour, and what to do in the hour after you leave. Three companions come with it: a pocket card to carry on the day, a notes sheet, and a scorecard for comparing communities against each other instead of trying to remember them all.
+The free **Tour Day Kit** is the complete version: all 57, with the reasoning and the specific warning sign behind each one, organized the way I'd walk a building myself. It includes what this article doesn't get to: swallowing trouble and medical diets, how a memory care unit is run day to day, activities and engagement, staff culture, Medicaid and long-term care insurance, what can happen to your loved one's room during a hospital stay. It also covers what to look up before you ever schedule a tour, and what to do in the hour after you leave. Three companions come with it: a pocket card to carry on the day, a notes sheet, and a scorecard for comparing communities against each other instead of trying to remember them all.
 
 <p><a class="btn btn--on-dark" href="/tour-kit">Get the Tour Day Kit</a></p>
 
 </aside>
 
-Touring is one stage of this. [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road) covers the ones this article doesn’t: how to weigh proximity when the family is scattered, what a continuing care retirement community is actually selling you, and what to do when a placement stops working and you have to move someone a second time.
+Touring is one stage of this. [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road) covers the ones that follow: how to read the contract before you sign it, what the first ninety days usually look like, and who is responsible for your loved one's medical care once they've moved.
