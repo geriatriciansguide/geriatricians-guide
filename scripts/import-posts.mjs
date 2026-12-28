@@ -46,6 +46,7 @@ function faqFrom(body) {
 
 for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort()) {
   const { data, body: raw } = frontmatter(fs.readFileSync(path.join(srcDir, file), 'utf8'));
+  if (/HELD/.test(data.release ?? '')) { warn(file, 'held, not imported'); continue; }
   let body = raw.trim()
     .replace(/^# .*\n+/, '')
     .replace(/https?:\/\/(?:www\.)?geriatriciansguide\.com(?=[/)"\s])\/?/g, '/')
@@ -72,7 +73,7 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
   body = body.trim();
 
   const release = data.release?.match(/\d{4}-\d{2}-\d{2}/)?.[0];
-  if (!release) warn(file, `no release date, using ${LAUNCH_DATE}`);
+  if (!release) warn(file, 'no release date, imported as a draft');
   const pubDate = release ?? LAUNCH_DATE;
   if (!data.topic && data.page_type === undefined) warn(file, 'no topic');
   const faq = faqFrom(body);
@@ -82,7 +83,7 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
     `slug: ${quote(data.slug)}`,
     `pubDate: ${pubDate}`,
     ...(data.date_modified > pubDate ? [`updated: ${data.date_modified}`] : []),
-    ...(draft ? ['draft: true'] : []),
+    ...(draft || !release ? ['draft: true'] : []),
     `description: ${quote(curl(data.meta_description))}`,
     ...(data.topic ? [`topic: ${quote(data.topic)}`] : []),
     ...(data.page_type?.includes('hub') ? ['hub: true'] : []),

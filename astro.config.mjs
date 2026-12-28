@@ -13,7 +13,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       /* Keep the noindex pages out of the sitemap. */
-      filter: (page) => !/\/(thanks|order-complete|404|the-long-road\/is-it-time)\/?$/.test(page),
+      filter: (page) => !/\/(thanks|order-complete|404|links|the-long-road\/is-it-time)\/?$/.test(page),
       /* Canonical form has no trailing slash (home stays "/"). */
       serialize: (item) => {
         const u = new URL(item.url);

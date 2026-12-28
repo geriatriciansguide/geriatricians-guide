@@ -206,6 +206,7 @@ function screenIntro() {
       <button class="btn btn--primary" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
     </div>
     <p class="iit-consent-hint"${consented ? ' hidden' : ''}>Check the box above to begin.</p>
+    <p class="iit-consent-note">Ten questions, about 5 minutes. ${ungated() ? '' : 'You\u2019ll enter an email address to see your results. '}Your answers stay in this browser.</p>
   </section>`;
 }
 
@@ -282,7 +283,8 @@ function screenEmail() {
     <p class="iit-eyebrow">That\u2019s all ten</p>
     <h2 class="iit-email-title">Your results are ready.</h2>
     <div class="iit-title-rule"></div>
-    <p class="iit-email-body">Enter your email to see them. Your answers stay in this browser \u2014 they are never sent anywhere or tied to your email. You can print the results from the next screen.</p>
+    <p class="iit-email-body"><strong>If your loved one has sudden confusion, a recent head injury, or seems seriously unwell, don\u2019t wait for these results.</strong> Call their doctor now, or call 911.</p>
+    <p class="iit-email-body">Enter your email to see them. Your answers stay in this browser. They are never sent anywhere or tied to your email. You can print the results from the next screen.</p>
 
     <div class="iit-mailme">
       <div class="iit-mailme__rule"></div>
@@ -357,14 +359,14 @@ function screenResult() {
         <p class="iit-next-block-eyebrow">Free guide</p>
         <h3 class="iit-next-block-title">Starting the Conversation</h3>
         <p class="iit-next-block-body">A step-by-step guide to raising this with your loved one \u2014 so the decision is made with them, not around them.</p>
-        <a class="iit-next-block-btn iit-next-block-btn--guide" href="${LINKS.startingTheConversation}">Get the guide ${ICON.arrowRight}</a>
+        <a class="iit-next-block-btn iit-next-block-btn--guide" href="${ungated() ? '/downloads/starting-the-conversation.pdf' : LINKS.startingTheConversation}">Get the guide ${ICON.arrowRight}</a>
       </div>
 
       ${ungated() ? '' : `<div class="iit-next-block iit-next-block--book">
         <p class="iit-next-block-eyebrow">The complete resource</p>
         <h3 class="iit-next-block-title">The Long Road</h3>
         <p class="iit-next-block-sub">A Geriatrician\u2019s Complete Guide to Senior Care Decisions</p>
-        <p class="iit-next-block-body">Chapter 4 goes deeper into the ten questions you just answered \u2014 how to see what\u2019s actually happening, how much time you have before this becomes urgent, and what to do if you\u2019re met with resistance. When you\u2019re ready, the rest of the book is waiting: the financial mechanics, what to look for once you\u2019re touring, and how to keep advocating for your loved one through whatever comes next.</p>
+        <p class="iit-next-block-body">Chapters 3 through 7 go deeper into the ten questions you just answered \u2014 how to see what\u2019s actually happening, how much time you have before this becomes urgent, and what to do if you\u2019re met with resistance. When you\u2019re ready, the rest of the book is waiting: the financial mechanics, what to look for once you\u2019re touring, and how to keep advocating for your loved one through whatever comes next.</p>
         <a class="iit-next-block-btn iit-next-block-btn--book" href="${LINKS.theLongRoad}">Get The Long Road ${ICON.arrowRight}</a>
       </div>`}
     </div>
@@ -520,6 +522,10 @@ function onSubmit(e) {
   if (!field || !field.value) return;
   window.ggKitSubmit(form, function () {
     sentTo = field.value;
+    emailed = true;
+    render();
+  }, function () {
+    // The signup service failed, not the reader: never hold the results back for that.
     emailed = true;
     render();
   });

@@ -5,6 +5,6 @@
 # Nothing paid is hosted on this site; the book is delivered by email after checkout.
 
 User-agent: *
-Disallow: /admin/
+Allow: /
 
 Sitemap: https://www.geriatriciansguide.com/sitemap-index.xml

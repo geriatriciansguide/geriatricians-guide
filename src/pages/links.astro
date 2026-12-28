@@ -1,0 +1,33 @@
+---
+/* The one address in the Instagram bio. Free tools come from src/data/magnets.ts, so a new
+   tool appears here once it is published. The articles are the ones the posts point to. */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { liveMagnets } from '../data/magnets';
+import { livePosts } from '../lib/blog';
+
+const FEATURED = ['placement-agency-vs-care-manager', 'does-medicare-cover-assisted-living'];
+const posts = await livePosts();
+const articles = FEATURED.flatMap((slug) => posts.filter((p) => p.slug === slug));
+const free = [
+  { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions, about 5 minutes, and a plain answer about what to do next.' },
+  ...liveMagnets.map((m) => ({ href: `/${m.slug}`, name: m.name, text: m.card })),
+  { href: '/the-long-road#free-chapter', name: 'Chapter 11 of The Long Road', text: 'What senior care actually costs.' },
+];
+---
+<BaseLayout title="Links | The Geriatrician’s Guide" description="Free tools, a free chapter, and articles on senior care decisions from a geriatrician. No commissions. No facility money. Ever." noindex analytics>
+  <section class="band band--dark on-dark">
+    <div class="links">
+      <h1>Free tools and articles from a geriatrician</h1>
+      <h2 class="eyebrow">Free downloads and assessment</h2>
+      <ul>{free.map((l) => <li><a href={l.href}><b>{l.name}</b><span>{l.text}</span></a></li>)}</ul>
+      <h2 class="eyebrow">From the posts</h2>
+      <ul>
+        {articles.map((p) => <li><a href={`/blog/${p.slug}`}><b>{p.data.title}</b></a></li>)}
+        <li><a href="/blog"><b>All articles</b></a></li>
+      </ul>
+      <h2 class="eyebrow">The complete guide</h2>
+      <ul><li><a href="/the-long-road"><b>The Long Road</b><span>41 chapters, from the first signs through hospice.</span></a></li></ul>
+      <p style="margin-top: 32px; font-size: 17px">No placement commissions. No facility money. Ever.<br />Content is for general education only, not medical advice.</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostList from '../../components/PostList.astro';
+import Icon from '../../components/Icon.astro';
 import ThemeToggle from '../../components/ThemeToggle.astro';
 import { articlesOnly, HUB_SLUG, livePosts, liveTopics } from '../../lib/blog';
 import { collection } from '../../lib/schema';
@@ -25,6 +26,7 @@ const topics = liveTopics(posts);
     <nav aria-labelledby="topics"><h2 class="eyebrow" id="topics">Browse by topic</h2>
       <ul class="topic-list">{topics.map((t) => <li><a href={`/blog/topic/${t.slug}`}>{t.name}</a></li>)}</ul></nav>
     <PostList posts={posts} />
+    <div class="tool-strip"><p>Printable tools for the conversation, the tour, and the medication list.</p><a class="btn btn--primary" href="/#free-tools">See all the free tools <Icon name="arrow" /></a></div>
   </div>
 </div>
 </BaseLayout>

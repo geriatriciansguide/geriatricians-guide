@@ -28,12 +28,13 @@ const { thanks } = m;
       ))}
     </ul>
     <p class="note-box" set:html={thanks.inbox} />
-    <div class="next-step">
-      <img class="cover next-step__image" src={thanks.next.image} alt={thanks.next.alt} width="380" height="492" loading="lazy" />
+    <div class="next-step" style={thanks.next.image ? undefined : 'display: block'}>
+      {thanks.next.image && <img class="cover next-step__image" src={thanks.next.image} alt={thanks.next.alt} width="380" height="492" loading="lazy" />}
       <div>
         <h2>{thanks.next.title}</h2>
         <p>{thanks.next.text}</p>
         <a class="btn btn--primary" href={thanks.next.href}>{thanks.next.button} <Icon name="arrow" /></a>
+        {thanks.next.more && <p style="margin-top: 16px" set:html={thanks.next.more} />}
       </div>
     </div>
   </div>

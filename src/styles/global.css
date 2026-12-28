@@ -430,3 +430,20 @@ main:focus { outline: none; }
   .site-header, .site-footer, .theme-toggle, .read-next, .post-cta, .skip-link { display: none !important; }
   .article, .article__sheet, .article__head, .sheet { background: none !important; box-shadow: none !important; margin: 0 !important; color: #000; }
 }
+
+.book-hero__format { margin-top: 16px; font-size: 17px; color: var(--on-dark-soft); }
+.tool-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; margin: 28px 0; padding: 22px 26px; background: var(--midnight-tint); border-left: 2px solid var(--midnight); }
+.tool-strip p { flex: 1 1 260px; }
+
+/* ---- Links page (Instagram bio) ---- */
+.links { max-width: 560px; margin: 0 auto; }
+.links h1 { font-size: 34px; line-height: 1.2; }
+.links h2 { margin: 34px 0 4px; }
+.links ul { list-style: none; }
+.links li a { display: block; margin-top: 12px; padding: 16px 20px; background: var(--midnight-90); border-left: 3px solid var(--terra); border-radius: 0 var(--radius) var(--radius) 0; color: var(--fog); text-decoration: none; }
+.links li a:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.links li b { display: block; font-family: var(--font-serif); font-weight: 500; font-size: 21px; line-height: 1.35; }
+.links li span { font-size: 17px; line-height: 1.5; color: var(--on-dark-body); }
+.look-inside { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; max-width: 620px; margin-top: 32px; }
+.look-inside img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow-card); }
+.look-inside figcaption { grid-column: 1 / -1; font-size: 17px; color: var(--muted); }

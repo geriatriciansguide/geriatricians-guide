@@ -23,7 +23,7 @@ To see the site as it will look on a later date: `PREVIEW_DATE=2027-03-01 npm ru
 | Plausible script, Search Console code | `src/data/site.ts` |
 | Free tools (landing and thank-you pages) | `src/data/magnets.ts` |
 | Topics | `src/data/topics.ts` |
-| Articles | `src/content/blog/*.md`, or the dashboard at `/admin` |
+| Articles | `src/content/blog/*.md` |
 | Colors and type (Brand Spec v3.0) | `src/styles/global.css` |
 | Redirects | `public/_redirects` |
 | Terms, Privacy, Disclaimer | `src/pages/` (attorney text, do not reword) |
@@ -45,7 +45,9 @@ Articles can change their wording as others are released:
 A plain link to an article that isn't live yet shows as ordinary text until it is.
 
 To bring in finished source files: `node scripts/import-posts.mjs <folder>` (add `--draft` to hold them).
-To move launch day: `node scripts/set-launch-date.mjs 2027-01-04`
+Merging to `main` is the launch: the public domain opens and every launch article shows. Before
+merging, run `node scripts/set-launch-date.mjs <that day>`, which also sets the Last Modified date on
+Terms and Privacy, and confirm `src/data/checkout.ts` holds the live Stripe link.
 
 ## Adding a free tool
 

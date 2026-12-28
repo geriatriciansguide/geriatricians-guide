@@ -8,7 +8,9 @@ export interface Magnet {
   slug: string;
   formId: string;
   name: string;
-  kind: string;            // small label above the headline
+  headline: string;        // the page's headline: what it does for the reader
+  title: string;           // browser tab and search results, under 60 characters
+  kind: string;            // small label above the headline, after the name
   description: string;     // search results and link previews
   card: string;            // one or two sentences on the home page
   cardLabel: string;
@@ -24,12 +26,12 @@ export interface Magnet {
     tip: string;
     files: { name: string; file: string; text: string }[];
     inbox: string;
-    next: { title: string; text: string; href: string; button: string; image: string; alt: string };
+    next: { title: string; text: string; href: string; button: string; image?: string; alt?: string; more?: string };
   };
 }
 
 const SENDER = 'dr.genualdi@geriatriciansguide.com';
-const INBOX = `A copy is also on its way to your inbox from <strong>${SENDER}</strong>. If you don’t see it in a few minutes, check your spam or promotions folder, and add the address to your contacts.`;
+const INBOX = (what: string) => `Confirm your email in the message from <strong>${SENDER}</strong> and I’ll send a link to ${what} there too, along with a few short follow-up notes. Not there in a few minutes? Check your spam or promotions folder.`;
 const COVER_ALT = 'Cover of The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions, by Michael D. Genualdi, MD';
 
 export const MAGNETS: Magnet[] = [
@@ -37,33 +39,36 @@ export const MAGNETS: Magnet[] = [
     slug: 'starting-the-conversation',
     formId: '9942293', // Kit tags starting-conversation-lead and sends the PDF
     name: 'Starting the Conversation',
+    headline: 'How to tell a loved one it may be time for senior living',
+    title: 'Talking to a Loved One About Senior Living: Free Guide',
     kind: 'Free guide',
     description: 'A free six-step guide to telling a loved one it may be time to consider senior living, from a geriatrician who has watched these conversations go well and badly.',
-    card: 'How to raise a move with your loved one and your siblings without it becoming an ultimatum.',
+    card: 'How to raise a move with your loved one without it becoming an ultimatum.',
     cardLabel: 'Start the conversation',
     lede: 'The most important conversation in this whole process isn’t with your siblings, or the financial advisor, or the admissions director. It’s with your loved one.',
     body: 'This guide prepares you for one specific conversation: telling your loved one it may be time to consider senior living, and inviting them to think about it with you. It won’t script what you say. It gives you six steps, in the order they tend to come up, built from what I’ve seen work and what I’ve seen backfire in exam rooms and living rooms.',
     formLine: 'Enter your email and download the printable guide right away.',
     insideLabel: 'The six steps',
     inside: [
-      { title: 'Choose the moment, when you can.' },
-      { title: 'Go in to listen, not to convince.' },
-      { title: 'Name the feeling before the facts.' },
-      { title: 'Complete and bring the Is It Time? assessment.' },
-      { title: 'Expect more than one conversation.' },
-      { title: 'When you’re met with resistance.' },
+      { title: 'Choose the moment, when you can.', text: 'A calm setting with no clock running, before a crisis picks the moment for you.' },
+      { title: 'Go in to listen, not to convince.', text: 'The goal of the first conversation isn’t a decision. It’s to open a door and leave it open.' },
+      { title: 'Name the feeling before the facts.', text: 'What to say, and what not to say, so your loved one doesn’t feel accused.' },
+      { title: 'Bring the assessment, but don’t lead with it.', text: 'Offer Is It Time? as something you did yourself, then compare answers.' },
+      { title: 'Expect more than one conversation.', text: 'Planting the idea usually works better than pushing for an answer in one sitting.' },
+      { title: 'When you’re met with resistance.', text: 'Three things that help when the answer is no.' },
     ],
     coverAlt: 'Cover of the Starting the Conversation guide',
     thanks: {
       title: 'Your guide is ready.',
       intro: 'Read it once straight through before your first conversation, then keep it close.',
       tip: 'One thing to do first: write down your actual opening sentence, and make sure it leads with your worry rather than their failures.',
-      files: [{ name: 'Starting the Conversation', file: 'starting-the-conversation.pdf', text: 'Six steps, printable, with space to write your opening sentence before you say it out loud.' }],
-      inbox: INBOX,
+      files: [{ name: 'Starting the Conversation', file: 'starting-the-conversation.pdf', text: 'Six steps, printable, with a prompt to write your opening sentence before you say it out loud.' }],
+      inbox: INBOX('the guide'),
       next: {
-        title: 'When you’re ready to tour',
-        text: 'The Tour Day Kit is the 57 questions I would ask on a community tour, plus a pocket card to bring inside, a sheet for your notes, and a scorecard to compare communities side by side. It’s free too.',
-        href: '/tour-kit', button: 'Get the Tour Day Kit', image: '/images/tools/tour-kit.webp', alt: 'Cover of The Tour Day Checklist',
+        title: 'Before the conversation',
+        text: 'Step 4 uses the Is It Time? assessment. Answer the ten questions yourself first, then invite your loved one to do the same, and compare.',
+        href: '/is-it-time', button: 'Take the assessment',
+        more: 'Already past the conversation? <a class="prose-link" href="/tour-kit">Get the Tour Day Kit</a>, or see what’s in <a class="prose-link" href="/the-long-road"><em>The Long Road</em></a>.',
       },
     },
   },
@@ -71,7 +76,9 @@ export const MAGNETS: Magnet[] = [
     slug: 'tour-kit',
     formId: '9942300', // Kit tags tour-kit-lead and sends the four PDFs
     name: 'The Tour Day Kit',
-    kind: 'Free download · 4 printable tools',
+    headline: '57 questions to ask before you choose a senior living community',
+    title: 'Free Assisted Living Tour Checklist: 57 Questions to Ask',
+    kind: 'Free download',
     description: 'Four free printable tools for touring a senior living community: a 57-question checklist, a pocket card, a notes sheet, and a scorecard to compare your finalists.',
     card: 'What to ask, what to watch for, and how to compare communities after the visits blur together.',
     cardLabel: 'Tour communities',
@@ -96,7 +103,7 @@ export const MAGNETS: Magnet[] = [
         { name: 'The Tour Notes', file: 'tour-notes.pdf', text: 'One sheet per community, filled in as you walk.' },
         { name: 'The Community Scorecard', file: 'community-scorecard.pdf', text: 'Fill one out soon after each tour, then compare.' },
       ],
-      inbox: INBOX,
+      inbox: INBOX('all four tools'),
       next: {
         title: 'The rest of the decision',
         text: 'The Kit covers one day. The Long Road covers what surrounds it: what care costs, how to pay for it, what the contract really says, memory care, and everything after the move.',
@@ -108,7 +115,9 @@ export const MAGNETS: Magnet[] = [
     slug: 'medication-audit',
     formId: '9964133', // Kit tags medication-audit-lead; confirming the email sends the links
     name: 'The Medication Audit Kit',
-    kind: 'Free download · 2 printable tools',
+    headline: 'Does every medication your loved one takes still have a reason?',
+    title: 'Free Medication List and Review Checklist for Older Adults',
+    kind: 'Free download',
     description: 'Two free printable tools for reviewing a loved one’s medications: the nine-step review a geriatrician runs with every new patient, and one complete medication list.',
     card: 'The nine-step review I run with every new patient, and one list for every prescription and supplement.',
     cardLabel: 'Check the medications',
@@ -117,7 +126,7 @@ export const MAGNETS: Magnet[] = [
     formLine: 'Enter your email and download both tools right away.',
     insideLabel: 'What’s in the kit',
     inside: [
-      { title: 'The Medication Audit', text: 'Nine steps. It starts with one complete list, then checks who’s managing it, what’s on the Beers Criteria, and whether what’s actually given matches what was ordered. It ends with how often to run it again.' },
+      { title: 'The Medication Audit', text: 'Nine steps. It starts with one complete list, then checks who’s managing it, what’s on the Beers Criteria (the American Geriatrics Society’s list of medications that deserve a second look in older adults), and whether what’s actually given matches what was ordered. It ends with how often to run it again.' },
       { title: 'The Medication List', text: 'One current record of every medication, dose, and prescriber, plus allergies and intolerances. Update it whenever something changes, and bring it to every appointment.' },
     ],
     coverAlt: 'First page of The Medication Audit',
@@ -129,10 +138,10 @@ export const MAGNETS: Magnet[] = [
         { name: 'The Medication Audit', file: 'medication-audit.pdf', text: 'Nine steps, from building the full list to deciding how often to run it again.' },
         { name: 'The Medication List', file: 'medication-list.pdf', text: 'Every medication, dose, and prescriber in one place.' },
       ],
-      inbox: `Confirm your email in the message from <strong>${SENDER}</strong> and you’ll get links to both tools there too. I’ll also follow up on what senior care actually costs and where Medicare stops paying. Not there in a few minutes? Check your spam or promotions folder.`,
+      inbox: INBOX('both tools'),
       next: {
         title: 'The reasoning behind the Audit',
-        text: 'Chapter 25 of The Long Road goes deeper into every step. The rest of the book covers what surrounds it: whether it’s time to make a move, what care costs, how to choose well, and what to watch for once your loved one has moved in.',
+        text: 'Chapter 25 of The Long Road gives the reasoning behind the Audit. The rest of the book covers what surrounds it: whether it’s time to make a move, what care costs, how to choose well, and what to watch for once your loved one has moved in.',
         href: '/the-long-road', button: 'See what’s in The Long Road', image: '/images/the-long-road-cover.webp', alt: COVER_ALT,
       },
     },

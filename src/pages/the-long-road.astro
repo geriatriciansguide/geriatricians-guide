@@ -5,7 +5,7 @@ import EmailForm from '../components/EmailForm.astro';
 import Icon from '../components/Icon.astro';
 import { book, faqPage } from '../lib/schema';
 
-const title = 'The Long Road: A Complete Guide to Senior Care Decisions | The Geriatrician’s Guide';
+const title = 'The Long Road: A Geriatrician’s Book on Senior Care';
 const description = 'One book for every stage of a loved one’s care: when it’s time, what it costs, how to tour, what to sign, dementia, and the end of life. 41 chapters by a geriatrician. $97.';
 
 const parts = [
@@ -32,7 +32,7 @@ const inside = [
 const faq = [
   { q: 'How do I get the book?', a: 'It’s a PDF. After you check out, an email from dr.genualdi@geriatriciansguide.com brings your download links for the book and the printable tools that come with it, usually within a few minutes. You can read it on any phone, tablet, or computer, or print it.' },
   { q: 'Do I have to read it start to finish?', a: 'No. It’s written to be read out of order. Every chapter opens with what it answers, who it’s for, and when you need it, and closes with one action to take this week. Start at the stage you’re in.' },
-  { q: 'What if we’re already past the move?', a: 'Then start with Part IV. More than half the book covers what happens after move-in, including dementia, hospitalizations, a placement that stops working, and the end of life.' },
+  { q: 'What if we’re already past the move?', a: 'Then start with Part IV. Parts IV through VI cover what comes after move-in, including hospitalizations, dementia, a community that stops working out, and the end of life.' },
   { q: 'Do the rules apply in my state?', a: 'The book is written for the United States. Medicaid, licensing, and some legal documents vary by state, and the book tells you where they do and who to ask locally.' },
   { q: 'Is this medical advice?', a: 'No. Content is for general education only, not medical advice. It’s meant to help you walk into conversations with your loved one’s doctors, attorney, and advisors knowing what to ask.' },
 ];
@@ -49,6 +49,7 @@ const faq = [
           <a class="btn btn--on-dark" href="#buy">Get the book, $97 <Icon name="arrow" /></a>
           <a class="textlink" href="#free-chapter">Read Chapter 11 free</a>
         </div>
+        <p class="book-hero__format">A PDF, delivered by email. Read it on any phone, tablet, or computer, or print it.</p>
       </div>
       <img class="cover book-hero__figure" src="/images/the-long-road-cover.webp" alt="Cover of The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions, by Michael D. Genualdi, MD" width="760" height="983" fetchpriority="high" />
     </div>
@@ -64,6 +65,11 @@ const faq = [
     <div class="book-section">
       <h2 class="section-head">What you&rsquo;ll find inside</h2>
       <ul class="dash-list">{inside.map((t) => <li>{t}</li>)}</ul>
+      <figure class="look-inside">
+        <img src="/images/inside-3.webp" alt="A page from Chapter 11: the story of a patient whose monthly bill rose by thousands of dollars within eighteen months" width="760" height="984" loading="lazy" />
+        <img src="/images/inside-4.webp" alt="A page from Chapter 11 comparing all-inclusive pricing with a base rate plus care-level fees" width="760" height="984" loading="lazy" />
+        <figcaption>Two pages from Chapter 11, which you can read free below.</figcaption>
+      </figure>
     </div>
 
     <div class="book-section">
@@ -86,7 +92,10 @@ const faq = [
             <li>The Is It Time? assessment and the Starting the Conversation guide</li>
           </ul>
         </div>
-        <BuyBox />
+        <div>
+          <BuyBox />
+          <p style="margin-top: 14px; font-size: 17px">Want to read a chapter first? <a class="prose-link" href="#free-chapter">Chapter 11 is free.</a></p>
+        </div>
       </div>
     </div>
 
@@ -111,7 +120,7 @@ const faq = [
       <div>
         <p class="eyebrow">Not sure yet?</p>
         <h2>Read Chapter 11 free: what senior care actually costs</h2>
-        <p>Enter your email, confirm it, and the chapter arrives in your inbox. No spam, no placement calls. Unsubscribe anytime.</p>
+        <p>Enter your email, confirm it, and the chapter arrives in your inbox. I&rsquo;ll also send a few short follow-up notes, including about my book. No spam, no placement calls. Unsubscribe anytime.</p>
         <!-- Kit form 9942260: tags the subscriber and sends the chapter once the address is confirmed. -->
         <EmailForm id="fc-form" formId="9942260" track="Free chapter">Check your inbox. Click the confirmation link and the chapter is on its way.</EmailForm>
       </div>

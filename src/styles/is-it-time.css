@@ -331,6 +331,7 @@
 .iit-consent-check { align-items: flex-start; font-size: 16px; margin-bottom: 24px; }
 .iit-consent-check span:last-child { font-weight: 600; }
 .iit-cta-row button[disabled] { opacity: 0.4; cursor: not-allowed; }
+.iit-consent-note { font-size: 17px; color: var(--muted); margin-top: 12px; }
 .iit-consent-hint { font-family: var(--font-sans); font-weight: 400; font-size: 15px; color: var(--muted); margin-top: 12px; }
 @media (max-width: 700px) { .iit-consent-body { padding: 18px 20px; } }
 

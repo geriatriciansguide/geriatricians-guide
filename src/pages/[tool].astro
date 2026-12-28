@@ -7,15 +7,15 @@ import { liveMagnets, type Magnet } from '../data/magnets';
 export const getStaticPaths = () => liveMagnets.map((m) => ({ params: { tool: m.slug }, props: { m } }));
 const { m } = Astro.props as { m: Magnet };
 ---
-<BaseLayout title={`${m.name}, Free from a Geriatrician | The Geriatrician’s Guide`} description={m.description}>
+<BaseLayout title={m.title} description={m.description}>
   <section class="band band--dark on-dark">
     <div class="magnet-hero">
       <div>
-        <p class="eyebrow">{m.kind}</p>
-        <h1>{m.name}</h1>
+        <p class="eyebrow">{m.name} · {m.kind}</p>
+        <h1>{m.headline}</h1>
         <p class="magnet-hero__lede">{m.lede}</p>
         <div class="magnet-hero__form" id="get">
-          <p>{m.formLine} No spam, no placement calls. Unsubscribe anytime.</p>
+          <p>{m.formLine} I’ll also send a few short follow-up notes, including about my book. No spam, no placement calls. Unsubscribe anytime.</p>
           <EmailForm id="tool-form" formId={m.formId} next={`/${m.slug}/thanks`} track={m.name} />
         </div>
       </div>

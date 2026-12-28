@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostList from '../../../components/PostList.astro';
+import Icon from '../../../components/Icon.astro';
 import ThemeToggle from '../../../components/ThemeToggle.astro';
 import { articlesOnly, HUB_SLUG, livePosts, liveTopics } from '../../../lib/blog';
 import { breadcrumbs, collection } from '../../../lib/schema';
@@ -25,6 +26,7 @@ const items = topic.posts.map((p) => ({ title: p.data.title, path: `/blog/${p.sl
       <p class="article__sub">{topic.description}</p>
     </header>
     <PostList posts={topic.posts} showTopic={false} />
+    <div class="tool-strip"><p>{topic.tool.text}</p><a class="btn btn--primary" href={topic.tool.href}>{topic.tool.button} <Icon name="arrow" /></a></div>
     {hub && <a class="guide-card" style="margin: 20px 0 28px" href={`/blog/${hub.slug}`}><p class="eyebrow">Not sure where to start?</p><h2>{hub.data.title}</h2><span>Find your stage</span></a>}
   </div>
 </div>

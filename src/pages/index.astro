@@ -5,11 +5,11 @@ import { liveMagnets } from '../data/magnets';
 import { HUB_SLUG, articlesOnly, livePosts } from '../lib/blog';
 
 const title = 'The Geriatrician’s Guide | Independent Guidance on Senior Care Decisions';
-const description = 'Free tools and a complete guide to senior care decisions: when it’s time, what it costs, and how to choose a community. Written by a geriatrician. No placement commissions. No facility money. Ever.';
+const description = 'Free tools and a complete guide from a geriatrician: when it’s time, what care costs, how to choose a community. No commissions. No facility money. Ever.';
 const posts = await livePosts();
 const hub = posts.find((p) => p.slug === HUB_SLUG);
 const recent = articlesOnly(posts).slice(0, 4);
-const isItTime = { slug: 'is-it-time', name: 'Is It Time?', cardLabel: 'Is it time?', card: 'Ten questions on safety, memory, daily tasks, and caregiver strain. You get a plain answer: what to do next.', kind: 'Free assessment · about 10 minutes' };
+const isItTime = { slug: 'is-it-time', name: 'Is It Time?', cardLabel: 'Is it time?', card: 'Ten questions on safety, memory, daily tasks, and caregiver strain. You get a plain answer: what to do next.', kind: 'Free assessment · about 5 minutes' };
 const tools = [isItTime, ...liveMagnets];
 ---
 <BaseLayout title={title} description={description}>

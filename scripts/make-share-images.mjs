@@ -18,9 +18,9 @@ const cards = [
   { slug: 'the-long-road', label: 'The complete guide', title: 'The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions', image: cover },
   { slug: 'is-it-time', label: 'Free assessment', title: 'Is It Time? Ten questions, and a plain answer about what to do next.' },
   { slug: 'blog', label: 'Articles', title: 'A geriatrician’s articles on senior care decisions' },
-  { slug: 'starting-the-conversation', label: 'Free guide', title: 'Starting the Conversation: six steps to prepare for the hardest talk', image: picture('tools/starting-the-conversation.webp') },
-  { slug: 'tour-kit', label: 'Free download', title: 'The Tour Day Kit: 57 questions a geriatrician would ask', image: picture('tools/tour-kit.webp') },
-  { slug: 'medication-audit', label: 'Free download', title: 'The Medication Audit Kit: the nine-step review I run with every new patient', image: picture('tools/medication-audit.webp') },
+  { slug: 'starting-the-conversation', label: 'Free guide', title: 'How to tell a loved one it may be time for senior living', image: picture('tools/starting-the-conversation.webp') },
+  { slug: 'tour-kit', label: 'Free download', title: '57 questions to ask before you choose a senior living community', image: picture('tools/tour-kit.webp') },
+  { slug: 'medication-audit', label: 'Free download', title: 'Does every medication your loved one takes still have a reason?', image: picture('tools/medication-audit.webp') },
 ];
 for (const file of fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith('.md'))) {
   const text = fs.readFileSync(`${POSTS_DIR}/${file}`, 'utf8');

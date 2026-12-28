@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = 'dist';
-const pages = fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html') && !f.startsWith('admin'));
+const pages = fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('.html'));
 const html = Object.fromEntries(pages.map((f) => ['/' + f.replace(/(^|\/)index\.html$/, '').replace(/\.html$/, ''), fs.readFileSync(path.join(root, f), 'utf8')]));
 const redirects = new Set(fs.readFileSync(`${root}/_redirects`, 'utf8').split('\n').filter((l) => l.startsWith('/')).map((l) => l.split(/\s+/)[0]));
 const problems = [];
