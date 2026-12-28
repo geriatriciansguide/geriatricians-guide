@@ -143,7 +143,7 @@ Skilled nursing facilities and home health agencies must give a similar notice b
 Medicare is generous with medicine and silent on the cost of daily care. Once you stop expecting it to be something it isn't, you can plan around the gap instead of being ambushed by it. For the other decisions that come with this one, start at [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
 
 <aside class="post-cta" aria-label="Free tool">
-<p class="post-cta__title">If Medicare isn’t the backstop, something has to be, and that chapter is free.</p>
+<p class="post-cta__title">Medicare won’t pay the monthly bill. See how that bill grows, in a free chapter.</p>
 
 Chapter 11 of *The Long Road* covers what assisted living and memory care cost, and why the first bill is rarely the one you keep paying. It tells one family’s story in full, from a careful choice to a bill that kept climbing, and what it taught me. It also shows when an all-inclusive monthly rate turns out cheaper than a lower base rate with care fees added on, which fee schedule to get in writing before anyone signs, and when a fee-only fiduciary is worth bringing in. No charge; it’s one of forty-one chapters in the full book.
 
