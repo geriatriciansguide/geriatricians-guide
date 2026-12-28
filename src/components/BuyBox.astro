@@ -1,0 +1,15 @@
+---
+/* Price, agreement line, button and order notice. The notices are attorney text: leave the wording alone. */
+import Icon from './Icon.astro';
+import { CHECKOUT_URL } from '../data/checkout';
+interface Props { button?: string }
+const { button = 'Buy Now' } = Astro.props;
+---
+<div class="buy-box">
+  <p class="buy-box__price">$97 <span>one-time payment</span></p>
+  <p class="buy-agree">By clicking {button}, you agree to the <a href="/terms">Terms of Use</a> and <a href="/privacy">Privacy Policy</a>.</p>
+  <a class="btn btn--primary" href={CHECKOUT_URL} data-track="Buy click">{button} <Icon name="arrow" /></a>
+  <div class="buy-terms">
+    <p>All sales final, except as provided in Link&rsquo;s refund policy. By purchasing, you represent that you are at least 18 years old. Your card or bank statement will show this charge as LINK.COM*.</p>
+  </div>
+</div>

@@ -6,7 +6,7 @@ backend:
   name: git-gateway
   branch: main
 
-# Commit straight to the live site. No draft/review queue — hit Publish and it goes live.
+# Commit straight to the live site. No draft/review queue — hit Publish and it goes live (on its publish date, if that is later).
 publish_mode: simple
 
 # Where uploaded images are stored and how they are referenced in markdown.
@@ -36,7 +36,7 @@ collections:
       - name: "title"
         label: "Title"
         widget: "string"
-        hint: "Sentence case. The headline as it appears on the page and in the browser tab."
+        hint: "The headline as it appears on the page and in the browser tab."
 
       - name: "slug"
         label: "URL slug"
@@ -47,46 +47,79 @@ collections:
       - name: "pubDate"
         label: "Publish date"
         widget: "datetime"
+        format: "YYYY-MM-DD"
         date_format: "YYYY-MM-DD"
         time_format: false
         picker_utc: true
-        hint: "The date shown in the byline. Also sets the order on the Articles page."
+        hint: "The article goes live early that morning, Pacific time. A future date schedules it."
+
+      - name: "draft"
+        label: "Draft"
+        widget: "boolean"
+        default: false
+        required: false
+        hint: "On: the article stays off the site whatever its date says."
 
       - name: "updated"
         label: "Last updated"
         widget: "datetime"
+        format: "YYYY-MM-DD"
         date_format: "YYYY-MM-DD"
         time_format: false
         picker_utc: true
         required: false
-        hint: "Optional. If set, the byline shows “Last updated Month Year” instead of the publish date."
+        hint: "Optional. Set it when you revise an article. The byline shows the month and year."
 
       - name: "description"
         label: "Description"
         widget: "text"
-        hint: "One sentence. Shows in search results, link previews, and the article list. Lead with a number when you can."
+        hint: "One sentence, under 160 characters. Shows in search results, link previews, and the article list."
+
+      - name: "topic"
+        label: "Topic"
+        widget: "select"
+        required: false
+        options: ["Warning Signs", "Hard Conversations", "Care Options", "Costs & Contracts", "Choosing a Community", "After the Move", "End of Life", "Caregiver Support"]
+        hint: "Every article gets one. It sets the label above the headline and the topic page it appears on."
 
       - name: "lead"
         label: "Lead paragraph"
         widget: "text"
         required: false
-        hint: "Optional. The short italic intro that sits under the headline, set in the serif. Plain text — no formatting needed."
+        hint: "Optional. A short intro under the headline. Plain text."
 
-      - name: "eyebrow"
-        label: "Topic label"
-        widget: "string"
+      - name: "order"
+        label: "Order"
+        widget: "number"
+        value_type: "int"
+        default: 50
         required: false
-        hint: "Optional. Short tracked label above the headline, e.g. Contracts · Money."
+        hint: "Only matters for articles released on the same day. Lower numbers come first."
+
+      - name: "hub"
+        label: "Stage-by-stage guide"
+        widget: "hidden"
+        required: false
 
       - name: "related"
-        label: "Keep reading (slug)"
-        widget: "string"
+        label: "Read next (slugs)"
+        widget: "list"
         required: false
-        hint: "Optional. URL slug of the article to suggest at the end. Leave blank to suggest the next-older article automatically."
+        hint: "Optional. Slugs of articles to suggest at the end, separated by commas. Left blank, the page picks three itself."
+
+      - name: "faq"
+        label: "FAQ for search engines"
+        widget: "list"
+        required: false
+        collapsed: true
+        hint: "Must match what the article says. If you change a question heading or its first paragraph, change it here too."
+        fields:
+          - { name: "q", label: "Question", widget: "string" }
+          - { name: "a", label: "Answer", widget: "text" }
 
       - name: "body"
         label: "Article body"
         widget: "markdown"
-        hint: "Write normally. Use the Heading-2 style for section headings (the “1. …”, “2. …” pattern). The byline and medical disclaimer are added automatically."
+        hint: "Write normally. Use Heading 2 for section headings. The byline, author note and medical disclaimer are added automatically."
         buttons: ["bold", "italic", "link", "heading-two", "heading-three", "quote", "bulleted-list", "numbered-list"]
         editor_components: []

@@ -1,13 +1,8 @@
 /*
- * The one place the buy link for The Long Road lives. Every "Buy Now" /
- * "Get Instant Access" button imports CHECKOUT_URL from here.
+ * The buy link for The Long Road. Every buy button uses it.
  *
- * Launch is moving from Lemon Squeezy to Stripe Managed Payments.
- * Until the Stripe Payment Link exists, this still points at the Lemon Squeezy
- * checkout so the site keeps working if this change merges first.
- *
- * To switch: paste the Stripe Payment Link (https://buy.stripe.com/...) below.
- * In Stripe, set the Payment Link's "After payment" redirect to
+ * It still points at Lemon Squeezy. Before launch, replace it with the Stripe Payment Link
+ * (https://buy.stripe.com/...), and in Stripe set the link's after-payment redirect to
  * https://www.geriatriciansguide.com/the-long-road/order-complete
  */
 export const CHECKOUT_URL =

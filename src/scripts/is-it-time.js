@@ -148,6 +148,8 @@ let justPicked = null;                 // index of the question just answered (c
 let consented = false;
 /* Email gate between question 10 and the results. In memory only, like the clickwrap. */
 let emailed = false;
+/* Book buyers get a page without the email step (data-ungated on #iit-root). */
+const ungated = () => root.dataset.ungated === 'true';
 let sentTo = '';
 /* Host-relative legal links: static build uses .html pages, Astro build uses clean routes. */
 const HTML_HOST = location.pathname.indexOf('.html') !== -1;
@@ -157,6 +159,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const allAnswered = () => QUESTIONS.every((q) => answers[q.n] != null);
 const firstUnanswered = () => { const i = QUESTIONS.findIndex((q) => answers[q.n] == null); return i === -1 ? 0 : i; };
 let advanceTimer = null;
+let rendered = false; // the first render leaves focus where the browser put it
 
 /* ============================================================
    RENDER
@@ -200,7 +203,7 @@ function screenIntro() {
       <span>I agree to the <a href="${TERMS_HREF}">Terms of Use</a> and acknowledge this tool is for educational purposes, not medical advice.</span>
     </label>
     <div class="iit-cta-row">
-      <button class="btn btn--accent" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
+      <button class="btn btn--primary" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
     </div>
     <p class="iit-consent-hint"${consented ? ' hidden' : ''}>Check the box above to begin.</p>
   </section>`;
@@ -236,7 +239,7 @@ function screenQuestion() {
     <div class="iit-q-head">
       <div class="iit-q-num">${q.n}</div>
       <div>
-        <p class="iit-q-text">${esc(q.text)}</p>
+        <h2 class="iit-q-text">${esc(q.text)}</h2>
         ${checklist}
       </div>
     </div>
@@ -244,7 +247,7 @@ function screenQuestion() {
     <div class="iit-options">
       ${scale.map((s) => {
         const sel = answers[q.n] === s.v ? ' is-selected' : '';
-        return `<button class="iit-option${sel}" data-score="${s.v}" data-q="${q.n}">
+        return `<button class="iit-option${sel}" data-score="${s.v}" data-q="${q.n}" aria-pressed="${answers[q.n] === s.v}">
           <span class="iit-option-dot">${s.v}</span>
           <span>
             <span class="iit-option-label">${esc(s.label)}</span>
@@ -285,15 +288,15 @@ function screenEmail() {
       <div class="iit-mailme__rule"></div>
       <div class="iit-mailme__inner">
         <p class="iit-mailme__label">Enter your email to continue</p>
-        <p class="iit-mailme__sub">You\u2019ll also get the newsletter: what I see when I walk into a community, and what to ask before you sign anything. No spam, no placement calls. Unsubscribe anytime.</p>
+        <p class="iit-mailme__sub">I\u2019ll also send a few short follow-up notes on what usually comes next. No spam, no placement calls. Unsubscribe anytime.</p>
 
-        <!-- Kit form 9942282 \u2014 subscribes the reader to the newsletter only. No assessment
+        <p class="clickwrap clickwrap--dark clickwrap--above">By clicking Show my results, you agree to the <a href="${TERMS_HREF}">Terms of Use</a> and <a href="${TERMS_HREF.replace('terms','privacy')}">Privacy Policy</a>.</p>
+        <!-- Kit form 9942282 \u2014 tags the reader for a few follow-up emails. No assessment
              answers are transmitted: the results render in the browser either way. -->
         <form class="email-form email-form--dark" id="iit-results-form" action="https://app.kit.com/forms/9942282/subscriptions" method="post">
           <input type="email" name="email_address" placeholder="you@email.com" aria-label="Email address" required>
           <button type="submit">Show my results ${ICON.arrowRight}</button>
         </form>
-        <p class="clickwrap clickwrap--dark">By clicking Show my results, you agree to the <a href="${TERMS_HREF}">Terms of Use</a> and <a href="${TERMS_HREF.replace('terms','privacy')}">Privacy Policy</a>.</p>
         <p class="iit-mailme__fine">We never sell your personal information.</p>
       </div>
     </div>
@@ -357,13 +360,13 @@ function screenResult() {
         <a class="iit-next-block-btn iit-next-block-btn--guide" href="${LINKS.startingTheConversation}">Get the guide ${ICON.arrowRight}</a>
       </div>
 
-      <div class="iit-next-block iit-next-block--book">
+      ${ungated() ? '' : `<div class="iit-next-block iit-next-block--book">
         <p class="iit-next-block-eyebrow">The complete resource</p>
         <h3 class="iit-next-block-title">The Long Road</h3>
         <p class="iit-next-block-sub">A Geriatrician\u2019s Complete Guide to Senior Care Decisions</p>
         <p class="iit-next-block-body">Chapter 4 goes deeper into the ten questions you just answered \u2014 how to see what\u2019s actually happening, how much time you have before this becomes urgent, and what to do if you\u2019re met with resistance. When you\u2019re ready, the rest of the book is waiting: the financial mechanics, what to look for once you\u2019re touring, and how to keep advocating for your loved one through whatever comes next.</p>
         <a class="iit-next-block-btn iit-next-block-btn--book" href="${LINKS.theLongRoad}">Get The Long Road ${ICON.arrowRight}</a>
-      </div>
+      </div>`}
     </div>
 
     <div class="iit-actions">
@@ -388,11 +391,11 @@ function render() {
     screen = 'question';
     stepIdx = firstUnanswered();
   }
-  if (screen === 'result' && !emailed) html = screenEmail();
+  if (screen === 'result' && !emailed && !ungated()) html = screenEmail();
   else if (screen === 'result') html = screenResult();
   else if (screen === 'question') html = screenQuestion();
   else { screen = 'intro'; html = screenIntro(); }
-  root.innerHTML = html;
+  root.innerHTML = (screen === 'intro' ? '' : '<p class="visually-hidden" role="heading" aria-level="1">Is It Time?</p>') + html;
   const s = root.querySelector('.iit-screen');
   if (s) {
     // Force a reflow so the fade animation restarts on each screen swap.
@@ -407,7 +410,13 @@ function render() {
   const consentBox = root.querySelector('#iit-consent');
   if (consentBox) consentBox.checked = consented;
   save(KEY.screen, screen);
-  window.scrollTo({ top: 0, behavior: 'auto' });
+  // Move focus to the new screen's heading so keyboard and screen-reader users land on it.
+  if (rendered) {
+    const heading = root.querySelector('h1, h2');
+    if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({ preventScroll: true }); }
+  }
+  rendered = true;
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 function goToStep(i) {
@@ -426,6 +435,7 @@ function selectScore(n, v) {
   // reflect selection immediately
   root.querySelectorAll(`.iit-option[data-q="${n}"]`).forEach((b) => {
     b.classList.toggle('is-selected', Number(b.dataset.score) === v);
+    b.setAttribute('aria-pressed', Number(b.dataset.score) === v);
   });
   const fill = root.querySelector('.iit-progress-fill');
   if (fill) fill.style.width = Math.round(((stepIdx + 1) / QUESTIONS.length) * 100) + '%';

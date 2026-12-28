@@ -1,0 +1,28 @@
+# Puts scheduled articles live on their dates. Each article's date is its `pubDate`.
+# To release early or check that this works: Actions > Release scheduled articles > Run workflow.
+name: Release scheduled articles
+on:
+  schedule:
+    - cron: '23 13 * * *' # 5:23 AM Pacific in winter, 6:23 AM in summer
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/record-releases.mjs
+      - name: Commit if something was released
+        run: |
+          git add src/data/released.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Release scheduled article"
+          git push

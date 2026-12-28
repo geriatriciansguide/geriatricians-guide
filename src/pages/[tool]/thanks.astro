@@ -1,0 +1,40 @@
+---
+/* Unlisted download page, reached after the form. Kept out of search and the sitemap. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+import { liveMagnets, type Magnet } from '../../data/magnets';
+
+export const getStaticPaths = () => liveMagnets.map((m) => ({ params: { tool: m.slug }, props: { m } }));
+const { m } = Astro.props as { m: Magnet };
+const { thanks } = m;
+---
+<BaseLayout title={`${thanks.title.replace(/\.$/, '')} | The Geriatrician’s Guide`} description={thanks.intro} noindex>
+  <div class="sheet">
+    <p class="eyebrow">All set</p>
+    <h1 class="page-title">{thanks.title}</h1>
+    <div class="rule"></div>
+    <div class="stack">
+      <p>{thanks.intro}</p>
+      <p>{thanks.tip}</p>
+    </div>
+    <ul class="downloads">
+      {thanks.files.map((f) => (
+        <li>
+          <a href={`/downloads/${f.file}`} download={`${f.name}.pdf`}>
+            <span><span class="downloads__name">{f.name}</span><span class="downloads__desc">{f.text}</span></span>
+            <span class="downloads__action"><Icon name="download" size={16} /> Download</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="note-box" set:html={thanks.inbox} />
+    <div class="next-step">
+      <img class="cover next-step__image" src={thanks.next.image} alt={thanks.next.alt} width="380" height="492" loading="lazy" />
+      <div>
+        <h2>{thanks.next.title}</h2>
+        <p>{thanks.next.text}</p>
+        <a class="btn btn--primary" href={thanks.next.href}>{thanks.next.button} <Icon name="arrow" /></a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

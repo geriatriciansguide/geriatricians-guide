@@ -1,28 +1,32 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
 
-const title = "About — The Geriatrician's Guide";
-const description = "Michael D. Genualdi, MD is a Stanford-trained geriatrician. The Geriatrician's Guide takes no money from senior living operators.";
+const title = 'About Michael D. Genualdi, MD | The Geriatrician’s Guide';
+const description = 'Michael D. Genualdi, MD, is Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine. Why he wrote this guide, and who doesn’t pay for it.';
 ---
 <BaseLayout title={title} description={description}>
-  <div class="wrap section">
-
-    <img class="about-photo" src="/images/author-genualdi.png" alt="Michael D. Genualdi, MD" width="928" height="1152" />
-
-    <p class="credential">
-      <strong>Michael D. Genualdi, MD</strong>
-      Founder, The Geriatrician&rsquo;s Guide<br />
-      Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine
-    </p>
-
-    <div class="bio" style="margin-top:36px">
-      <p>I didn&rsquo;t plan on geriatrics &mdash; it found me early. My grandfather died of melanoma when I was young. He was on home hospice, and what I remember most isn&rsquo;t anything anyone explained to me &mdash; it&rsquo;s the hospital bed set up in my grandparents&rsquo; living room. Years later, my grandmother started declining from dementia while I was in medical school, and for the first time I understood enough to walk my family through what was happening to her. Most people going through this don&rsquo;t have someone in the room who can do that.</p>
-      <p>The desire to be that person for others inspired me to focus my training on internal medicine and geriatrics. Stanford provided me a comprehensive education, and one of the most important lessons I learned was how much of medicine gets done to people rather than for them. I watched people push for every intervention available at the end of a life, often without anyone laying out the real odds, the burden it would put on the patient, or what would actually be gained by it. Geriatrics is the field built around asking a different question first: what matters to you, and what are you willing to go through to get there? That&rsquo;s the question I trained to ask in the clinic. The Geriatrician&rsquo;s Guide is my attempt to bring the same question to the tour, the paperwork, and every decision in between.</p>
-      <p>Caring for older adults in their homes gave me an inside look into dozens of assisted living and memory care communities. I rounded on the same hallways, signed the same orders, and sat in on the same care conferences that decide how someone actually lives day to day. That vantage point taught me to read a community the way I examine my patients: I look past the surface &mdash; the lobby and the chandelier &mdash; to the vitals underneath, the overnight staffing, the medication list, how fast someone responds when something goes wrong.</p>
-      <p>Along the way, being inside those communities taught me something else I didn&rsquo;t expect: how many people navigate all of this with little or no support &mdash; no clear information, no training, no one to tell them what to ask or what to watch for. Much of what fills that gap is free to use, which sounds like a gift until you notice who&rsquo;s actually paying for it &mdash; the very communities it recommends, not the people relying on it. The recommendation you&rsquo;re reading was shaped by a relationship you never see.</p>
-      <p>So here is the commitment that anchors everything published here: I do not accept commissions, referral fees, or sponsorships from senior living operators or placement services. Not now, not later. When I tell you what to ask on a tour, the only interest I&rsquo;m serving is your loved one &mdash; because that&rsquo;s the only interest I have.</p>
-      <p>If you want to see what that looks like, start with the <a href="/the-long-road">free chapter</a> on what senior care actually costs.</p>
+  <div class="sheet">
+    <img class="about__photo" src="/images/author-genualdi.webp" alt="Michael D. Genualdi, MD, founder of The Geriatrician’s Guide" width="640" height="794" />
+    <div class="about__credential">
+      <h1>Michael D. Genualdi, MD</h1>
+      <p>Founder, The Geriatrician&rsquo;s Guide</p>
+      <p>Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine</p>
+      <p>Residency and fellowship, Stanford University Hospital</p>
     </div>
 
+    <div class="bio">
+      <p>I didn&rsquo;t plan on geriatrics. It found me early. My grandfather died of melanoma when I was young. He was on home hospice, and what I remember most isn&rsquo;t anything anyone explained to me. It&rsquo;s the hospital bed set up in my grandparents&rsquo; living room. Years later, my grandmother started declining from dementia while I was in medical school, and for the first time I understood enough to walk my family through what was happening to her. Most people going through this don&rsquo;t have someone in the room who can do that.</p>
+      <p>The desire to be that person for others led me to train in internal medicine and geriatrics. One of the most important lessons from that training was how much of medicine gets done to people rather than for them. I watched people push for every intervention available at the end of a life, often without anyone laying out the real odds, the burden it would put on the patient, or what would actually be gained by it. Geriatrics is the field built around asking a different question first: what matters to you, and what are you willing to go through to get there? The Geriatrician&rsquo;s Guide is my attempt to bring the same question to the tour, the paperwork, and every decision in between.</p>
+
+      <h2>What I&rsquo;ve seen from the inside</h2>
+      <p>Caring for older adults where they live gave me an inside look into dozens of assisted living and memory care communities. I rounded on the same hallways, signed the same orders, and sat in on the same care conferences that decide how someone actually lives day to day. That taught me to read a community the way I examine a patient. I look past the lobby and the chandelier to the vitals underneath: the overnight staffing, the medication list, how fast someone responds when something goes wrong.</p>
+      <p>It taught me something else I didn&rsquo;t expect: how many people go through all of this with little or no support. No clear information, no training, no one to tell them what to ask or what to watch for. Much of what fills that gap is free to use, which sounds like a gift until you notice who&rsquo;s actually paying for it. Often it&rsquo;s the very communities being recommended.</p>
+
+      <h2>Who pays for this</h2>
+      <p>I do not accept commissions, referral fees, or sponsorships from senior living operators or placement services. Not now, not later. The Geriatrician&rsquo;s Guide is supported by one thing, which is people buying the book. When I tell you what to ask on a tour, the only interest I&rsquo;m serving is your loved one&rsquo;s.</p>
+      <p><a class="btn btn--primary" href="/#free-tools">Start with a free tool <Icon name="arrow" /></a></p>
+      <p>Or read <a class="prose-link" href="/the-long-road#free-chapter">a free chapter of <em>The Long Road</em></a> on what senior care actually costs.</p>
+    </div>
   </div>
 </BaseLayout>

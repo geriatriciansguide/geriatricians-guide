@@ -1,0 +1,39 @@
+---
+/* Landing page for each free tool in src/data/magnets.ts */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EmailForm from '../components/EmailForm.astro';
+import { liveMagnets, type Magnet } from '../data/magnets';
+
+export const getStaticPaths = () => liveMagnets.map((m) => ({ params: { tool: m.slug }, props: { m } }));
+const { m } = Astro.props as { m: Magnet };
+---
+<BaseLayout title={`${m.name}, Free from a Geriatrician | The Geriatrician’s Guide`} description={m.description}>
+  <section class="band band--dark on-dark">
+    <div class="magnet-hero">
+      <div>
+        <p class="eyebrow">{m.kind}</p>
+        <h1>{m.name}</h1>
+        <p class="magnet-hero__lede">{m.lede}</p>
+        <div class="magnet-hero__form" id="get">
+          <p>{m.formLine} No spam, no placement calls. Unsubscribe anytime.</p>
+          <EmailForm id="tool-form" formId={m.formId} next={`/${m.slug}/thanks`} track={m.name} />
+        </div>
+      </div>
+      <img class="cover magnet-hero__cover" src={`/images/tools/${m.slug}.webp`} alt={m.coverAlt} width="660" height="854" />
+    </div>
+  </section>
+  <div class="sheet">
+    <p>{m.body}</p>
+    <h2 class="eyebrow label-line" style="margin-top: 40px">{m.insideLabel}</h2>
+    <ol class="numbered">
+      {m.inside.map((piece, i) => (
+        <li><span class="numbered__n" aria-hidden="true">{i + 1}</span><div><h3>{piece.title}</h3>{piece.text && <p>{piece.text}</p>}</div></li>
+      ))}
+    </ol>
+    <div class="magnet-more stack">
+      <p>Written by <a class="prose-link" href="/about">Michael D. Genualdi, MD</a>, Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine. No placement commissions. No facility money. Ever.</p>
+      <p><a class="btn btn--primary" href="#get">Get it free</a></p>
+      <p style="font-size: 17px; color: var(--muted)">Content is for general education only, not medical advice.</p>
+    </div>
+  </div>
+</BaseLayout>

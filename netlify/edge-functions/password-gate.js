@@ -1,6 +1,7 @@
-// Site-wide password gate (pre-launch review). Runs on Netlify's edge before any
-// page or file is served, so nothing on the site is reachable without the password.
-// To take the site public: delete this file, commit, push.
+// Password gate for review copies of the site. The public domain is open; every other
+// address (deploy previews, the netlify.app address) asks for the review password and
+// stays out of search results.
+const PUBLIC_HOSTS = ["www.geriatriciansguide.com", "geriatriciansguide.com"];
 const PASSWORD = "ggreview2026";
 const COOKIE = "tgg_gate";
 const MAX_AGE = 60 * 60 * 24 * 30; // stay signed in for 30 days
@@ -20,7 +21,7 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g
 function gatePage(next, error) {
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><title>Private preview — The Geriatrician’s Guide</title>
+<meta name="robots" content="noindex, nofollow"><title>Private preview | The Geriatrician’s Guide</title>
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -46,7 +47,7 @@ button:hover{opacity:.85}
 <header><div class="bar"><span class="wm"><span class="wm__the">THE</span><span class="wm__name">Geriatrician’s Guide</span><span class="wm__rule"></span></span></div><div class="rule"></div></header>
 <main>
 <div class="eyebrow">Private preview</div>
-<h1>This site isn’t public yet.</h1>
+<h1>This is a review copy.</h1>
 <p>Enter the review password to continue.</p>
 <form method="post" action="/__gate">
 <input type="hidden" name="next" value="${esc(next)}">
@@ -64,6 +65,8 @@ ${error ? '<p class="err" role="alert">That password didn’t work. Try again.</
 
 export default async (request, context) => {
   const url = new URL(request.url);
+  if (PUBLIC_HOSTS.includes(url.hostname)) return context.next();
+
   const token = await tokenFor(PASSWORD);
 
   if (context.cookies.get(COOKIE) === token) return context.next();

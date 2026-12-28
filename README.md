@@ -1,105 +1,54 @@
-# The Geriatrician's Guide — Astro Site
+# The Geriatrician's Guide website
 
-Production Astro static site for **The Geriatrician's Guide**, a physician-led education
-brand for families facing senior living decisions. Deploys to Netlify.
+Astro static site, deployed by Netlify from `main`. Anything merged to `main` is live on
+www.geriatriciansguide.com a minute or two later. This repository is public: never put the paid
+book or its bonus files in it.
 
-## Stack
-- **Astro** (static output)
-- **Plain CSS** with custom properties — `src/styles/global.css` (all brand tokens live here; never hardcode hex elsewhere)
-- **Google Fonts** — Lora + Source Sans 3, loaded in `BaseLayout.astro`
-- **Netlify Forms** — native, used by the contact form
-- **Plausible** — placeholder comment in `<head>`
-
-## Run
+## Run it
 
 ```bash
 npm install
-npm run dev      # local dev server
-npm run build    # → dist/
-npm run preview  # preview the production build
+npm run dev            # local site
+npm run check          # build, then check every link, anchor, title and share image
+npm run share-images   # redraw public/og/ after adding a page or changing a headline
 ```
 
-## Deploy (Netlify)
-Connect this repo to Netlify. `netlify.toml` sets `command = "npm run build"` and
-`publish = "dist"`. The contact form is picked up automatically by Netlify Forms (it has
-`data-netlify="true"`, a hidden `form-name`, and a honeypot field).
+To see the site as it will look on a later date: `PREVIEW_DATE=2027-03-01 npm run dev`
 
-## Structure
-```
-src/
-  components/   Header, Footer, LeadMagnetCTA
-  content/blog/ Markdown posts (content collection)
-  layouts/      BaseLayout, BlogPostLayout
-  pages/        index, about, the-long-road, tour-kit/, starting-the-conversation/,
-                is-it-time, contact, blog/, + legal stubs
-  styles/       global.css (brand tokens + all styles)
-public/
-  images/author-placeholder.jpg
-  admin/        Decap CMS writing dashboard (index.html + config.yml) → /admin
-  favicon.ico
-```
+## Where things live
 
-## Add a blog post
+| What | Where |
+| --- | --- |
+| Buy link | `src/data/checkout.ts` |
+| Plausible script, Search Console code | `src/data/site.ts` |
+| Free tools (landing and thank-you pages) | `src/data/magnets.ts` |
+| Topics | `src/data/topics.ts` |
+| Articles | `src/content/blog/*.md`, or the dashboard at `/admin` |
+| Colors and type (Brand Spec v3.0) | `src/styles/global.css` |
+| Redirects | `public/_redirects` |
+| Terms, Privacy, Disclaimer | `src/pages/` (attorney text, do not reword) |
+| Review password for preview copies | `netlify/edge-functions/password-gate.js` (the public domain is open) |
 
-You have two ways to publish. **Most of the time, use the dashboard (option A).**
+## Articles
 
-### A. The writing dashboard (no code) — recommended
-Once the site is deployed and Identity is turned on (see below), go to
-**`geriatriciansguide.com/admin`**, log in, and click **New Article**. Fill in the
-title, URL slug, date, description, optional lead paragraph, and body, then hit
-**Publish**. It commits the markdown to this repo and Netlify rebuilds within a minute
-or two. No GitHub, no markdown, no install.
+`pubDate` is the release date. A future date schedules the article: it appears that morning, along
+with everything that links to it. `.github/workflows/release-articles.yml` runs daily and triggers
+the rebuild. `draft: true` keeps an article off the site whatever its date says.
 
-The dashboard is **Decap CMS**, configured in `public/admin/config.yml`. The two files
-that make it work — `public/admin/index.html` and `public/admin/config.yml` — ship in
-this repo and are served at `/admin`.
+Articles can change their wording as others are released:
 
-#### One-time Netlify setup to enable the dashboard
-1. Deploy this repo to Netlify (see Deploy below).
-2. In the Netlify site dashboard: **Identity → Enable Identity**.
-3. **Identity → Services → Git Gateway → Enable Git Gateway.**
-4. **Identity → Registration → set to “Invite only”** (so only invited people can log in).
-5. **Identity → Invite users →** invite your own email (and Dr. Genualdi’s). Click the
-   emailed link, set a password — it drops you into `/admin`. Done.
-
-> If you ever push this project as a repo whose root is **not** this `astro-project`
-> folder, prefix the `folder:` and `media_folder:` paths in `public/admin/config.yml`
-> with `astro-project/`.
-
-### B. By hand (raw markdown)
-Drop a new `.md` file in `src/content/blog/` with this frontmatter:
-
-```yaml
----
-title: "Your title"
-pubDate: 2026-07-07
-description: "One-sentence dek."
-slug: "url-slug"
-lead: "Optional italic intro paragraph."
----
+```markdown
+<!--if:memory-care-cost-->See [what memory care costs](/blog/memory-care-cost).<!--/if-->
+<!--unless:memory-care-cost-->Chapter 11 of the book covers what memory care costs.<!--/unless-->
 ```
 
-Use `##` for section headings. The lead paragraph and the medical disclaimer are added
-automatically by `BlogPostLayout.astro` — you no longer hand-write `<p class="lead">`.
+A plain link to an article that isn't live yet shows as ordinary text until it is.
 
-## Placeholders to wire before launch
-Search the codebase for these comments:
-- `<!-- KIT (CONVERTKIT) CREATOR-PIPELINE EMBED CODE HERE -->` — `src/pages/tour-kit.astro`,
-  `src/pages/starting-the-conversation.astro`, `src/scripts/is-it-time.js`
-- Buy link for The Long Road — set `CHECKOUT_URL` in `src/data/checkout.ts` (every buy button reads it)
-- `<!-- FREE CHAPTER LINK HERE -->` — `src/pages/the-long-road.astro`
-- `<!-- PLAUSIBLE SCRIPT TAG HERE -->` — `src/layouts/BaseLayout.astro`
-- `<!-- REPLACE author-placeholder.jpg WITH BLUE BLAZER PORTRAIT -->` — `src/pages/about.astro`
+To bring in finished source files: `node scripts/import-posts.mjs <folder>` (add `--draft` to hold them).
+To move launch day: `node scripts/set-launch-date.mjs 2027-01-04`
 
-## Note on the lead magnets
-Each lead magnet has one landing page that owns its capture form, and one Kit pipeline:
+## Adding a free tool
 
-| Magnet | Landing page | Thank-you page | Kit tag |
-|---|---|---|---|
-| Tour Day Kit | `/tour-kit` | `/tour-kit/thanks` | `tour-kit-lead` |
-| Starting the Conversation | `/starting-the-conversation` | `/starting-the-conversation/thanks` | `starting-conversation-lead` |
-| Is It Time? results | `/is-it-time` (in-tool gate) | — | — |
-
-Everywhere else — the home page, `/the-long-road`, the assessment results — links to
-those landing pages rather than embedding a second form. `LeadMagnetCTA.astro` is that
-link block. Kit delivers the PDFs by email; they are not hosted on the site.
+Put the PDFs in `public/downloads/` and a 660px-wide cover in `public/images/tools/<slug>.webp`,
+create the Kit form, add an entry to `src/data/magnets.ts` and a card in
+`scripts/make-share-images.mjs`, then run `npm run share-images`.

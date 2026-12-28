@@ -1,0 +1,15 @@
+---
+import { updatedLabel, type Post } from '../lib/blog';
+interface Props { posts: Post[]; showTopic?: boolean }
+const { posts, showTopic = true } = Astro.props;
+---
+<ul class="post-list">
+  {posts.map((p) => (
+    <li>
+      {showTopic && p.data.topic && <p class="eyebrow">{p.data.topic}</p>}
+      <h2><a href={`/blog/${p.slug}`}>{p.data.title}</a></h2>
+      <p>{p.data.description}</p>
+      <p class="post-list__meta">{updatedLabel(p)}</p>
+    </li>
+  ))}
+</ul>

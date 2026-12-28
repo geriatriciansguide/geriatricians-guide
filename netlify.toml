@@ -2,7 +2,37 @@
   command = "npm run build"
   publish = "dist"
 
-# No SPA catch-all. This is a multi-page static build: Astro emits a real HTML
-# file per route, and a `/*` → /index.html 200 rewrite would serve the home page
-# (with a 200) for every mistyped URL instead of a proper 404.
-# Route-level redirects live in astro.config.mjs (/products, /is-it-time-tool).
+[build.environment]
+  NODE_VERSION = "22"
+
+# No SPA catch-all. This is a multi-page static build: a mistyped URL gets 404.html
+# with a real 404 status. Redirects live in public/_redirects.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/fonts/*.woff2"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Download files are meant to be reached through their landing pages, not search results.
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

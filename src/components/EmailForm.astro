@@ -1,0 +1,32 @@
+---
+/*
+ * The one email-capture form. Posts to Kit in the background (public/assets/email-validate.js),
+ * then goes to `next`, or shows the slot content in place when there is no `next`.
+ * The agreement line above the button is the attorney's; it must name the button's label.
+ */
+
+interface Props { formId: string; id: string; next?: string; track: string; button?: string }
+const { formId, id, next, track, button = 'Download' } = Astro.props;
+---
+<div class="capture">
+  <p class="clickwrap clickwrap--dark clickwrap--above">By clicking {button}, you agree to the <a href="/terms">Terms of Use</a> and <a href="/privacy">Privacy Policy</a>.</p>
+  <form class="email-form email-form--dark" id={id} action={`https://app.kit.com/forms/${formId}/subscriptions`} method="post" data-next={next} data-track={track}>
+    <input type="email" name="email_address" placeholder="you@email.com" aria-label="Email address" autocomplete="email" required />
+    <button type="submit">{button}</button>
+  </form>
+  <p class="capture__fine">We never sell your personal information.</p>
+  <p class="capture__done" role="status" hidden><slot /></p>
+</div>
+<script>
+  document.querySelectorAll<HTMLFormElement>('.capture .email-form').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      (window as any).ggKitSubmit(form, () => {
+        if (form.dataset.next) { window.location.href = form.dataset.next; return; }
+        const box = form.closest('.capture')!;
+        box.querySelectorAll<HTMLElement>('.clickwrap, .email-form, .capture__fine').forEach((el) => { el.hidden = true; });
+        box.querySelector<HTMLElement>('.capture__done')!.hidden = false;
+      });
+    });
+  });
+</script>

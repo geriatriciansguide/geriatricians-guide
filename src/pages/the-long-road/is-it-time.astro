@@ -1,0 +1,9 @@
+---
+/* For people who bought The Long Road: the assessment without the email step. Unlisted
+   (noindex, not in the sitemap or menus); the purchase email links to it. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import IsItTime from '../../components/IsItTime.astro';
+---
+<BaseLayout title="Is It Time? For Readers of The Long Road | The Geriatrician’s Guide" description="The Is It Time? assessment for readers of The Long Road." noindex analytics={false}>
+  <IsItTime ungated />
+</BaseLayout>

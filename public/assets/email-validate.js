@@ -122,17 +122,21 @@
     fetch(form.action, { method: 'POST', body: fd, headers: { Accept: 'application/json', 'X-CKJS-Version': '6' } })
       .then(function (r) { if (!r.ok) throw 0; return r.json().catch(function () { return {}; }); })
       .then(function (d) {
-        try { console.info('[Kit]', form.action, d); } catch (x) {}
         /* Kit's bot guard: the signup is held until the person confirms on Kit's check page.
            Nothing is subscribed until they do, so send them there (or hand the URL back). */
-        if (d && d.status === 'quarantined' && d.url) { guard(d.url, onSuccess, function () { reset(); show(form, 'Signup not finished. Submit again when you are ready.'); }, function () { reset(); show(form, 'Your signup could not be completed right now. Please try again in a few minutes.'); }); return; }
+        if (d && d.status === 'quarantined' && d.url) { guard(d.url, done, function () { reset(); show(form, 'Signup not finished. Submit again when you are ready.'); }, function () { reset(); show(form, 'Your signup could not be completed right now. Please try again in a few minutes.'); }); return; }
         if (d && d.status && d.status !== 'success') throw 0;
-        onSuccess();
+        done();
       })
       .catch(function () {
         reset();
         show(form, 'Your email did not go through. Check your connection and try again.');
       });
+    /* Count the signup by form name only. The address never goes to analytics. */
+    function done() {
+      try { if (window.plausible && form.dataset.track) window.plausible('Signup', { props: { form: form.dataset.track } }); } catch (x) {}
+      onSuccess();
+    }
     function reset() { if (b) { b.disabled = false; b.innerHTML = label; } }
   };
 

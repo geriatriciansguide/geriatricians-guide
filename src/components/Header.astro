@@ -1,37 +1,38 @@
 ---
+import Icon from './Icon.astro';
+import { cleanPath } from '../lib/url';
 const links = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'The Long Road', href: '/the-long-road' },
-  { label: 'Blog', href: '/blog' },
+  { label: 'Free Tools', href: '/#free-tools' },
+  { label: 'Articles', href: '/blog' },
   { label: 'Contact', href: '#', mail: true },
 ];
-// Normalize current path (strip trailing slash) for active-link matching
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const path = cleanPath(Astro.url.pathname);
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href + '/'));
 ---
 <header class="site-header">
   <div class="site-header__bar">
-    <a href="/" class="wordmark" aria-label="The Geriatrician&rsquo;s Guide — home">
+    <a href="/" class="wordmark" aria-label="The Geriatrician&rsquo;s Guide, home">
       <span class="wordmark__the">THE</span>
       <span class="wordmark__name">Geriatrician&rsquo;s Guide</span>
       <span class="wordmark__rule"></span>
     </a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-    </button>
-    <nav class="site-nav">
-      {links.map((l) => {
-        const active =
-          l.href === '/'
-            ? path === '/'
-            : path === l.href || path.startsWith(l.href + '/');
-        return (
-          l.mail
-            ? <a href="#" data-mu="dr.genualdi" data-md="geriatriciansguide.com">{l.label}</a>
-            : <a href={l.href} aria-current={active ? 'page' : undefined}>{l.label}</a>
-        );
-      })}
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><Icon name="menu" size={26} /></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      {links.map((l) => l.mail
+        ? <a href={l.href} data-mu="dr.genualdi" data-md="geriatriciansguide.com">{l.label}</a>
+        : <a href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>{l.label}</a>)}
     </nav>
   </div>
-  <div class="site-header__terra-rule"></div>
 </header>
+<script is:inline>
+  (function () {
+    var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    function set(open) { n.classList.toggle('open', open); t.setAttribute('aria-expanded', open); }
+    t.addEventListener('click', function () { set(!n.classList.contains('open')); });
+    n.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && n.classList.contains('open')) { set(false); t.focus(); } });
+  })();
+</script>
