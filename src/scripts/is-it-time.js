@@ -111,7 +111,7 @@ const scaleFor = (q) => q.scale || SCALE;
 const NOTE_BEFORE = 'Distance, privacy rules, or a strained relationship can all get in the way of this. If you can\u2019t reach the doctor directly \u2014 you\u2019re not an authorized contact, or your loved one won\u2019t go \u2014 that\u2019s common, and it\u2019s exactly what the Starting the Conversation guide helps with.';
 
 /* Shown above every result. */
-const SAFETY_FIRST = 'If your loved one has new or sudden confusion, hit their head, or seems seriously unwell, don\u2019t go by this result. Call their doctor today. If you can\u2019t reach the doctor, if it seems serious, or if they hit their head and take a blood thinner, go to the ER or call 911.';
+const SAFETY_FIRST = 'If your loved one has new or sudden confusion, hit their head, or seems seriously unwell, don\u2019t go by this result. Call their doctor today. If you can\u2019t reach the doctor, if it seems serious, or if they hit their head and take a blood thinner, go to the ER or call 911. If they\u2019re on hospice, call the hospice first.';
 
 const CAREGIVER = {
   title: 'About you',
@@ -152,7 +152,9 @@ const OUTCOMES = {
   4: {
     title: 'Not yet, and that\u2019s real information.',
     paras: [
-      'Nothing you marked crossed into real concern. That\u2019s reassuring, but it reflects only what you\u2019ve been able to see, and it isn\u2019t a medical evaluation. You don\u2019t need to keep checking on a schedule. Come back to this if something changes: a fall, a hospitalization, a diagnosis, a bad week that doesn\u2019t end.',
+      'Nothing you marked crossed into real concern. That\u2019s reassuring, but it reflects only what you\u2019ve been able to see, and it isn\u2019t a medical evaluation. You don\u2019t need to keep checking on a schedule.',
+      'Here\u2019s what to do while things are calm. Keep a copy of these answers, so you have something to compare with later. Then ask your loved one two questions: what would they want if they ever needed more help, and who should speak for them if they couldn\u2019t? Those are easier to talk about now than after a crisis.',
+      'If something changes, a fall, a hospitalization, a diagnosis, a bad week that doesn\u2019t end, come back and answer these questions again.',
     ],
   },
 };
