@@ -222,6 +222,10 @@
 .iit-branch { border-left: 2px solid var(--midnight); padding-left: 22px; margin: 24px 0; }
 .iit-branch--b { border-color: var(--terra); }
 .iit-branch--both { border-color: var(--golden); }
+.iit-outcome ul { margin: 0 0 18px; padding-left: 22px; list-style: disc; }
+.iit-outcome li { font-family: var(--font-sans); font-size: 18px; color: var(--ink); line-height: 1.7; margin-bottom: 8px; }
+.iit-before--safety { border-left-color: var(--terra); background: var(--terra-tint); margin-bottom: 18px; }
+.iit-before--safety .iit-eyebrow { color: var(--terra); }
 .iit-branch-title { font-family: var(--font-sans); font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 10px; }
 .iit-branch p { margin-bottom: 0; }
 
