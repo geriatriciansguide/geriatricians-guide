@@ -66,7 +66,7 @@ Unopened mail stacking up, dishes piling, a once-tidy home gone cluttered, plant
 
 ### 9. Unpaid bills and money confusion
 
-Late notices, a shut-off warning, unexplained withdrawals, generous "donations" to people who called on the phone. Trouble with money can be an early sign of cognitive change: [a study of Medicare and credit records](https://pubmed.ncbi.nlm.nih.gov/33252621/) found that people later diagnosed with dementia were more likely to have missed bill payments as early as six years before the diagnosis. It also leaves someone exposed to fraud, since older adults are heavily targeted by scams.
+Late notices, a shut-off warning, unexplained withdrawals, generous "donations" to people who called on the phone. Trouble with money can be an early sign of cognitive change: [a study of older adults living alone](https://pubmed.ncbi.nlm.nih.gov/33252621/) found that those later diagnosed with dementia were more likely to have missed bill payments as early as six years before the diagnosis. It also leaves someone exposed to fraud, since older adults are heavily targeted by scams.
 
 Sometimes the person taking the money is someone they know and trust. If you suspect that, or any kind of abuse or neglect, including repeated bruises no one can explain, call Adult Protective Services. The Eldercare Locator (1-800-677-1116) can give you the local number, and you don't need proof to call.
 
