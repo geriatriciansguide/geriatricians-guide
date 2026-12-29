@@ -35,6 +35,14 @@ const SCALE = [
   { v: 2, label: 'Significant concern', desc: 'This is happening consistently, or has happened in a way that scared you' },
 ];
 
+/* For questions that ask whether the person CAN do something. The general scale reads
+   backwards on these ("This is not happening" would mean they can't). */
+const CAN_SCALE = [
+  { v: 0, label: 'Yes', desc: 'Reliably, without anyone prompting' },
+  { v: 1, label: 'Sometimes, or I\u2019m not sure', desc: 'It depends on the day, or you can\u2019t say for certain' },
+  { v: 2, label: 'No', desc: 'No, or not reliably enough to count on' },
+];
+
 const QUESTIONS = [
   {
     n: 1, domain: 'safety',
@@ -46,8 +54,13 @@ const QUESTIONS = [
       'Wandered, got lost, or left the house alone unexpectedly',
       'A neighbor or friend had to step in or reach out about something safety-related',
     ],
+    scale: [
+      { v: 0, label: 'None of these', desc: 'Nothing on this list has happened' },
+      { v: 1, label: 'Something minor, once', desc: 'A near-miss, or one fall with no injury that they got up from on their own' },
+      { v: 2, label: 'Something serious, or more than once', desc: 'A fall with an injury, one they couldn\u2019t get up from, or two or more falls; wandering or getting lost; an injury no one can explain; a stove left on and forgotten; or anything here that scared you' },
+    ],
   },
-  { n: 2, domain: 'safety', text: 'If something went wrong right now, a fall or a medical emergency, could your loved one recognize it and get help?' },
+  { n: 2, domain: 'safety', text: 'If something went wrong right now, a fall or a medical emergency, could your loved one recognize it and get help?', scale: CAN_SCALE },
   {
     n: 3, domain: 'safety',
     text: 'In the past year, has your loved one been to the ER or been admitted to the hospital?',
@@ -57,11 +70,29 @@ const QUESTIONS = [
       { v: 2, label: 'More than once', desc: 'Two or more ER visits or hospital admissions in the past year' },
     ],
   },
-  { n: 4, domain: 'safety', text: 'Is your loved one still driving? If so, have there been near-misses or accidents, getting lost on familiar routes, or people quietly avoiding riding along?' },
-  { n: 5, domain: 'cognition', text: 'Can your loved one accurately tell you: what medications they take, how often, and why?' },
-  { n: 6, domain: 'cognition', text: 'If a stranger called claiming to be a grandchild in trouble, or a bank asking to verify account details, would your loved one recognize it as a scam and hang up?' },
-  { n: 7, domain: 'cognition', text: 'Have you noticed repeated stories, forgotten recent conversations, or confusion about the day, date, or where they are?' },
-  { n: 8, domain: 'selfCare', text: 'Are meals, medications, and bills being handled consistently? Does anything in the mail, the fridge, or the calendar suggest otherwise?' },
+  { n: 4, domain: 'safety', text: 'Is your loved one still driving? If so, have there been near-misses or accidents, getting lost on familiar routes, or people quietly avoiding riding along?',
+    scale: [
+      { v: 0, label: 'Not a concern', desc: 'No longer drives, or drives with none of these' },
+      { v: 1, label: 'Some concern', desc: 'A minor scrape, or people are uneasy riding along' },
+      { v: 2, label: 'Significant concern', desc: 'A crash, a close call, or getting lost on a familiar route' },
+    ],
+  },
+  { n: 5, domain: 'cognition', text: 'Can your loved one manage their own medications: the right ones, at the right times, knowing what each is for? Using a list or a pill organizer counts.',
+    scale: [
+      { v: 0, label: 'Yes', desc: 'Reliably, or they don\u2019t take any' },
+      { v: 1, label: 'Mostly, or someone else handles them', desc: 'An occasional slip, you\u2019re not sure, or another person reliably manages them' },
+      { v: 2, label: 'No', desc: 'Doses are missed, doubled, or mixed up, or no one is sure what they\u2019re taking' },
+    ],
+  },
+  { n: 6, domain: 'cognition', text: 'If a stranger called claiming to be a grandchild in trouble, or a bank asking to verify account details, would your loved one recognize it as a scam and hang up?', scale: CAN_SCALE },
+  { n: 7, domain: 'cognition', text: 'Have you noticed repeated stories, forgotten recent conversations, or confusion about the day, date, or where they are?',
+    scale: [
+      { v: 0, label: 'Not a concern', desc: 'No more than they always have' },
+      { v: 1, label: 'Some concern', desc: 'Repeats a story or forgets a conversation now and then, more than they used to' },
+      { v: 2, label: 'Significant concern', desc: 'Regularly loses recent conversations, or gets confused about the day, the date, or where they are' },
+    ],
+  },
+  { n: 8, domain: 'selfCare', text: 'Are meals, bills, and mail being handled consistently? Look at the fridge, the mail, and the calendar before you answer.', scale: CAN_SCALE },
   {
     n: 9, domain: 'selfCare',
     text: 'Has personal care changed in any of these ways? Check any that apply, then score the question as a whole.',
@@ -79,40 +110,49 @@ const scaleFor = (q) => q.scale || SCALE;
 
 const NOTE_BEFORE = 'Distance, privacy rules, or a strained relationship can all get in the way of this. If you can\u2019t reach the doctor directly \u2014 you\u2019re not an authorized contact, or your loved one won\u2019t go \u2014 that\u2019s common, and it\u2019s exactly what the Starting the Conversation guide helps with.';
 
+/* Shown above every result. */
+const SAFETY_FIRST = 'If your loved one has new or sudden confusion, hit their head, or seems seriously unwell, don\u2019t go by this result. Call their doctor today. If you can\u2019t reach the doctor, if it seems serious, or if they hit their head and take a blood thinner, go to the ER or call 911.';
+
+const CAREGIVER = {
+  title: 'About you',
+  body: 'You marked Caregiver Sustainability. This one isn\u2019t about your loved one, it\u2019s about you. What you need isn\u2019t more tracking, it\u2019s less load: a break, someone else taking a shift, a conversation with your own doctor about how this is affecting you, or simply saying out loud to another person that you can\u2019t keep carrying this alone. Revisit this question whenever your own capacity changes, not on a fixed schedule.',
+};
+
 const OUTCOMES = {
   1: {
     title: 'Talk to the doctor this week.',
-    paras: [
-      'If this came on suddenly, in the last few days, or your loved one seems unwell right now, don\u2019t wait for an appointment: call today, or use urgent care or the ER if you can\u2019t reach the doctor\u2019s office. A sudden change is often something treatable, but it needs to be evaluated quickly, not watched.',
-      'If this has been building over weeks or months, call this week, and ask specifically to address what\u2019s concerning you: a fall-risk assessment if a safety question set this off, a full medication review if it was the medications question, or an evaluation of memory and judgment if it was a pattern of safety concerns. Naming what you\u2019re worried about gets a more useful visit than a general checkup. This is a medical question before it\u2019s a housing question.',
+    paras: ['At least one of your answers is something their doctor should hear about now, however well everything else is going. Call this week, say exactly what you saw, and ask for something specific:'],
+    list: [
+      '<strong>A fall, or trouble getting help:</strong> a fall-risk assessment, and a plan for how they\u2019d call for help.',
+      '<strong>Memory trouble, wandering, or getting lost:</strong> an evaluation of memory and thinking. Until then, don\u2019t leave someone who has wandered or gotten lost to go out alone.',
+      '<strong>Medications:</strong> a full medication review. Don\u2019t stop or change anything on your own.',
+      '<strong>Driving:</strong> whether it\u2019s safe to keep driving. Arrange other rides until you have an answer.',
+    ],
+    after: [
+      'Naming what you\u2019re worried about gets a more useful visit than a general checkup. This is a medical question before it\u2019s a housing question.',
+      'Once you\u2019ve made the call, start planning. If their doctor already knows about this and nothing has changed, start there. The free Starting the Conversation guide helps you bring your loved one into it.',
     ],
   },
   2: {
     title: 'Time to start the real work.',
+    caregiverOnly: 'Not necessarily time to change where your loved one lives, but an arrangement that only holds because you\u2019re wearing out isn\u2019t stable. Start with yourself, below. Then use the free Starting the Conversation guide to talk with your loved one about what needs to change.',
     paras: [
-      'Not necessarily time to move tomorrow, but time to stop watching and start planning. First: mention this pattern to your loved one\u2019s doctor, at the next visit or sooner if you can get one. Some of what looks like decline is treatable and worth ruling out before you assume it\u2019s permanent. Second: start the personal side. Download the free Starting the Conversation guide and use it to bring your loved one into this, rather than deciding on their behalf. (<em>The Long Road</em> walks through how to gauge whether you have three weeks or six months, if you want a fuller picture.)',
+      'Not necessarily time to move tomorrow, but time to stop watching and start planning. First: book a visit with your loved one\u2019s doctor in the next few weeks, rather than waiting for a routine one, and describe the whole pattern. Some of what looks like decline is treatable and worth ruling out before you assume it\u2019s permanent. If the scam question worried you, ask their bank about account alerts and naming a trusted contact.',
+      'Second: start the personal side. Download the free Starting the Conversation guide and use it to bring your loved one into this, rather than deciding on their behalf. (<em>The Long Road</em> walks through how to gauge whether you have three weeks or six months, if you want a fuller picture.)',
     ],
   },
   3: {
     title: 'Keep watching.',
-    intro: 'Something specific stood out, even if nothing else did. Here\u2019s what to do next.',
-    branchA: {
-      title: 'If the trigger was Safety, Cognition, or Self Care',
-      body: 'Go back and find what concerned you, whether it\u2019s one clear answer or a few smaller ones spread across different areas. Write down exactly what you saw, the date, and the specific example, not just \u201cthey seemed off.\u201d If you attend, mention it at their next routine doctor\u2019s visit. A primary care visit is a low-key way to get a second set of eyes on something you\u2019re not sure about yet. Put a date on your calendar one month out and retake this assessment then. If the same thing shows up again, or spreads further, that\u2019s your answer.',
-    },
-    branchB: {
-      title: 'If Caregiver Sustainability is marked',
-      body: 'This one isn\u2019t about your loved one, it\u2019s about you, and \u201cwatch and reassess in a month\u201d isn\u2019t a real answer to it. What you need isn\u2019t more tracking, it\u2019s less load: a break, someone else taking a shift, a conversation with your own doctor about how this is affecting you, or simply saying out loud to another person that you can\u2019t keep carrying this alone. Revisit this question specifically whenever your own capacity changes, not on a fixed schedule.',
-    },
-    both: {
-      title: 'If both are marked',
-      body: 'Follow both steps above. Multiple things can be true at once, and often are: something about your loved one is worth watching, and the load on you is also real. You don\u2019t have to choose between them.',
-    },
+    caregiverOnly: 'Nothing you marked is about your loved one. The part to act on is below.',
+    paras: [
+      'Something stood out, but nothing you marked says to act now. There\u2019s one exception: if there was a fall, even without an injury, call the doctor\u2019s office about it rather than waiting for a visit.',
+      'Otherwise, go back and find what concerned you. Write down exactly what you saw, the date, and the specific example, not just \u201cthey seemed off.\u201d Mention it at their next routine doctor\u2019s visit, which is a low-key way to get a second set of eyes on something you\u2019re not sure about yet. Put a date on your calendar one month out and retake this assessment then. If the same thing shows up again, or spreads further, that\u2019s your answer: book a visit about it.',
+    ],
   },
   4: {
     title: 'Not yet, and that\u2019s real information.',
     paras: [
-      'Nothing here crossed into real concern. That\u2019s a trustworthy answer, not a guess, and not a reason to keep checking on a schedule. Don\u2019t put this on your calendar. Their next annual wellness visit is a natural place to mention what you\u2019ve been noticing, even at this level, a good primary care relationship catches more over time than periodic panic does. Otherwise, come back to this only if something actually changes: a fall, a hospitalization, a diagnosis, a bad week that doesn\u2019t end.',
+      'Nothing you marked crossed into real concern. That\u2019s reassuring, but it reflects only what you\u2019ve been able to see, and it isn\u2019t a medical evaluation. You don\u2019t need to keep checking on a schedule. Come back to this if something changes: a fall, a hospitalization, a diagnosis, a bad week that doesn\u2019t end.',
     ],
   },
 };
@@ -183,7 +223,7 @@ function screenIntro() {
     <p class="iit-note">One thing before you start: there\u2019s no single score at the end. Some gaps can be weighed against everything that\u2019s going right; some can\u2019t. So instead of a total, you\u2019ll get a plain answer: what to do next.</p>
 
     <p class="iit-section-label">How to score</p>
-    <p class="iit-scale-intro">The same three-point scale applies to all ten questions.</p>
+    <p class="iit-scale-intro">Every question is scored 0, 1, or 2. Some spell out what each number means. The rest use this scale.</p>
     <div class="iit-scale">
       ${SCALE.map((s) => `
       <div class="iit-scale-row">
@@ -307,29 +347,28 @@ function screenEmail() {
 }
 
 function screenResult() {
-  const { outcome, branches } = evaluate(answers);
+  const { outcome, lovedOne, caregiver } = evaluate(answers);
   const o = OUTCOMES[outcome];
+  const paras = (list) => (list || []).map((p) => `<p>${p}</p>`).join('');
 
-  let body = '';
-  if (outcome === 3) {
-    body += `<p>${esc(o.intro)}</p>`;
-    if (branches.A) body += `<div class="iit-branch"><div class="iit-branch-title">${esc(o.branchA.title)}</div><p>${o.branchA.body}</p></div>`;
-    if (branches.B) body += `<div class="iit-branch iit-branch--b"><div class="iit-branch-title">${esc(o.branchB.title)}</div><p>${o.branchB.body}</p></div>`;
-    if (branches.both) body += `<div class="iit-branch iit-branch--both"><div class="iit-branch-title">${esc(o.both.title)}</div><p>${o.both.body}</p></div>`;
-  } else {
-    body += o.paras.map((p) => `<p>${p}</p>`).join('');
-  }
+  let body = !lovedOne && caregiver
+    ? paras([o.caregiverOnly])
+    : paras(o.paras) + (o.list ? `<ul>${o.list.map((i) => `<li>${i}</li>`).join('')}</ul>` : '') + paras(o.after);
+  if (caregiver) body += `<div class="iit-branch iit-branch--b"><div class="iit-branch-title">${esc(CAREGIVER.title)}</div><p>${CAREGIVER.body}</p></div>`;
 
   const answersList = QUESTIONS.map((q) => {
     const v = answers[q.n];
     const scale = scaleFor(q);
+    const items = (checks[q.n] || []).map((i) => (q.checklist || [])[i]).filter(Boolean);
+    const ticked = items.length ? `
+        <span class="iit-answer-text">You checked: ${esc(items.join('; '))}</span>` : '';
     const scoreLabel = scale[v] ? scale[v].label : '';
     return `<li>
       <span class="iit-answer-badge" data-score="${v}">${v}</span>
       <span class="iit-answer-score-label">${esc(scoreLabel)}</span>
       <span class="iit-answer-body">
         <span class="iit-answer-domain">${esc(DOMAIN_LABELS[q.domain])}</span>
-        <span class="iit-answer-text">${esc(q.text)}</span>
+        <span class="iit-answer-text">${esc(q.text)}</span>${ticked}
       </span>
     </li>`;
   }).join('');
@@ -337,6 +376,11 @@ function screenResult() {
   return `
   <section class="iit-screen" data-screen="result">
     <p class="iit-section-label">Your outcome</p>
+
+    <div class="iit-before iit-before--safety">
+      <p class="iit-eyebrow">First</p>
+      <p>${esc(SAFETY_FIRST)}</p>
+    </div>
 
     <div class="iit-before">
       <p class="iit-eyebrow">A note before you read on</p>
