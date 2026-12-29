@@ -54,3 +54,14 @@ Terms and Privacy, and confirm `src/data/checkout.ts` holds the live Stripe link
 Put the PDFs in `public/downloads/` and a 660px-wide cover in `public/images/tools/<slug>.webp`,
 create the Kit form, add an entry to `src/data/magnets.ts` and a card in
 `scripts/make-share-images.mjs`, then run `npm run share-images`.
+
+## Instant book download
+
+After payment, Stripe sends buyers to `/the-long-road/order-complete?session_id=...`. The page calls
+`netlify/functions/book.mjs`, which confirms with Stripe that the sale is paid and not refunded, then
+shows a download button. Two Netlify environment variables turn it on (Production and Deploy Previews):
+
+- `STRIPE_BOOK_KEY`: a restricted live key with Read access to Checkout Sessions, PaymentIntents and Charges.
+- `BOOK_DOWNLOAD_URL`: the link to the current book PDF. Update it whenever the file in Kit's purchase email changes.
+
+Changes to either take effect on the next deploy. Without them, the page tells buyers to watch for the email.
