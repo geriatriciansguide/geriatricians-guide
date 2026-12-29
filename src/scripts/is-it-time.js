@@ -57,7 +57,7 @@ const QUESTIONS = [
     scale: [
       { v: 0, label: 'None of these', desc: 'Nothing on this list has happened' },
       { v: 1, label: 'Something minor, once', desc: 'A near-miss, or one fall with no injury that they got up from on their own' },
-      { v: 2, label: 'Something serious, or more than once', desc: 'A fall with an injury, one they couldn\u2019t get up from, or two or more falls; wandering or getting lost; an injury no one can explain; a stove left on and forgotten; or anything here that scared you' },
+      { v: 2, label: 'Something serious, or more than once', desc: 'A fall with an injury or fainting, one they couldn\u2019t get up from, or two or more falls; wandering or getting lost; an injury no one can explain; a stove left on and forgotten; or anything here that scared you' },
     ],
   },
   { n: 2, domain: 'safety', text: 'If something went wrong right now, a fall or a medical emergency, could your loved one recognize it and get help?', scale: CAN_SCALE },
