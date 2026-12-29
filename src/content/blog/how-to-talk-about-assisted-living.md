@@ -14,17 +14,17 @@ faq:
     a: "Expect a no the first time. A “no” tells you which fear to address next. Here are the objections I hear about most, with something to try and something to avoid for each."
   - q: "What if the conversation goes badly?"
     a: "Sometimes it ends in tears or someone leaving the room. How you leave matters as much as what you said."
-  - q: "What if they genuinely can’t see the problem?"
-    a: "Some people say they’re fine because they don’t want to accept what they can see. That’s denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain’s ability to notice its own decline. That’s called anosognosia. Estimates run from about 40% to 90% of people with Alzheimer’s dementia, rising as the disease advances. It’s also characteristic of some other dementias."
+  - q: "What if they can’t see the problem?"
+    a: "Some people say they’re fine because they don’t want to accept what they can see. That’s denial, and it often softens with time. Others cannot perceive the change, because the illness has affected the brain’s ability to notice its own decline. That’s called anosognosia. Estimates run from about 40% to 90% of people with Alzheimer’s dementia, rising as the disease advances. It’s also characteristic of some other dementias."
   - q: "What if a parent flatly refuses assisted living?"
     a: "An adult who can understand a decision and its risks is allowed to make choices you never would. Clinicians call that ability decision-making capacity. It’s judged one decision at a time, and a dementia diagnosis doesn’t erase it. If your loved one has capacity and the danger is concrete (falls that keep happening, medications taken wrong), say so once, plainly, and then stop: “This is your decision. I need you to know I’m frightened after the last fall, and I couldn’t live with myself if I didn’t tell you.”"
 ---
 
-If you're working out how to talk about assisted living with a parent who doesn't want to hear it, start with a smaller goal than the one you've been rehearsing. The first conversation only has to make the subject speakable and leave room for a second one. People who go in needing agreement usually get resistance instead. So open with what you've noticed and how it's sitting with you, leave your conclusion out of it, and when they say no, find out what they're protecting before you answer.
+If you need to talk with a parent about assisted living and you're dreading it, you're in good company. It's one of the hardest conversations there is, and most people go in hoping to come out with an agreement. A smaller goal works better. The first conversation only has to open the subject and leave room for a second one.
 
-You plan to sit your loved one down and make the case for a move. They hear *you can't take care of yourself anymore*, shut down, and the subject doesn't come up again for months, until a fall makes the decision for everyone. (If you're still deciding whether it's time, start with the [signs someone shouldn't live alone](/blog/signs-someone-shouldnt-live-alone).)
+Here's how it often goes. You sit your loved one down and make the case for a move. They hear *you can't take care of yourself anymore* and shut down, and the subject doesn't come up again for months, until a fall makes the decision for everyone. (If you're still deciding whether it's time, start with the [signs someone shouldn't live alone](/blog/signs-someone-shouldnt-live-alone).)
 
-I've watched this pattern many times. What predicts how it goes is less the strength of the case than whether the person raising it needs to win. This post is the practical half: the words to open with, the lines that tend to backfire, and what to say to eight objections that come up again and again.
+I've watched this many times, and it tends to go better when the person raising it doesn't need to win. Open with what you've noticed and how it's sitting with you. When they say no, find out what they're protecting before you answer. Below are words to open with, lines that tend to backfire, and what to say to eight objections that come up again and again.
 
 ## What should I get straight before the first conversation?
 
@@ -122,11 +122,9 @@ Don't get drawn into a vote.
 
 *Avoid:* "He doesn't see you every week like I do." It pulls your loved one into a sibling argument and gives them a reason to stop talking to both of you.
 
-Look at the "avoid" lines together and a pattern shows: each one wins the point and loses the person.
+The "avoid" lines have something in common: each one may be true, and each one makes your loved one feel less heard.
 
-> **What I've seen:** One advantage of being the doctor is ten minutes alone with the patient once the family steps out. The objection I hear behind the closed door is often not the one the family has been arguing with. One daughter told me in the hallway that her father wouldn't consider moving because of the house. With the door shut, he told me the house had little to do with it: he had spent down far more of his savings than she knew, and couldn't stand for her to find out. She had spent a year making the case for a move to a man who was ashamed about money. Once he let me tell her, they started having the conversation they actually needed, about money, and it went better in one afternoon than the previous year had. Plenty of people mean exactly what they say. But when the same "no" keeps coming back however you answer it, I start to suspect it's the wrong one being answered.
-
-*All patient stories are de-identified composites.*
+> **What I've seen:** One advantage of being the doctor is ten minutes alone with the patient once the family steps out. The objection I hear behind the closed door is often not the one the family has been arguing with. One daughter told me in the hallway that her father wouldn't consider moving because of the house. With the door shut, he told me the house had little to do with it: he had spent down far more of his savings than she knew, and couldn't stand for her to find out. She had spent a year making the case for a move to a man who was ashamed about money. Once he let me tell her, they started having the conversation they actually needed, about money, and it went better in one afternoon than the previous year had. Plenty of people mean exactly what they say. When the same "no" keeps coming back however you answer it, though, there may be another reason underneath.
 
 ## What if the conversation goes badly?
 
@@ -134,17 +132,17 @@ Sometimes it ends in tears or someone leaving the room. How you leave matters as
 
 *Try:* "I've upset you, and I didn't want to. Let's leave it for today. I love you, and I'm not going anywhere." Or ask permission to come back to it: "Can we talk about this again after your appointment next month?"
 
-*Avoid:* following them into the next room to finish your point, or the long text that night restating your case. Both tell them the subject is a campaign.
+*Avoid:* following them into the next room to finish your point, or the long text that night restating your case. Both can make the subject feel like a campaign.
 
 One sentence always gets a follow-up: "I'd rather be dead." It may be a figure of speech. Ask anyway: *"Are you thinking about ending your life?"* Asking doesn't plant the idea. If the answer is yes, or you aren't sure, stay with them and call or text 988. If they have a plan or a weapon at hand, call 911.
 
 Plan on several conversations, with ordinary calls and visits in between that never touch the subject.
 
-## What if they genuinely can't see the problem?
+## What if they can't see the problem?
 
-Some people say they're fine because they don't want to accept what they can see. That's denial, and it often softens with time. Others truly cannot perceive the change, because the illness has affected the brain's ability to notice its own decline. That's called **anosognosia**. Estimates run from [about 40% to 90% of people with Alzheimer's dementia](https://pmc.ncbi.nlm.nih.gov/articles/PMC8370471), rising as the disease advances. It's also characteristic of some other dementias.
+Some people say they're fine because they don't want to accept what they can see. That's denial, and it often softens with time. Others cannot perceive the change, because the illness has affected the brain's ability to notice its own decline. That's called **anosognosia**. Estimates run from [about 40% to 90% of people with Alzheimer's dementia](https://pmc.ncbi.nlm.nih.gov/articles/PMC8370471), rising as the disease advances. It's also characteristic of some other dementias.
 
-None of the scripts above will work on anosognosia, because it isn't a disagreement. If months of clear, worsening evidence keep going nowhere, ask their doctor about it. It calls for a different approach altogether, and Chapter 7 of *The Long Road* walks through it.<!--if:early-signs-cognitive-decline--> ([Early Signs of Cognitive Decline That Don't Look Like Memory Loss](/blog/early-signs-cognitive-decline) covers what else to look for before that appointment.)<!--/if-->
+The scripts above rarely help with anosognosia, because your loved one isn't disagreeing with you. They can't see what you see. If you've been having the same conversation for months without getting anywhere, ask their doctor about it. It calls for a different approach, and Chapter 7 of *The Long Road* walks through it.<!--if:early-signs-cognitive-decline--> ([Early Signs of Cognitive Decline That Don't Look Like Memory Loss](/blog/early-signs-cognitive-decline) covers what else to look for before that appointment.)<!--/if-->
 
 ## What if a parent flatly refuses assisted living?
 
@@ -157,6 +155,8 @@ Avoid the ultimatum: "If you won't move, I can't keep coming over every day." Yo
 Sometimes a different task opens the door: filling out an advance directive together (a document recording the medical care they'd want if they couldn't speak for themselves). [PREPARE for Your Care](https://prepareforyourcare.org), a free program from UCSF, walks through the questions in plain language and includes the advance directive form for your state. The conversation becomes *tell me what you'd want*, a far easier one to start than *we need to talk about you moving*.
 
 You won't get this perfect, and you don't need to. Start, open with what worries you, and leave a way back in. The first conversation only has to end with the subject out in the open and the two of you still talking. For the wider map of decisions that come after this one, see [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
+
+*All patient stories are de-identified composites.*
 
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Before your next conversation, reread the framework.</p>
