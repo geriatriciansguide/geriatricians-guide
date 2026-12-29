@@ -26,7 +26,7 @@ Any one of the four signs below is reason enough to act, even if the rest of dai
 
 ### 1. They've had a fall, or you suspect they have
 
-Of everything on this list, a single fall is the sign I weigh most heavily. About one in four adults 65 and older falls each year, [according to the CDC](https://www.cdc.gov/falls/data-research/index.html), and a fall is often the event that ends independent living, not only because of the injury, but because of the fear afterward, which can keep someone indoors, sitting more and moving less. Watch for signs of a hidden fall: new bruises, vagueness about how an injury happened, furniture rearranged into handholds, a new reluctance to go outside. People hide falls because they know what a fall can mean. Any fall deserves a call to their doctor. If they hit their head, have them seen that same day, even if they feel fine. If their own doctor can't see them, go to urgent care or an emergency department. A severe headache, vomiting, new confusion, or weakness means calling 911.<!--if:what-to-do-after-a-fall--> ([What to Do After an Older Adult Falls: The First Hours and Days](/blog/what-to-do-after-a-fall) covers what to do next.)<!--/if-->
+Of everything on this list, a single fall is the sign I weigh most heavily. About one in four adults 65 and older falls each year, [according to the CDC](https://www.cdc.gov/falls/data-research/index.html), and a fall is often the event that ends independent living, not only because of the injury, but because of the fear afterward, which can keep someone indoors, sitting more and moving less. Watch for signs of a hidden fall: new bruises, vagueness about how an injury happened, furniture rearranged into handholds, a new reluctance to go outside. People hide falls because they know what a fall can mean. Any fall deserves a call to their doctor. If they hit their head, have them seen that same day, even if they feel fine. If their own doctor can't see them, go to urgent care or an emergency department. If they take a blood thinner, mention it when you call, because it can change where they should be seen. A severe headache, vomiting, new confusion, or weakness means calling 911.<!--if:what-to-do-after-a-fall--> ([What to Do After an Older Adult Falls: The First Hours and Days](/blog/what-to-do-after-a-fall) covers what to do next.)<!--/if-->
 
 ### 2. Something dangerous went unnoticed at home
 
@@ -74,7 +74,7 @@ Sometimes the person taking the money is someone they know and trust. If you sus
 
 Dropping activities and friendships they valued, not answering the phone, declining invitations. Isolation is linked with depression and with faster cognitive decline. Ask who they saw this week besides you, and who they talked to. If the only name you hear is yours, they may be far more alone than they let on.
 
-Depression often looks like this in older adults, and it's treatable. Ask how they've been feeling, and let their doctor know what you're seeing.
+Depression often looks like this in older adults, and it's treatable. Ask how they've been feeling, and let their doctor know what you're seeing. If they ever talk about not wanting to be here, call or text 988 together.
 
 ### 11. Driving incidents
 
