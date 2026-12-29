@@ -64,7 +64,7 @@ They charge a fee for their time, typically an hourly rate or a flat assessment 
 
 A good care manager will, depending on what you hire them for:
 
-- **Assess your loved one's actual needs** (medical, cognitive, functional, and social) rather than starting from "which building." A good assessment looks at what a geriatrician would look at: what help is needed with daily tasks and with the harder work of managing a life, how steady the person is on their feet, what the full medication list contains, whether mood or hearing or vision is contributing, and how much unpaid labor is currently holding the arrangement together. That last item is easy to miss when the conversation is only about buildings.
+- **Assess your loved one's actual needs** rather than starting from "which building." That includes help with daily tasks, steadiness, medications, mood, and memory. It also includes how much unpaid labor is holding the current arrangement together, which is easy to miss when the conversation is only about buildings.
 - **Help you decide whether a move is the right call**, including when staying home with the right supports is the better answer.
 - **Recommend specific communities based on fit and quality**, including the ones that pay no one a referral fee, and including "none of these."
 - **Coordinate the messy parts** (doctors, medications, the move itself, family meetings) and keep coordinating afterward.
@@ -92,11 +92,9 @@ A good advisor of either kind will be comfortable answering all three.
 
 It depends on where you are. If you mostly need a quick list of nearby communities to start touring, a placement service can save you a lot of legwork. Plan to do your own check on safety and quality. If the situation is complicated (dementia, conflicting family opinions, an unclear whether-to-move-at-all question, a medically fragile person, a need for someone to coordinate over months), a geriatric care manager's independent, paid-by-you judgment is usually worth what it costs.
 
-For many people, the first question is whether it's time to move at all. It's easier to settle that one before the lists start arriving, because a list of communities makes a move feel already decided.
+For many people, the first question is whether it's time to move at all. It's easier to settle that one before the lists start arriving, because a list of communities makes a move feel already decided. The free [Is It Time? assessment](/is-it-time) can help you think it through.
 
 Whichever kind of help you choose, knowing who pays for it lets you put the advice in its proper place. For where this choice sits among the other decisions ahead, start with [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
-
-*All patient stories are de-identified composites.*
 
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Not sure whether it’s time to move at all?</p>
@@ -107,4 +105,4 @@ The free **Is It Time?** assessment is ten questions across safety, cognition, d
 
 </aside>
 
-Knowing who works for you settles one question. [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road) covers the ones that follow, including how to choose a care manager (the two credentials that carry weight, when a nurse fits better than a social worker, and what to ask before you hire one), how to weigh proximity against quality when the family is spread out, what a continuing care retirement community is really selling, and how to tell whether you have three weeks to decide or six months.
+When you're ready for the decisions that follow, [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road) covers them, including how to choose a care manager and what to ask before you hire one.
