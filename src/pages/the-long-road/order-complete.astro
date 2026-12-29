@@ -10,7 +10,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <h1 class="page-title">Thank you. The Long Road is on its way.</h1>
     <div class="rule"></div>
     <div id="book-ready" style="margin-bottom: 32px" hidden>
-      <p style="margin-bottom: 16px">Your book is ready now. Download it here, and save the file.</p>
+      <p style="margin-bottom: 16px">Your book is ready now. Download it now and save the file. This button goes away if you refresh or close the page, but the link in your email keeps working.</p>
       <a class="btn btn--primary" id="book-link" href="/the-long-road/order-complete" rel="nofollow">Download The Long Road (PDF)</a>
     </div>
     <div class="stack prose">
@@ -24,12 +24,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </div>
   <script>
     /* Show the download button only after the server confirms the sale. Any failure leaves the page as it was. */
-    const KEY = 'tgg-order';
+    // The order ID is held in memory only, never stored: a refresh falls back to the emailed link.
     const params = new URLSearchParams(location.search);
-    let id = params.get('session_id');
-    try {
-      if (id) sessionStorage.setItem(KEY, id); else id = sessionStorage.getItem(KEY);
-    } catch {}
+    const id = params.get('session_id');
     if (params.has('session_id')) history.replaceState(null, '', location.pathname);
 
     async function check(tries: number): Promise<void> {
