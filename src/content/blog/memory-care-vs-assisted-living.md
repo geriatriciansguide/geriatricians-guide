@@ -1,7 +1,7 @@
 ---
 title: "Memory Care vs. Assisted Living: The Clinical Difference"
 slug: "memory-care-vs-assisted-living"
-pubDate: 2027-01-04
+pubDate: 2027-01-01
 description: "A geriatrician on memory care vs assisted living: what each is licensed to do, what each costs, and how to tell which one your loved one needs."
 topic: "Care Options"
 order: 2

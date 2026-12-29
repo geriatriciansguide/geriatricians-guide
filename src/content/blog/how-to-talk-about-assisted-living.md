@@ -1,7 +1,7 @@
 ---
 title: "How to Talk to a Parent About Assisted Living (and What to Say When They Say No)"
 slug: "how-to-talk-about-assisted-living"
-pubDate: 2027-01-04
+pubDate: 2027-01-01
 description: "How to talk about assisted living with a parent: a geriatrician’s opening lines, lines that backfire, and what to say to the 8 most common objections."
 topic: "Hard Conversations"
 order: 6

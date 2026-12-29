@@ -1,7 +1,7 @@
 ---
 title: "Assisted Living Red Flags: What Does a Geriatrician Notice on a Tour?"
 slug: "assisted-living-red-flags"
-pubDate: 2027-01-04
+pubDate: 2027-01-01
 description: "The assisted living red flags a geriatrician notices on a tour, and the good signs, that you can see for yourself before anyone answers a question."
 topic: "Choosing a Community"
 order: 13

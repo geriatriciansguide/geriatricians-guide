@@ -1,7 +1,7 @@
 ---
 title: "Senior Care Decisions: A Geriatrician’s Guide, Stage by Stage"
 slug: "senior-care-decisions"
-pubDate: 2027-01-04
+pubDate: 2027-01-01
 description: "A geriatrician’s map of senior care decisions in the order they arrive: whether it’s time, how to raise it, what it costs, and how to choose a community."
 hub: true
 order: 0

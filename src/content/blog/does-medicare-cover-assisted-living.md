@@ -1,7 +1,7 @@
 ---
 title: "Does Medicare Cover Assisted Living? What It Pays For, and What It Doesn’t"
 slug: "does-medicare-cover-assisted-living"
-pubDate: 2027-01-04
+pubDate: 2027-01-01
 description: "No, Medicare doesn’t pay for assisted living or memory care. What it does cover, why observation status matters, and what to say when therapy is ending."
 topic: "Costs & Contracts"
 order: 9
