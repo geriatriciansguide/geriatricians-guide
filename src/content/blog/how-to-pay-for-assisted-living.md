@@ -112,9 +112,9 @@ Three people can help here. A **fee-only fiduciary financial planner** (ideally 
 Paying for senior care is hard, and it's normal to feel overwhelmed by the numbers. There are more sources than most people realize, and starting months before a crisis, while your loved one is still safe at home, gives you time to find the policy, the benefit, and the right order. For the decisions that sit around this one, see [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
 
 <aside class="post-cta" aria-label="Free tool">
-<p class="post-cta__title">Before you line up the money, get the real number. That chapter is free.</p>
+<p class="post-cta__title">See what senior care actually costs, in a free chapter from my book.</p>
 
-Chapter 11 of *The Long Road* shows why the brochure figure is only where the bill starts, and what one careful family learned when theirs kept rising (the whole story is in the chapter). It also walks through the pricing comparison most people skip, an all-inclusive rate versus a base rate plus care fees, and the exact fee schedule to ask for in writing before anyone signs. No charge; it’s one of forty-one chapters in the complete book.
+The advertised price is usually just the starting point. Chapter 11 of *The Long Road* explains how the base rate, care fees, and yearly increases add up, and how to compare that with an all-inclusive rate. It also lists what to ask for in writing before you sign, so you can plan for the full monthly cost.
 
 <p><a class="btn btn--on-dark" href="/the-long-road#free-chapter">Get Chapter 11 free</a></p>
 

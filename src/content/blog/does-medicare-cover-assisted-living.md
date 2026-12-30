@@ -139,7 +139,7 @@ Medicare covers medical care well and leaves the cost of daily care to you. Once
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Medicare won’t pay the monthly bill. See how that bill grows, in a free chapter.</p>
 
-Chapter 11 of *The Long Road* covers what assisted living and memory care cost, and why the first bill is rarely the one you keep paying. It tells one family’s story in full, from a careful choice to a bill that kept climbing, and what it taught me. It also shows when an all-inclusive monthly rate turns out cheaper than a lower base rate with care fees added on, which fee schedule to get in writing before anyone signs, and when a fee-only fiduciary is worth bringing in. No charge; it’s one of forty-one chapters in the full book.
+Chapter 11 of *The Long Road* covers what assisted living and memory care cost, and why the first bill is rarely the one you keep paying. It tells one family’s story in full, from a careful choice to a bill that kept climbing, and what it taught me. It also shows when an all-inclusive monthly rate turns out cheaper than a lower base rate with care fees added on, which fee schedule to get in writing before anyone signs, and when a fee-only fiduciary is worth bringing in.
 
 <p><a class="btn btn--on-dark" href="/the-long-road#free-chapter">Get Chapter 11 free</a></p>
 
