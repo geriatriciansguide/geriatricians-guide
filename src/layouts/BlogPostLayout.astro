@@ -1,7 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Icon from '../components/Icon.astro';
-import ThemeToggle from '../components/ThemeToggle.astro';
 import { topicByName } from '../data/topics';
 import { updatedLabel, type Post } from '../lib/blog';
 import { article, breadcrumbs, collection, faqPage } from '../lib/schema';
@@ -22,7 +21,6 @@ if (faq.length) schema.push(faqPage(faq));
 const pageTitle = title.length > 45 ? title : `${title} | The Geriatrician’s Guide`;
 ---
 <BaseLayout title={pageTitle} description={description} schema={schema} ogType="article">
-<script is:inline slot="head">try{if(localStorage.getItem("tgg-reading-theme")==="dark")document.documentElement.dataset.reading="dark"}catch(e){}</script>
 <div class="article">
   <article class="article__sheet">
     <header class="article__head">
@@ -32,7 +30,6 @@ const pageTitle = title.length > 45 ? title : `${title} | The Geriatrician’s G
           {topic && <li>{topicIsLive ? <a href={topicPath}>{topic.name}</a> : topic.name}</li>}
           {hub && <li>Start here</li>}
         </ol></nav>
-        <ThemeToggle />
       </div>
       <h1 class="article__title">{title}</h1>
       <p class="article__meta">By <a href="/about">Michael D. Genualdi, MD</a> &middot; {updatedLabel(post)}</p>

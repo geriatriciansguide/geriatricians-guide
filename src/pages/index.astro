@@ -45,7 +45,7 @@ const tools = [isItTime, ...liveMagnets];
     <div class="tools__grid">
       {tools.map((t) => (
         <article class="tool">
-          <p class="eyebrow" style="color: var(--terra)">{t.kind.split(' · ')[0]}</p>
+          <p class="eyebrow" style="color: var(--label)">{t.kind.split(' · ')[0]}</p>
           <h3>{t.cardLabel}</h3>
           <p>{t.card}</p>
           <a class="textlink" href={`/${t.slug}`}>{t.slug === 'is-it-time' ? 'Take the assessment' : `Get ${t.name}`} <Icon name="arrow" size={15} /></a>
