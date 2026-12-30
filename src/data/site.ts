@@ -6,10 +6,10 @@ export const SITE = 'https://www.geriatriciansguide.com';
 export const SITE_NAME = 'The Geriatrician’s Guide';
 
 /*
- * Plausible (cookieless analytics). In Plausible: Site settings > Site installation.
- * Paste the script address from the snippet, e.g. https://plausible.io/js/pa-XXXXXXXX.js
+ * Cloudflare Web Analytics (free, cookieless). In Cloudflare: Web Analytics > Manage site.
+ * Paste only the token from the snippet. The Privacy Policy names this tool, so change both together.
  */
-export const PLAUSIBLE_SRC = '';
+export const CLOUDFLARE_ANALYTICS_TOKEN = '';
 
 /*
  * Google Search Console. Only needed if the domain is verified with an HTML tag
@@ -22,3 +22,6 @@ export { LAUNCH_DATE } from '../lib/release.mjs';
 /* Shown on Terms and Privacy. Attorney instruction: this is the day they are published. */
 import { LAUNCH_DATE } from '../lib/release.mjs';
 export const LEGAL_LAST_MODIFIED = new Date(LAUNCH_DATE).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+/* The Privacy Policy changed after launch, so it carries its own date. Set it to the day a change goes live. */
+export const PRIVACY_LAST_MODIFIED = 'December 30, 2026';
