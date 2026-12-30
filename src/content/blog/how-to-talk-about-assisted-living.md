@@ -146,14 +146,14 @@ If you aren't sure they understand the risks, ask their doctor to assess it. Wit
 
 If talking about a move is too much right now, an advance directive can be an easier place to start. It records the medical care they'd want if they couldn't speak for themselves. [PREPARE for Your Care](https://prepareforyourcare.org), a free program from UCSF, walks you through it together and includes the form for your state.
 
-You won't get this perfect, and you don't need to. Start, open with what worries you, and leave a way back in. The first conversation only has to end with the subject out in the open and the two of you still talking. For the wider map of decisions that come after this one, see [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
+You won't get this perfect, and you don't need to. Begin with what worries you, and leave a way to come back to it. The first conversation only has to end with the subject out in the open and the two of you still talking. For the wider map of decisions that come after this one, see [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
 
 *All patient stories are de-identified composites.*
 
 <aside class="post-cta" aria-label="Free tool">
-<p class="post-cta__title">Before your next conversation, reread the framework.</p>
+<p class="post-cta__title">Before your next conversation, take a few minutes to prepare.</p>
 
-This post gives you the words. *Starting the Conversation* is the free six-step preparation guide behind them: the order to take things in, a say-this, not-this table for leading with feeling, how to use the *Is It Time?* gap, and the one exercise I'd ask you to do before every conversation. Six steps, short enough to reread before you walk in.
+This article gives you the words. *Starting the Conversation* is my free guide to getting ready, in six steps short enough to reread before you walk in.
 
 <p><a class="btn btn--on-dark" href="/starting-the-conversation">Get the guide</a></p>
 
