@@ -6,35 +6,37 @@ description: "How to talk about assisted living with a parent: a geriatrician’
 topic: "Hard Conversations"
 order: 6
 faq:
-  - q: "What should I get straight before the first conversation?"
-    a: "Three things, briefly. The free Starting the Conversation guide covers the preparation in six short steps, and Chapter 7 of The Long Road goes deeper."
   - q: "What exactly can I say to start?"
     a: "The reflex is to open with the conclusion (“I think you need assisted living”) before the two of you have even agreed there’s a problem. That hands over a verdict, and verdicts get rejected. Each of these starts a step earlier."
   - q: "What do I say when they say no?"
-    a: "Expect a no the first time. A “no” tells you which fear to address next. Here are the objections I hear about most, with something to try and something to avoid for each."
+    a: "When you hear a no, try to find out where it’s coming from. There is often a particular fear behind it, and that’s what you’ll want to talk about. Here are the eight I hear most, with something to try and something to avoid for each."
   - q: "What if the conversation goes badly?"
     a: "Sometimes it ends in tears or someone leaving the room. How you leave matters as much as what you said."
-  - q: "What if they can’t see the problem?"
-    a: "Some people say they’re fine because they don’t want to accept what they can see. That’s denial, and it often softens with time. Others cannot perceive the change, because the illness has affected the brain’s ability to notice its own decline. That’s called anosognosia. Estimates run from about 40% to 90% of people with Alzheimer’s dementia, rising as the disease advances. It’s also characteristic of some other dementias."
   - q: "What if a parent flatly refuses assisted living?"
-    a: "An adult who can understand a decision and its risks is allowed to make choices you never would. Clinicians call that ability decision-making capacity. It’s judged one decision at a time, and a dementia diagnosis doesn’t erase it. If your loved one has capacity and the danger is concrete (falls that keep happening, medications taken wrong), say so once, plainly, and then stop: “This is your decision. I need you to know I’m frightened after the last fall, and I couldn’t live with myself if I didn’t tell you.”"
+    a: "An adult who understands a decision and its risks has the right to make it, even when you would choose differently. You can still tell them what worries you: “I wish you could stay here just as things are. I worry about what would happen if you fell again and no one was here. Could we work out a way to make it safer?” Then give them room to answer. A longtime doctor or an old friend can sometimes help, too."
 ---
 
 If you need to talk with a parent about assisted living and you're dreading it, you're in good company. It's one of the hardest conversations there is, and most people go in hoping to come out with an agreement. A smaller goal works better. The first conversation only has to open the subject and leave room for a second one.
 
-Here's how it often goes. You sit your loved one down and make the case for a move. They hear *you can't take care of yourself anymore* and shut down, and the subject doesn't come up again for months, until a fall makes the decision for everyone. (If you're still deciding whether it's time, start with the [signs someone shouldn't live alone](/blog/signs-someone-shouldnt-live-alone).)
+It helps to go in curious. Start with what you've noticed and how it's sitting with you, then ask how things look from their side. You don't have to win anything. You're bringing it up because you love them, and you'd like to work it out together.
 
-I've watched this many times, and it tends to go better when the person raising it doesn't need to win. Open with what you've noticed and how it's sitting with you. When they say no, find out what they're protecting before you answer. Below are words to open with, lines that tend to backfire, and what to say to eight objections that come up again and again.
+Below are words to open with, lines that can make it harder, and ways to respond to eight concerns that come up often. If you're still deciding whether it's time, start with the [13 signs someone shouldn't live alone](/blog/signs-someone-shouldnt-live-alone).
 
 ## What should I get straight before the first conversation?
 
-Three things, briefly. The free [*Starting the Conversation*](/starting-the-conversation) guide covers the preparation in six short steps, and Chapter 7 of *The Long Road* goes deeper.
+Three things can make it go better.
 
-**Know what they're protecting.** When an older adult pushes back, they're rarely refusing help. They're protecting something specific: the house as proof they can still run their own life, the right to decide, or the fear of being a weight on you. Find out which one, and answer that.
+**Know what they're protecting.** When an older adult resists the idea, they're often protecting something specific. It might be the house, as proof they can still run their own life, or the right to decide, or their wish not to be a burden on you. Find out which one, and start there.
 
 **Pick the moment.** Choose a calm, private, unrushed time. Avoid holidays, the hour after you've found a new problem, and above all a hospital stay, when pain, poor sleep, medication and delirium (an acute, temporary confusion common in hospitalized older adults) can make any answer unreliable.
 
-**Settle things with siblings first.** If brothers or sisters are involved, agree on what you're asking for before anyone sits down with your loved one. Walk in split and the conversation becomes about the family's disagreement. (Chapter 8 of [the book](/the-long-road) covers making this decision with more than one person involved.)
+**Talk with the other people involved first.** That might be siblings, a spouse, other relatives, or a close friend who helps care for your loved one. Try to agree on what you're asking for before anyone sits down with them. If you disagree in the moment, the conversation can turn to that instead. (Chapter 8 of [*The Long Road*](/the-long-road) covers making this decision with more than one person involved.)
+
+<aside class="post-tool" aria-label="Free tool">
+
+**Want help preparing?** The free [Starting the Conversation](/starting-the-conversation) guide covers it in six short steps.
+
+</aside>
 
 ## What exactly can I say to start?
 
@@ -56,7 +58,7 @@ Each one leaves the decision with them and asks for no confession that anything 
 
 ## What do I say when they say no?
 
-Expect a no the first time. A "no" tells you which fear to address next. Here are the objections I hear about most, with something to try and something to avoid for each.
+When you hear a no, try to find out where it's coming from. There is often a particular fear behind it, and that's what you'll want to talk about. Here are the eight I hear most, with something to try and something to avoid for each.
 
 **1. "I'm fine. I don't need help."**
 
@@ -134,25 +136,15 @@ Sometimes it ends in tears or someone leaving the room. How you leave matters as
 
 *Avoid:* following them into the next room to finish your point, or the long text that night restating your case. Both can make the subject feel like a campaign.
 
-One sentence always gets a follow-up: "I'd rather be dead." It may be a figure of speech. Ask anyway: *"Are you thinking about ending your life?"* Asking doesn't plant the idea. If the answer is yes, or you aren't sure, stay with them and call or text 988. If they have a plan or a weapon at hand, call 911.
-
 Plan on several conversations, with ordinary calls and visits in between that never touch the subject.
-
-## What if they can't see the problem?
-
-Some people say they're fine because they don't want to accept what they can see. That's denial, and it often softens with time. Others cannot perceive the change, because the illness has affected the brain's ability to notice its own decline. That's called **anosognosia**. Estimates run from [about 40% to 90% of people with Alzheimer's dementia](https://pmc.ncbi.nlm.nih.gov/articles/PMC8370471), rising as the disease advances. It's also characteristic of some other dementias.
-
-The scripts above rarely help with anosognosia, because your loved one isn't disagreeing with you. They can't see what you see. If you've been having the same conversation for months without getting anywhere, ask their doctor about it. It calls for a different approach, and Chapter 7 of *The Long Road* walks through it.<!--if:early-signs-cognitive-decline--> ([Early Signs of Cognitive Decline That Don't Look Like Memory Loss](/blog/early-signs-cognitive-decline) covers what else to look for before that appointment.)<!--/if-->
 
 ## What if a parent flatly refuses assisted living?
 
-An adult who can understand a decision and its risks is allowed to make choices you never would. Clinicians call that ability decision-making capacity. It's judged one decision at a time, and a dementia diagnosis doesn't erase it. If your loved one has capacity and the danger is concrete (falls that keep happening, medications taken wrong), say so once, plainly, and then stop: *"This is your decision. I need you to know I'm frightened after the last fall, and I couldn't live with myself if I didn't tell you."*
+An adult who understands a decision and its risks has the right to make it, even when you would choose differently. You can still tell them what worries you: *"I wish you could stay here just as things are. I worry about what would happen if you fell again and no one was here. Could we work out a way to make it safer?"* Then give them room to answer. A longtime doctor or an old friend can sometimes help, too.
 
-If you doubt your loved one can weigh this particular choice, ask their doctor to assess it. If your loved one can't make this decision, the next step runs through the person they named to act for them, or an elder law attorney if they never named one. If they can't keep themselves safe and refuse all help, Adult Protective Services can look into it, and the [Eldercare Locator](https://eldercare.acl.gov) (1-800-677-1116) has the local number. Immediate danger means 911.
+If you aren't sure they understand the risks, ask their doctor to assess it. With some illnesses, including dementia, a person may not be able to see what has changed, and explaining it again rarely helps.<!--if:early-signs-cognitive-decline--> ([Early Signs of Cognitive Decline That Don't Look Like Memory Loss](/blog/early-signs-cognitive-decline) explains why.)<!--/if--> If they can't make this decision, it goes to the person they named to act for them. If they never named anyone, an elder law attorney can explain the next step. If they aren't safe and are refusing all help, Adult Protective Services can look into it. The [Eldercare Locator](https://eldercare.acl.gov) (1-800-677-1116) has the local number. Call 911 if they're in immediate danger.
 
-Avoid the ultimatum: "If you won't move, I can't keep coming over every day." Your limits are real and may need saying someday, but used as leverage they end conversations. A trusted third voice, their longtime doctor or an old friend, can sometimes say what you can't.
-
-Sometimes a different task opens the door: filling out an advance directive together (a document recording the medical care they'd want if they couldn't speak for themselves). [PREPARE for Your Care](https://prepareforyourcare.org), a free program from UCSF, walks through the questions in plain language and includes the advance directive form for your state. The conversation becomes *tell me what you'd want*, a far easier one to start than *we need to talk about you moving*.
+If talking about a move is too much right now, an advance directive can be an easier place to start. It records the medical care they'd want if they couldn't speak for themselves. [PREPARE for Your Care](https://prepareforyourcare.org), a free program from UCSF, walks you through it together and includes the form for your state.
 
 You won't get this perfect, and you don't need to. Start, open with what worries you, and leave a way back in. The first conversation only has to end with the subject out in the open and the two of you still talking. For the wider map of decisions that come after this one, see [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
 
@@ -167,4 +159,4 @@ This post gives you the words. *Starting the Conversation* is the free six-step 
 
 </aside>
 
-For what to do when the resistance is anosognosia rather than refusal, how to make the decision with siblings who don't see it the same way, and the driving conversation, see [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road).
+For what to do when your loved one can't see the change, how to make the decision when the people involved don't agree, and the driving conversation, see [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road).
