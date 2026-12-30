@@ -9,7 +9,7 @@ const FEATURED = ['placement-agency-vs-care-manager', 'does-medicare-cover-assis
 const posts = await livePosts();
 const articles = FEATURED.flatMap((slug) => posts.filter((p) => p.slug === slug));
 const free = [
-  { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions, about 5 minutes, and a plain answer about what to do next.' },
+  { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions and a plain answer about what to do next.' },
   ...liveMagnets.map((m) => ({ href: `/${m.slug}`, name: m.name, text: m.card })),
   { href: '/the-long-road#free-chapter', name: 'Chapter 11 of The Long Road', text: 'What senior care actually costs.' },
 ];

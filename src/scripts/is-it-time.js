@@ -248,7 +248,7 @@ function screenIntro() {
       <button class="btn btn--primary" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
     </div>
     <p class="iit-consent-hint"${consented ? ' hidden' : ''}>Check the box above to begin.</p>
-    <p class="iit-consent-note">Ten questions, about 5 minutes. ${ungated() ? '' : 'You\u2019ll enter an email address to see your results. '}Your answers stay in this browser.</p>
+    <p class="iit-consent-note">Ten questions. ${ungated() ? '' : 'You\u2019ll enter an email address to see your results. '}Your answers stay in this browser.</p>
   </section>`;
 }
 
