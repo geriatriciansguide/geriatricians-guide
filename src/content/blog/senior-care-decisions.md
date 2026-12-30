@@ -43,19 +43,27 @@ This is the stage with the most options and the least certainty. You may not be 
 
 <!--/if--><!--if:aging-in-place-safety-risks-->**[Aging in Place: Safety Risks, What You Can Fix, and When to Move](/blog/aging-in-place-safety-risks)**: Which hazards matter most, what can be fixed, and how to plan a move before a crisis does.
 
-<!--/if-->Not sure it adds up to anything yet? The free **Is It Time?** assessment is ten questions with a plain next step at the end. [Take the assessment.](/is-it-time)
+<!--/if-->Two questions sit immediately beside that one. <!--unless:early-signs-cognitive-decline-->What does decline look like before anyone uses the word dementia? <!--/unless-->How do you see it on an ordinary visit, and how do you weigh what you've seen? Chapters 3 and 4 of *The Long Road* cover that. Can your loved one stay at home safely, as opposed to simply getting by there? Chapter 2 covers the capacities that have to hold and where the line actually falls.
 
-Two questions sit immediately beside that one. <!--unless:early-signs-cognitive-decline-->What does decline look like before anyone uses the word dementia? <!--/unless-->How do you see it on an ordinary visit, and how do you weigh what you've seen? Chapters 3 and 4 of *The Long Road* cover that. Can your loved one stay at home safely, as opposed to simply getting by there? Chapter 2 covers the capacities that have to hold and where the line actually falls.
+<aside class="post-tool" aria-label="Free tool">
+
+**Not sure it adds up to anything yet?** The free [Is It Time? assessment](/is-it-time) is ten questions with a plain next step at the end.
+
+</aside>
 
 ## Stage 2: The conversations
 
 The conversation that matters most here is the one with the person whose life is being discussed, and it’s the one I’ve watched derail most often, usually for a reason that has little to do with what's said.
 
-**[How to Talk to a Parent About Assisted Living (and What to Say When They Say No)](/blog/how-to-talk-about-assisted-living)**: Opening lines that keep the door open, lines that backfire, what to say to the most common objections, and what to do when the resistance turns out to be neurological rather than stubborn.
+**[How to Talk to a Parent About Assisted Living (and What to Say When They Say No)](/blog/how-to-talk-about-assisted-living)**: Opening lines that keep the door open, lines that tend to backfire, how to answer the most common concerns, and what to do if your loved one refuses.<!--if:when-to-stop-driving-->
 
-<!--if:when-to-stop-driving-->**[When Should Someone Stop Driving? The Signs and the Conversation](/blog/when-to-stop-driving)**: The signs that matter, who else can make the call, and why a report to the DMV doesn't stop the car.
+**[When Should Someone Stop Driving? The Signs and the Conversation](/blog/when-to-stop-driving)**: The signs that matter, who else can make the call, and why a report to the DMV doesn't stop the car.<!--/if-->
 
-<!--/if-->If you'd like to prepare before the first conversation, the free **Starting the Conversation** guide is a short, six-step framework for walking in ready to listen. [Get the guide.](/starting-the-conversation)
+<aside class="post-tool" aria-label="Free tool">
+
+**Want to prepare first?** The free [Starting the Conversation](/starting-the-conversation) guide helps you walk in ready to listen, in six short steps.
+
+</aside>
 
 ## Stage 3: Understanding the options
 
@@ -67,7 +75,7 @@ Independent living, assisted living, memory care, skilled nursing: the labels so
 
 <!--/if--><!--if:levels-of-care-->**[Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care)**: How care levels are assessed and priced, and how to see the increases coming.
 
-<!--/if--><!--unless:assisted-living-vs-skilled-nursing-->Assisted living and skilled nursing are not two points on one scale: one is custodial care and the other is medical care, and Chapter 12 of *The Long Road* covers what that difference drives, including who pays for which. <!--/unless-->Chapter 6 covers the levels of care themselves, including the small residential care homes that rarely come up in a search.<!--unless:levels-of-care--> Chapter 11, which is [free](/the-long-road#free-chapter), covers why the monthly bill climbs after move-in, even in the same apartment.<!--/unless-->
+<!--/if--><!--unless:assisted-living-vs-skilled-nursing-->Assisted living and skilled nursing are not two points on one scale: one is custodial care and the other is medical care, and Chapter 12 of *The Long Road* covers what that difference drives, including who pays for which. <!--/unless-->Chapter 6 covers the levels of care themselves, including the small residential care homes that rarely come up in a search.<!--unless:levels-of-care--> Chapter 11 covers why the monthly bill climbs after move-in, even in the same apartment.<!--/unless-->
 
 ## Stage 4: The money
 
@@ -75,31 +83,39 @@ Many people assume Medicare will cover more of this than it does, so it helps to
 
 **[Does Medicare Cover Assisted Living? What It Pays For, and What It Doesn't](/blog/does-medicare-cover-assisted-living)**: Medicare does not pay for assisted living or memory care. What it does cover, where the line falls precisely, and a common misunderstanding about therapy coverage.
 
-**[How to Pay for Assisted Living and Memory Care: The Funding Options, Explained](/blog/how-to-pay-for-assisted-living)**: The legitimate sources, a sensible order to work through them, and the three professionals to talk to.
+**[How to Pay for Assisted Living and Memory Care: Funding Options, Explained](/blog/how-to-pay-for-assisted-living)**: The legitimate sources, a sensible order to work through them, and the three professionals to talk to.<!--if:memory-care-cost-->
 
-<!--if:memory-care-cost-->**[How Much Does Memory Care Cost?](/blog/memory-care-cost)**: What the national estimates say, what the extra money should buy, and how people cover it.
+**[How Much Does Memory Care Cost?](/blog/memory-care-cost)**: What the national estimates say, what the extra money should buy, and how people cover it.<!--/if-->
 
-<!--/if-->Chapter 11 of *The Long Road* covers what care costs and how to budget for where the bill is heading rather than where it starts. It's the one chapter of the book I give away. [Read Chapter 11 free.](/the-long-road#free-chapter)
+<aside class="post-tool" aria-label="Free tool">
+
+**Working on a budget?** [Read Chapter 11 free](/the-long-road#free-chapter). It covers what senior care costs and how to plan for increases.
+
+</aside>
 
 ## Stage 5: Choosing well
 
 A good tour is a conversation. You and the community are both trying to work out whether your loved one would do well there, and these can help you prepare for it.
 
-**[Questions to Ask on an Assisted Living Tour](/blog/questions-to-ask-assisted-living-tour)**: Sixteen questions and what to listen for, including nights, falls, and what happens when needs change.
+**[16 Questions to Ask on an Assisted Living Tour, From a Geriatrician](/blog/questions-to-ask-assisted-living-tour)**: What to ask and what to listen for, including nights, falls, and what happens when needs change.
 
-**[Assisted Living Red Flags: What a Geriatrician Notices](/blog/assisted-living-red-flags)**: What I look at walking through a building and what matters less than you might think.
+**[Assisted Living Red Flags: What Does a Geriatrician Notice on a Tour?](/blog/assisted-living-red-flags)**: What I look at walking through a building and what matters less than you might think.
 
 **[Senior Living Placement Agency vs. Geriatric Care Manager: Who Works for You](/blog/placement-agency-vs-care-manager)**: How each kind of advisor is paid, what that means for the list you receive, and how to look up a community yourself.
-
-Take the free **Tour Day Kit** with you: 57 questions, a pocket card, a notes sheet, and a scorecard for comparing communities side by side. [Get the Tour Day Kit.](/tour-kit)
 
 <!--if:assisted-living-contract-->**[How to Read an Assisted Living Contract: 7 Clauses to Check Before You Sign](/blog/assisted-living-contract)**: The clauses to find, and what to ask while you can still say no.
 
 <!--/if-->The contract is easy to leave for last, and it settles a lot. Chapter 21 covers the clauses to read closely (rate increases, discharge, and holding the room during a hospital stay) before you sign.
 
+<aside class="post-tool" aria-label="Free tool">
+
+**Touring soon?** The free [Tour Day Kit](/tour-kit) has 57 questions, a pocket card, a notes sheet, and a scorecard for comparing communities.
+
+</aside>
+
 ## When it's dementia
 
-A dementia diagnosis doesn't belong to one stage. It runs alongside all of them and changes what each decision asks of you. Choosing the right setting, which [Memory Care vs. Assisted Living](/blog/memory-care-vs-assisted-living) walks through, is the first dementia decision rather than the last.<!--if:choose-memory-care-->
+A dementia diagnosis doesn't belong to one stage. It runs alongside all of them and changes what each decision asks of you. Choosing the right setting, which [Memory Care vs. Assisted Living](/blog/memory-care-vs-assisted-living) walks through, is one of the first important decisions for someone living with dementia.<!--if:choose-memory-care-->
 
 **[How to Choose a Memory Care Community: A Geriatrician’s Checklist](/blog/choose-memory-care)**: What to ask about night staffing, dementia training and agitation, and when to visit to see the real unit.<!--/if-->
 
@@ -139,7 +155,7 @@ The last chapter of the book is about you rather than your loved one, because a 
 
 <!--/if-->Other times the emergency is a deadline. There's a hospital telling you your loved one can't go home, and days rather than months to decide.
 
-If you're in that situation, do two things today. Ask whether your loved one is admitted as an inpatient or under observation, because Original Medicare covers a rehab stay only after at least three inpatient days. If the discharge feels unsafe, say so, and ask for the *Important Message from Medicare*. It has the phone number for a fast, independent review, and the call has to be made no later than the day of the planned discharge. ([Both are explained here.](/blog/does-medicare-cover-assisted-living))
+If you're in that situation, do two things today. Ask whether your loved one is admitted as an inpatient or under observation, because Original Medicare covers a rehab stay only after at least three inpatient days. If the discharge feels unsafe, say so, and ask for the notice called the *Important Message from Medicare*. It has the phone number for a fast, independent review, and the call has to be made no later than the day of the planned discharge. ([Both are explained here.](/blog/does-medicare-cover-assisted-living))
 
 Where your loved one goes when they leave the hospital does not have to be where they live from then on, so ask the case manager what short-term options exist. Chapter 5 of *The Long Road* covers how to buy time after that, and how to tell whether you have three weeks or six months.
 

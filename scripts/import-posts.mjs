@@ -72,7 +72,7 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
     body = [main, cta, ...after].filter(Boolean).join('\n\n');
   }
   /* A line in italics that points to a free tool gets its own box, so it doesn't read as body text. */
-  body = body.replace(/^\*([^*\n]*(?:\*[^*\n]+\*[^*\n]*)*\]\(\/(?:is-it-time|tour-kit|starting-the-conversation|medication-audit)\b[^*\n]*)\*$/gm,
+  body = body.replace(/^\*([^*\n]*(?:\*[^*\n]+\*[^*\n]*)*\]\(\/(?:is-it-time|tour-kit|starting-the-conversation|medication-audit|the-long-road#free-chapter)\b[^*\n]*)\*$/gm,
     (_, text) => `<aside class="post-tool" aria-label="Free tool">\n\n${text.replace(/^([^.?!]+\?)/, '**$1**')}\n\n</aside>`);
   body = body.trim();
 
