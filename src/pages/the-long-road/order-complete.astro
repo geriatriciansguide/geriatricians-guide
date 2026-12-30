@@ -1,0 +1,48 @@
+---
+/* Unlisted: the Stripe Payment Link sends buyers here after they pay. It holds no files.
+   With ?session_id= from Stripe, netlify/functions/book.mjs confirms the sale and the download
+   button appears. Otherwise the page reads as written: Kit's purchase email delivers the book. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Order Complete | The Geriatrician’s Guide" description="Your copy of The Long Road is on its way to your inbox." noindex>
+  <div class="sheet">
+    <p class="eyebrow">Order complete</p>
+    <h1 class="page-title">Thank you. The Long Road is on its way.</h1>
+    <div class="rule"></div>
+    <div id="book-ready" style="margin-bottom: 32px" hidden>
+      <p style="margin-bottom: 16px">Your book is ready now. Download it now and save the file. This button goes away if you refresh or close the page, but the link in your email keeps working.</p>
+      <a class="btn btn--primary" id="book-link" href="/the-long-road/order-complete" rel="nofollow">Download The Long Road (PDF)</a>
+    </div>
+    <div class="stack prose">
+      <p><span id="email-lead">Watch your inbox for an email with </span>the download links for the book and the printable tools that come with it, from <strong>dr.genualdi@geriatriciansguide.com</strong>. It can take up to 20 minutes, even though your receipt comes right away. Keep that email, and save the files once you’ve downloaded them. If a link ever stops working, write to me and I’ll send a new one.</p>
+      <p class="note-box">Don&rsquo;t see it after 20 minutes? Check your spam or promotions folder, and add the address to your contacts. Still nothing after an hour? Write to <a href="mailto:dr.genualdi@geriatriciansguide.com">dr.genualdi@geriatriciansguide.com</a> with the email address you used at checkout, and I&rsquo;ll send the links directly.</p>
+      <h2 class="eyebrow label-line" style="margin-top: 40px">About your receipt</h2>
+      <p>Your payment receipt arrives in a separate email from Link, which sells the book for us as the merchant of record through Stripe. On your card or bank statement, the charge begins with <strong>LINK.COM*</strong>.</p>
+      <h2 class="eyebrow label-line" style="margin-top: 40px">Where to start</h2>
+      <p>The book is written to be read out of order. Every chapter opens with what it answers and who it&rsquo;s for, so start with the part that matches where you are right now. If you&rsquo;re still deciding whether a move is needed at all, begin with the <a href="/the-long-road/is-it-time">Is It Time? assessment</a>.</p>
+    </div>
+  </div>
+  <script>
+    /* Show the download button only after the server confirms the sale. Any failure leaves the page as it was. */
+    // The order ID is held in memory only, never stored: a refresh falls back to the emailed link.
+    const params = new URLSearchParams(location.search);
+    const id = params.get('session_id');
+    if (params.has('session_id')) history.replaceState(null, '', location.pathname);
+
+    async function check(tries: number): Promise<void> {
+      const query = `session_id=${encodeURIComponent(id!)}`;
+      try {
+        const res = await fetch(`/api/book?${query}&check=1`);
+        if (res.status === 200 && (await res.json()).ready === true) {
+          (document.getElementById('book-link') as HTMLAnchorElement).href = `/api/book?${query}`;
+          document.getElementById('book-ready')!.hidden = false;
+          document.getElementById('email-lead')!.textContent = 'You\u2019ll also get an email with ';
+          return;
+        }
+        if (res.status !== 202 && res.status < 500) return;
+      } catch {}
+      if (tries > 1) setTimeout(() => check(tries - 1), 2500);
+    }
+    if (id) check(4);
+  </script>
+</BaseLayout>

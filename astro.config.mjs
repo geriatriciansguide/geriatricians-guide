@@ -1,29 +1,27 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import remarkRelease from './src/lib/remark-release.mjs';
 
 export default defineConfig({
   site: 'https://www.geriatriciansguide.com',
+  /* /about is written as about.html, so Netlify serves /about directly instead of
+     redirecting to /about/. That keeps every address identical to its canonical form. */
+  build: { format: 'file' },
+  trailingSlash: 'never',
+  /* Turns straight quotes in the articles into curly ones. */
+  markdown: { remarkPlugins: [remarkRelease], smartypants: true },
   integrations: [
     sitemap({
-      /* Keep the noindex thank-you pages out of the sitemap. */
-      filter: (page) => !/\/thanks\/?$/.test(page),
+      /* Keep the noindex pages out of the sitemap. */
+      filter: (page) => !/\/(thanks|order-complete|404|links|the-long-road\/is-it-time)\/?$/.test(page),
       /* Canonical form has no trailing slash (home stays "/"). */
       serialize: (item) => {
         const u = new URL(item.url);
-        if (u.pathname !== '/') u.pathname = u.pathname.replace(/\/+$/, '');
+        if (u.pathname !== '/') u.pathname = u.pathname.replace(/\/+$/, '').replace(/\.html$/, '');
         item.url = u.href;
         return item;
       },
     }),
   ],
-  /* The assessment used to sit behind an email gate at /is-it-time, with the tool at
-     /is-it-time-tool. The tool now lives at /is-it-time, so the old URL (printed in
-     The Long Road) forwards to it. */
-  redirects: {
-    '/is-it-time-tool': '/is-it-time',
-    /* The single product page moved from /products to /the-long-road. */
-    '/products': '/the-long-road',
-    /* Contact page retired 25 Nov 2026; contact is now a mailto link in the header and footer. */
-    '/contact': '/',
-  },
+  /* Redirects live in public/_redirects, so they are real 301s. */
 });

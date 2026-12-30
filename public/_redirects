@@ -1,0 +1,9 @@
+# The assessment moved to /is-it-time (the old address is printed in The Long Road).
+/is-it-time-tool   /is-it-time      301
+# The single product page moved from /products.
+/products          /the-long-road   301
+# Contact is a mailto link in the header and footer.
+/contact           /                301
+# An earlier address for the medication kit, used in emails already sent.
+/medication-kit         /medication-audit         301
+/medication-kit/thanks  /medication-audit/thanks  301

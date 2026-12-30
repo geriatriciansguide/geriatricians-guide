@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { liveMagnets } from '../data/magnets';
+---
+<BaseLayout title="Page not found | The Geriatrician’s Guide" description="That page isn’t here. These are good places to start instead." noindex>
+  <div class="sheet stack">
+    <p class="eyebrow">Page not found</p>
+    <h1 class="page-title">That page isn&rsquo;t here.</h1>
+    <p>The address may have changed or been mistyped. These are good places to start instead.</p>
+    <ul class="dash-list prose">
+      <li><a href="/is-it-time">Is It Time?</a> A free ten-question assessment.</li>
+      {liveMagnets.map((m) => <li><a href={`/${m.slug}`}>{m.name}</a> {m.card}</li>)}
+      <li><a href="/blog">Articles</a> on costs, contracts, tours, and care.</li>
+      <li><a href="/the-long-road">The Long Road</a> The complete guide.</li>
+    </ul>
+  </div>
+</BaseLayout>
