@@ -18,7 +18,7 @@ faq:
     a: "Find out the inpatient-vs-observation status during any hospital stay. This one question determines whether a later rehab stay is covered. Ask it out loud, and ask again if the answer is vague."
 ---
 
-**No. Medicare does not pay for assisted living or memory care. It does keep paying for your loved one's medical care wherever they live: doctor visits, hospital stays, prescriptions through a Part D plan, and, under specific rules, short-term rehab, home health, and hospice.**
+**No. Medicare does not pay for assisted living or memory care. It does keep paying for your loved one's medical care, regardless of where they live. Doctor visits, hospital stays, prescriptions through a Part D plan, and, under specific rules, short-term rehab, home health, and hospice all remain covered.**
 
 The room, the board, and the help with bathing, dressing, and medications aren't Medicare benefits, no matter how serious your loved one's condition. Many people find this out late, sometimes with a contract in hand, so if you're reading this early you're ahead.
 
@@ -69,7 +69,7 @@ Sometimes, for a short time. Medicare *does* cover a stay in a skilled nursing f
 2. **Care that meets the skilled definition**: nursing or therapy that requires licensed professionals, not just help with daily living.
 3. **Admission to a Medicare-certified facility**, generally within 30 days of the hospital discharge.
 
-**If the status was changed on you:** if the hospital admitted your loved one and later switched them to observation, Original Medicare now lets you [appeal that change](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change). Ask for the *Medicare Change of Status Notice* and file before leaving the hospital if you can. Winning can make the rehab stay coverable. The appeal doesn't apply if they were under observation the whole time.
+**If your loved one's status changes during the stay:** when a hospital admits someone as an inpatient and later switches them to observation, Original Medicare lets you [appeal that change](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change). Ask for the *Medicare Change of Status Notice* and file before leaving the hospital if you can. Winning can make the rehab stay coverable. The appeal doesn't apply if they were under observation the whole time.
 
 When all three conditions are met, here's the math:
 
@@ -135,8 +135,6 @@ Each of these has its own eligibility rules, and many people end up combining se
 Skilled nursing facilities and home health agencies must give a similar notice before Medicare-covered services end, with its own short deadline (generally noon the day before services stop), so read it the day it arrives. One difference matters there: if the reviewer sides with the provider, your loved one can be billed for services after the end date on the notice, so ask what each extra day would cost. ([Medicare explains fast appeals and their deadlines here](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/fast-appeals).) It's one of the few real levers people have, and almost no one knows it's there.
 
 Medicare covers medical care well and leaves the cost of daily care to you. Once you know where that line is, you can plan for it. For the other decisions that come with this one, start at [Senior Care Decisions: A Geriatrician's Guide](/blog/senior-care-decisions).
-
-*All patient stories are de-identified composites.*
 
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Medicare won’t pay the monthly bill. See how that bill grows, in a free chapter.</p>
