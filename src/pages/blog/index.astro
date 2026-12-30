@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostList from '../../components/PostList.astro';
 import Icon from '../../components/Icon.astro';
-import ThemeToggle from '../../components/ThemeToggle.astro';
 import { articlesOnly, HUB_SLUG, livePosts, liveTopics } from '../../lib/blog';
 import { collection } from '../../lib/schema';
 
@@ -14,11 +13,10 @@ const posts = articlesOnly(all);
 const topics = liveTopics(posts);
 ---
 <BaseLayout title={title} description={description} schema={[collection({ name: 'Articles', description, path: '/blog', items: all.map((p) => ({ title: p.data.title, path: `/blog/${p.slug}` })) })]}>
-<script is:inline slot="head">try{if(localStorage.getItem("tgg-reading-theme")==="dark")document.documentElement.dataset.reading="dark"}catch(e){}</script>
 <div class="article">
   <div class="article__sheet">
     <header class="article__head">
-      <div class="article__toprow"><p class="eyebrow">From the Guide</p><ThemeToggle /></div>
+      <div class="article__toprow"><p class="eyebrow">From the Guide</p></div>
       <h1 class="article__title">Articles</h1>
       <p class="article__sub">Knowing when it&rsquo;s time, paying for care, hard conversations, and the medical decisions that come up along the way, from a geriatrician who has spent years inside senior living communities.</p>
     </header>

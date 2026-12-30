@@ -2,7 +2,6 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostList from '../../../components/PostList.astro';
 import Icon from '../../../components/Icon.astro';
-import ThemeToggle from '../../../components/ThemeToggle.astro';
 import { articlesOnly, HUB_SLUG, livePosts, liveTopics } from '../../../lib/blog';
 import { breadcrumbs, collection } from '../../../lib/schema';
 
@@ -17,11 +16,10 @@ const items = topic.posts.map((p) => ({ title: p.data.title, path: `/blog/${p.sl
 /* A topic with a single article adds nothing to search yet, so it stays out until the second one. */
 ---
 <BaseLayout title={`${topic.name}: Articles from a Geriatrician | The Geriatrician’s Guide`} description={topic.description} noindex={topic.posts.length < 2} schema={[collection({ name: topic.name, description: topic.description, path, items }), breadcrumbs([{ name: 'Articles', path: '/blog' }, { name: topic.name, path }])]}>
-<script is:inline slot="head">try{if(localStorage.getItem("tgg-reading-theme")==="dark")document.documentElement.dataset.reading="dark"}catch(e){}</script>
 <div class="article">
   <div class="article__sheet">
     <header class="article__head">
-      <div class="article__toprow"><nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/blog">Articles</a></li><li>Topic</li></ol></nav><ThemeToggle /></div>
+      <div class="article__toprow"><nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/blog">Articles</a></li><li>Topic</li></ol></nav></div>
       <h1 class="article__title">{topic.name}</h1>
       <p class="article__sub">{topic.description}</p>
     </header>

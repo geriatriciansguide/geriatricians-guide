@@ -1,15 +1,17 @@
 ---
+/* Sun and moon button in the header. The choice is kept in this browser and applies to every page
+   (BaseLayout sets it before the page is drawn). The site starts in its light design. */
 import Icon from './Icon.astro';
 ---
-<button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark reading mode"><Icon name="moon" class="theme-toggle__moon" /><Icon name="sun" class="theme-toggle__sun" /><span class="theme-toggle__label" aria-hidden="true">Dark mode</span></button>
+<button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><Icon name="moon" size={20} class="theme-toggle__moon" /><Icon name="sun" size={20} class="theme-toggle__sun" /></button>
 <script is:inline>
   (function () {
-    var b = document.querySelector('.theme-toggle'), r = document.documentElement, l = b.querySelector('.theme-toggle__label');
-    function sync() { var d = r.dataset.reading === 'dark'; b.setAttribute('aria-pressed', d); l.textContent = d ? 'Light mode' : 'Dark mode'; }
+    var b = document.querySelector('.theme-toggle'), r = document.documentElement;
+    function sync() { var d = r.dataset.theme === 'dark'; b.setAttribute('aria-pressed', d); b.title = d ? 'Light mode' : 'Dark mode'; }
     sync();
     b.addEventListener('click', function () {
-      if (r.dataset.reading === 'dark') { delete r.dataset.reading; try { localStorage.removeItem('tgg-reading-theme'); } catch (e) {} }
-      else { r.dataset.reading = 'dark'; try { localStorage.setItem('tgg-reading-theme', 'dark'); } catch (e) {} }
+      if (r.dataset.theme === 'dark') { delete r.dataset.theme; try { localStorage.removeItem('tgg-reading-theme'); } catch (e) {} }
+      else { r.dataset.theme = 'dark'; try { localStorage.setItem('tgg-reading-theme', 'dark'); } catch (e) {} }
       sync();
     });
   })();

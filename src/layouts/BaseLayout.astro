@@ -48,6 +48,8 @@ const plausible = analytics && PLAUSIBLE_SRC;
     <meta name="twitter:card" content="summary_large_image" />
     <StructuredData entities={schema} />
 
+    {/* Before anything is drawn, so a dark-mode visitor never sees a light flash. */}
+    <script is:inline>try{if(localStorage.getItem("tgg-reading-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
     <link rel="preload" href="/fonts/SourceSans3.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Lora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/fonts/fonts.css" />
