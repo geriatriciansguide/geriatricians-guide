@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const LAUNCH_DATE = '2027-01-01';
+export const LAUNCH_DATE = '2026-12-30';
 export const POSTS_DIR = path.resolve('src/content/blog');
 
 export function today() {

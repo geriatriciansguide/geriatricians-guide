@@ -1,7 +1,7 @@
 ---
 title: "Senior Living Placement Agency vs. Geriatric Care Manager: Who Works for You"
 slug: "placement-agency-vs-care-manager"
-pubDate: 2027-01-01
+pubDate: 2026-12-30
 description: "A senior living placement agency is paid by the communities it recommends. A geriatrician explains how that works, and when to hire a care manager instead."
 topic: "Choosing a Community"
 order: 16

@@ -1,7 +1,7 @@
 ---
 title: "13 Signs Your Loved One Shouldn’t Live Alone Anymore"
 slug: "signs-someone-shouldnt-live-alone"
-pubDate: 2027-01-01
+pubDate: 2026-12-30
 description: "A geriatrician’s 13 signs someone shouldn’t live alone anymore: which mean act now, which mean keep watching, and how to weigh them."
 topic: "Warning Signs"
 order: 4

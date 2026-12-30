@@ -1,7 +1,7 @@
 ---
 title: "How to Pay for Assisted Living and Memory Care: Funding Options, Explained"
 slug: "how-to-pay-for-assisted-living"
-pubDate: 2027-01-01
+pubDate: 2026-12-30
 description: "Medicare won’t cover it. A geriatrician lays out the legitimate ways people pay for assisted living and memory care, and the order to work through them."
 topic: "Costs & Contracts"
 order: 14

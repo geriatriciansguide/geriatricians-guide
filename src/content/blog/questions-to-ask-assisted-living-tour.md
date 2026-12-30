@@ -1,7 +1,7 @@
 ---
 title: "16 Questions to Ask on an Assisted Living Tour, From a Geriatrician"
 slug: "questions-to-ask-assisted-living-tour"
-pubDate: 2027-01-01
+pubDate: 2026-12-30
 description: "A geriatrician’s 16 questions to ask on an assisted living tour: overnight staffing, medications, falls, the real cost, and when a resident must leave."
 topic: "Choosing a Community"
 order: 1
