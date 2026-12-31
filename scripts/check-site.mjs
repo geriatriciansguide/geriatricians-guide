@@ -33,5 +33,10 @@ for (const [url, text] of Object.entries(html)) {
     } else if (anchor && !html[to].includes(`id="${anchor}"`)) say(`missing anchor: ${href}`);
   }
 }
+/* The sitemap lists exactly the pages search engines may index. */
+const listed = [...fs.readFileSync(`${root}/sitemap-0.xml`, 'utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/');
+for (const url of listed) if (!(url in html) || /content="noindex/.test(html[url])) problems.push(`${url}  should not be in the sitemap`);
+for (const [url, text] of Object.entries(html)) if (!/content="noindex/.test(text) && !listed.includes(url)) problems.push(`${url}  missing from the sitemap`);
+
 console.log(problems.length ? problems.join('\n') : `${pages.length} pages checked, no problems.`);
 process.exit(problems.length ? 1 : 0);

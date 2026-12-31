@@ -6,7 +6,7 @@
  */
 
 import { ORG_ID, PERSON_ID, SITE_ID } from '../lib/schema';
-import { SITE, SITE_NAME } from '../data/site';
+import { INSTAGRAM_URL, SITE, SITE_NAME } from '../data/site';
 
 interface Props { entities?: Record<string, unknown>[] }
 const { entities = [] } = Astro.props;
@@ -60,7 +60,7 @@ const person = {
     'https://npiprofile.com/npi/1124482823',
     'https://www.doximity.com/pub/michael-genualdi-md',
     'https://www.linkedin.com/in/mikegenualdi/',
-    'https://www.instagram.com/geriatriciansguide/',
+    INSTAGRAM_URL,
   ],
   worksFor: { '@id': ORG_ID },
 };
@@ -74,7 +74,7 @@ const organization = {
   description: 'Independent education on senior care decisions. No compensation of any kind from senior living operators, placement services, or referral networks.',
   founder: { '@id': PERSON_ID },
   logo: `${SITE}/images/logo-wordmark-512.png`,
-  sameAs: ['https://www.instagram.com/geriatriciansguide/'],
+  sameAs: [INSTAGRAM_URL],
 };
 
 const website = {

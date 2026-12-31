@@ -39,7 +39,7 @@ function frontmatter(text) {
    every heading that asks a question, answered by the first paragraph under it. Wording that
    changes with release dates is left out. */
 function faqFrom(body) {
-  const text = body.replace(/<!--(if|unless):[\s\S]*?<!--\/\1-->/g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<aside[\s\S]*?<\/aside>/g, '');
+  const text = body.replace(/<!--(if|unless):[\s\S]*?<!--\/\1-->/g, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<(aside|div)[\s\S]*?<\/\1>/g, '');
   return [...text.matchAll(/^## (.+\?)\s*\n+([^\n]+)/gm)]
     .map(([, q, a]) => ({ q: strip(q), a: strip(a) }))
     .filter(({ a }) => a.length > 60 && !/:$/.test(a));
@@ -73,17 +73,19 @@ for (const file of fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort(
   }
   /* A line in italics that points to a free tool gets its own box, so it doesn't read as body text. */
   body = body.replace(/^\*([^*\n]*(?:\*[^*\n]+\*[^*\n]*)*\]\(\/(?:is-it-time|tour-kit|starting-the-conversation|medication-audit|the-long-road#free-chapter)\b[^*\n]*)\*$/gm,
-    (_, text) => `<aside class="post-tool" aria-label="Free tool">\n\n${text.replace(/^([^.?!]+\?)/, '**$1**')}\n\n</aside>`);
+    (_, text) => `<div class="post-tool">\n\n${text.replace(/^([^.?!]+\?)/, '**$1**')}\n\n</div>`);
   body = body.trim();
 
   const release = data.release?.match(/\d{4}-\d{2}-\d{2}/)?.[0];
   if (!release) warn(file, 'no release date, imported as a draft');
   const pubDate = release ?? LAUNCH_DATE;
   if (!data.topic && data.page_type === undefined) warn(file, 'no topic');
+  if ((data.search_title ?? data.title).length > 60) warn(file, 'search results may cut off this title: add a search_title of 60 characters or fewer');
   const faq = faqFrom(body);
   const out = [
     '---',
     `title: ${quote(curl(data.title))}`,
+    ...(data.search_title ? [`searchTitle: ${quote(curl(data.search_title))}`] : []),
     `slug: ${quote(data.slug)}`,
     `pubDate: ${pubDate}`,
     ...(data.date_modified > pubDate ? [`updated: ${data.date_modified}`] : []),

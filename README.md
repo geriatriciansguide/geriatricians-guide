@@ -27,7 +27,7 @@ To see the site as it will look on a later date: `PREVIEW_DATE=2027-03-01 npm ru
 | Colors and type (Brand Spec v3.0) | `src/styles/global.css` |
 | Redirects | `public/_redirects` |
 | Terms, Privacy, Disclaimer | `src/pages/` (attorney text, do not reword) |
-| Review password for preview copies | `netlify/edge-functions/password-gate.js` (the public domain is open) |
+| Review password for preview copies | `netlify/edge-functions/password-gate.js` holds its fingerprint and how to change it (the public domain is open) |
 
 ## Articles
 

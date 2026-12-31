@@ -12,7 +12,7 @@ const articles = FEATURED.flatMap((slug) => posts.filter((p) => p.slug === slug)
    address to Kit, which saves the tag with the sign-up if it is still in the address then. */
 const fromInstagram = (path: string) => path.replace(/(#.*)?$/, (hash) => `?utm_source=instagram&utm_medium=social${hash}`);
 const free = [
-  { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions and a plain answer about what to do next.' },
+  { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions and a plain answer about what to do next. You’ll need an email to see your results.' },
   ...liveMagnets.map((m) => ({ href: `/${m.slug}`, name: m.name, text: m.card })),
   { href: '/the-long-road#free-chapter', name: 'Chapter 11 of The Long Road', text: 'What senior care actually costs.' },
 ];

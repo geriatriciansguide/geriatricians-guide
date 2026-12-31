@@ -1,5 +1,6 @@
 ---
 title: "Senior Care Decisions: A Geriatrician’s Guide, Stage by Stage"
+searchTitle: "Senior Care Decisions: A Geriatrician’s Stage-by-Stage Guide"
 slug: "senior-care-decisions"
 pubDate: 2026-12-30
 description: "A geriatrician’s map of senior care decisions in the order they arrive: whether it’s time, how to raise it, what it costs, and how to choose a community."
@@ -45,11 +46,11 @@ This is the stage with the most options and the least certainty. You may not be 
 
 <!--/if-->Two questions sit immediately beside that one. <!--unless:early-signs-cognitive-decline-->What does decline look like before anyone uses the word dementia? <!--/unless-->How do you see it on an ordinary visit, and how do you weigh what you've seen? Chapters 3 and 4 of *The Long Road* cover that. Can your loved one stay at home safely, as opposed to simply getting by there? Chapter 2 covers the capacities that have to hold and where the line actually falls.
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Not sure it adds up to anything yet?** The free [Is It Time? assessment](/is-it-time) is ten questions with a plain next step at the end.
 
-</aside>
+</div>
 
 ## Stage 2: The conversations
 
@@ -59,11 +60,11 @@ The conversation that matters most here is the one with the person whose life is
 
 **[When Should Someone Stop Driving? The Signs and the Conversation](/blog/when-to-stop-driving)**: The signs that matter, who else can make the call, and why a report to the DMV doesn't stop the car.<!--/if-->
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Want to prepare first?** The free [Starting the Conversation](/starting-the-conversation) guide helps you walk in ready to listen, in six short steps.
 
-</aside>
+</div>
 
 ## Stage 3: Understanding the options
 
@@ -87,11 +88,11 @@ Many people assume Medicare will cover more of this than it does, so it helps to
 
 **[How Much Does Memory Care Cost?](/blog/memory-care-cost)**: What the national estimates say, what the extra money should buy, and how people cover it.<!--/if-->
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Working on a budget?** [Read Chapter 11 free](/the-long-road#free-chapter). It covers what senior care costs and how to plan for increases.
 
-</aside>
+</div>
 
 ## Stage 5: Choosing well
 
@@ -107,11 +108,11 @@ A good tour is a conversation. You and the community are both trying to work out
 
 <!--/if-->The contract is easy to leave for last, and it settles a lot. Chapter 21 covers the clauses to read closely (rate increases, discharge, and holding the room during a hospital stay) before you sign.
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Touring soon?** The free [Tour Day Kit](/tour-kit) has 57 questions, a pocket card, a notes sheet, and a scorecard for comparing communities.
 
-</aside>
+</div>
 
 ## When it's dementia
 

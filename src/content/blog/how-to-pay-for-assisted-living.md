@@ -1,5 +1,6 @@
 ---
 title: "How to Pay for Assisted Living and Memory Care: Funding Options, Explained"
+searchTitle: "How to Pay for Assisted Living and Memory Care"
 slug: "how-to-pay-for-assisted-living"
 pubDate: 2026-12-30
 description: "Medicare won’t cover it. A geriatrician lays out the legitimate ways people pay for assisted living and memory care, and the order to work through them."
@@ -7,7 +8,7 @@ topic: "Costs & Contracts"
 order: 14
 faq:
   - q: "What number am I actually trying to cover?"
-    a: "Start with the real cost, which depends more than anything else on the level of care your loved one needs. The advertised price is a starting point. The full monthly cost is the base rate plus every care fee for your loved one’s actual needs, and it rises as care needs grow. Plan for what the cost could become over several years, because the money has to last as long as the care does. (Chapter 11 of The Long Road shows how to find the real number, and it’s free.)"
+    a: "Start with the real cost, which depends more than anything else on the level of care your loved one needs. The advertised price is a starting point. The full monthly cost is the base rate plus every care fee for your loved one’s actual needs, and it rises as care needs grow. Plan for what the cost could become over several years, because the money has to last as long as the care does."
   - q: "Can private savings and income cover it?"
     a: "For most people, this is where it starts: savings, retirement accounts, pensions, Social Security, and investment income. Senior care is often paid for with assets that were meant as an inheritance. That can be a tender subject, and talking about it early, as a family, can prevent a lot of conflict later."
   - q: "Will long-term care insurance pay?"
@@ -30,7 +31,13 @@ If you're working out how to pay for assisted living, the first number you see c
 
 ## What number am I actually trying to cover?
 
-Start with the real cost, which depends more than anything else on the level of care your loved one needs. The advertised price is a starting point. The full monthly cost is the base rate plus every care fee for your loved one's actual needs, and it rises as care needs grow. Plan for what the cost could become over several years, because the money has to last as long as the care does. (Chapter 11 of *The Long Road* shows how to find the real number, and [it's free](/the-long-road#free-chapter).<!--if:levels-of-care--> [Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care) explains why it rises.<!--/if-->)
+Start with the real cost, which depends more than anything else on the level of care your loved one needs. The advertised price is a starting point. The full monthly cost is the base rate plus every care fee for your loved one's actual needs, and it rises as care needs grow. Plan for what the cost could become over several years, because the money has to last as long as the care does.<!--if:levels-of-care--> ([Assisted Living Levels of Care: Why Your Bill Keeps Going Up](/blog/levels-of-care) explains why it rises.)<!--/if-->
+
+<div class="post-tool">
+
+**Not sure what your number is?** [Read Chapter 11 free](/the-long-road#free-chapter). It shows how the base rate, care fees, and yearly increases add up.
+
+</div>
 
 ## Can private savings and income cover it?
 

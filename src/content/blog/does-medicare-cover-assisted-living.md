@@ -1,5 +1,6 @@
 ---
 title: "Does Medicare Cover Assisted Living? What It Pays For, and What It Doesn’t"
+searchTitle: "Does Medicare Cover Assisted Living? What It Pays For"
 slug: "does-medicare-cover-assisted-living"
 pubDate: 2026-12-30
 description: "No, Medicare doesn’t pay for assisted living or memory care. What it does cover, why observation status matters, and what to say when therapy is ending."
@@ -46,7 +47,13 @@ These are the gaps to plan for, because they're the expensive ones.
 
 There is one narrow exception, for dementia. A Medicare pilot called [GUIDE](https://www.cms.gov/priorities/innovation/innovation-models/guide), scheduled to run until 2032, gives people with dementia a care navigator, a care plan and a 24-hour support line through participating practices. For some people living at home with an unpaid caregiver, it also pays for a small yearly amount of respite care. It requires Original Medicare. People in assisted living may qualify for the program but not for the respite. People living in a memory care unit or long-term in a nursing home, and people on hospice, aren't eligible at all. Ask your loved one's doctor whether a practice near you participates.
 
-Outside that, for a person who needs ongoing help to live safely, Medicare pays for essentially none of the cost of that help. That's the gap people have to plan around. Chapter 11 of *The Long Road* shows how big it is and why it grows, and [the chapter is free](/the-long-road#free-chapter).
+Outside that, for a person who needs ongoing help to live safely, Medicare pays for essentially none of the cost of that help. That's the gap people have to plan around.
+
+<div class="post-tool">
+
+**Planning for that gap?** [Read Chapter 11 free](/the-long-road#free-chapter). It shows how big the gap is and why it grows.
+
+</div>
 
 ## What does Medicare still cover in assisted living or memory care?
 

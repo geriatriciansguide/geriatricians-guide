@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import remarkRelease from './src/lib/remark-release.mjs';
@@ -19,6 +20,12 @@ export default defineConfig({
         const u = new URL(item.url);
         if (u.pathname !== '/') u.pathname = u.pathname.replace(/\/+$/, '').replace(/\.html$/, '');
         item.url = u.href;
+        /* The finished page decides the rest: one marked noindex (such as a topic with a single
+           article) is left out, and an article is listed with the date it last changed. */
+        const html = fs.readFileSync(`dist${u.pathname === '/' ? '/index' : u.pathname}.html`, 'utf8');
+        if (/name="robots" content="noindex/.test(html)) return undefined;
+        const changed = html.match(/"dateModified":"([\d-]+)"/)?.[1];
+        if (changed) item.lastmod = changed;
         return item;
       },
     }),

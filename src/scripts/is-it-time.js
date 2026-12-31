@@ -214,15 +214,28 @@ function screenIntro() {
     <div class="iit-title-rule"></div>
 
     <div class="iit-lede">
-      <p>There\u2019s a difference between a person who\u2019s declining and someone who can no longer safely live alone \u2014 and months can be lost in the fog between.</p>
+      <p>There\u2019s a difference between a person who\u2019s declining and someone who can no longer safely live alone. Months can be lost in the fog between.</p>
     </div>
-    <p class="iit-intro-body">This isn\u2019t a test to pass or fail. It\u2019s a way to turn a vague impression into something you can see \u2014 and put in front of someone who isn\u2019t ready to see it yet.</p>
-    <p class="iit-intro-body">Answer honestly, and score each question as an actual number. That\u2019s what turns the feeling you\u2019ve been carrying around into something you can act on.</p>
+    <p class="iit-intro-body">Ten questions, and a plain answer at the end about what to do next. ${ungated() ? '' : '<strong>You\u2019ll need an email to see your results.</strong> '}Your answers stay in this browser.</p>
+    <p class="iit-intro-body">If your loved one is having a medical emergency right now, call <strong>911</strong> or go to the ER. Come back to this assessment when things are stable.</p>
 
-    <p class="iit-section-label">Before you begin</p>
-    <p class="iit-note">If your loved one is having a medical emergency right now, call <strong>911</strong> or go to the ER. Come back to this assessment when things are stable.</p>
-    <p class="iit-note">If there\u2019s someone else who knows your loved one well \u2014 a sibling, a spouse, a friend \u2014 it\u2019s worth asking them to score this separately too, before comparing notes. Where you agree helps validate what you\u2019re seeing. If they score it more favorably than you, that gap may mean you\u2019re minimizing, or it may mean something worth paying closer attention to. If they score it more severely than you, listen. They may have been waiting for you to ask. If there\u2019s no one else, that\u2019s fine, this works just as well on its own.</p>
-    <p class="iit-note">One thing before you start: there\u2019s no single score at the end. Some gaps can be weighed against everything that\u2019s going right; some can\u2019t. So instead of a total, you\u2019ll get a plain answer: what to do next.</p>
+    <!-- Attorney requirement: the full disclaimer directly above an unchecked box, and no way in without checking it. -->
+    <p class="iit-section-label iit-section-label--start">Interactive assessment disclaimer</p>
+    <div class="iit-consent-body"><p>${CONSENT_DISCLAIMER}</p></div>
+    <label class="iit-check iit-consent-check">
+      <input type="checkbox" autocomplete="off" id="iit-consent"${consented ? ' checked' : ''}>
+      <span class="iit-check-box">${ICON.check}</span>
+      <span>I agree to the <a href="${TERMS_HREF}">Terms of Use</a> and acknowledge this tool is for educational purposes, not medical advice.</span>
+    </label>
+    <div class="iit-cta-row">
+      <button class="btn btn--primary" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
+    </div>
+    <p class="iit-consent-hint"${consented ? ' hidden' : ''}>Check the box above to begin.</p>
+
+    <p class="iit-section-label">How it works</p>
+    <p class="iit-note">This isn\u2019t a test to pass or fail. It\u2019s a way to turn a vague impression into something you can see, and put in front of someone who isn\u2019t ready to see it yet. Answer honestly, and score each question as an actual number. That\u2019s what turns the feeling you\u2019ve been carrying around into something you can act on.</p>
+    <p class="iit-note">There\u2019s no single score at the end. Some gaps can be weighed against everything that\u2019s going right; some can\u2019t. So instead of a total, you\u2019ll get a plain answer: what to do next.</p>
+    <p class="iit-note">If there\u2019s someone else who knows your loved one well (a sibling, a spouse, a friend), it\u2019s worth asking them to score this separately too, before comparing notes. Where you agree helps validate what you\u2019re seeing. If they score it more favorably than you, that gap may mean you\u2019re minimizing, or it may mean something worth paying closer attention to. If they score it more severely than you, listen. They may have been waiting for you to ask. If there\u2019s no one else, that\u2019s fine, this works just as well on its own.</p>
 
     <p class="iit-section-label">How to score</p>
     <p class="iit-scale-intro">Every question is scored 0, 1, or 2. Some spell out what each number means. The rest use this scale.</p>
@@ -236,19 +249,6 @@ function screenIntro() {
         </div>
       </div>`).join('')}
     </div>
-
-    <p class="iit-section-label">Interactive assessment disclaimer</p>
-    <div class="iit-consent-body"><p>${CONSENT_DISCLAIMER}</p></div>
-    <label class="iit-check iit-consent-check">
-      <input type="checkbox" autocomplete="off" id="iit-consent"${consented ? ' checked' : ''}>
-      <span class="iit-check-box">${ICON.check}</span>
-      <span>I agree to the <a href="${TERMS_HREF}">Terms of Use</a> and acknowledge this tool is for educational purposes, not medical advice.</span>
-    </label>
-    <div class="iit-cta-row">
-      <button class="btn btn--primary" data-action="begin"${consented ? '' : ' disabled'}>Begin the assessment ${ICON.arrowRight}</button>
-    </div>
-    <p class="iit-consent-hint"${consented ? ' hidden' : ''}>Check the box above to begin.</p>
-    <p class="iit-consent-note">Ten questions. ${ungated() ? '' : 'You\u2019ll enter an email address to see your results. '}Your answers stay in this browser.</p>
   </section>`;
 }
 
@@ -315,9 +315,9 @@ function navHTML() {
   `;
 }
 
-/* Attorney-supplied clickwrap, reproduced verbatim from "Is It Time Clickwrap
-   Disclaimer" — do not edit or paraphrase. Emphasis (bold) is as supplied. */
-const CONSENT_DISCLAIMER = 'The \u201cIs It Time?\u201d self-assessment tool is designed solely as an educational rubric to help families explore and reflect upon potential senior care needs. <strong>THE RESULTS OF THIS ASSESSMENT ARE PURELY INFORMATIONAL AND EXPLORATORY; THEY DO NOT CONSTITUTE A CLINICAL EVALUATION OR MEDICAL DIAGNOSIS.</strong> This tool evaluates general scenarios and cannot account for the specific medical history, physical health, or cognitive nuances of your loved one. Therefore, the results generated by this tool <strong>should not be used as the sole basis for making senior care, medical, or financial decisions.</strong> Before altering care levels, changing living arrangements, or making medical decisions, you must consult with your loved one\u2019s treating physician, a geriatric specialist, or another qualified elder care professional who can provide a personalized, clinical evaluation. By checking the box and using this tool, you acknowledge its purely educational nature and agree that The Geriatrician\u2019s Guide LLC is not liable for any actions taken based on these exploratory results.';
+/* Attorney-supplied clickwrap, reproduced verbatim from section 3 of the final "Medical and
+   Liability Disclaimers" (October 8, 2026). Do not edit or paraphrase. Emphasis (bold) is as supplied. */
+const CONSENT_DISCLAIMER = 'The \u201cIs It Time?\u201d self-assessment tool is designed solely as an educational rubric to help families explore and reflect upon potential senior care needs. <strong>THE RESULTS OF THIS ASSESSMENT ARE PURELY INFORMATIONAL AND EXPLORATORY; THEY DO NOT CONSTITUTE A CLINICAL EVALUATION OR MEDICAL DIAGNOSIS.</strong> This tool evaluates general scenarios and cannot account for the specific medical history, physical health, or cognitive nuances of your loved one. Therefore, the results generated by this tool <strong>should not be used as the sole basis for making senior care, medical, or financial decisions.</strong> Before altering care levels, changing living arrangements, or making medical decisions, you must consult with your loved one\u2019s treating physician, a geriatric specialist, or another qualified elder care professional who can provide a personalized, clinical evaluation. By checking the box and using this tool, you acknowledge its purely educational nature and agree that The Geriatrician\u2019s Guide LLC is not liable for any actions taken based on these exploratory results. The \u201cIs It Time?\u201d tool temporarily utilizes your browser\u2019s session storage strictly to prevent data loss if you refresh the page. All inputs are permanently cleared the moment you close your browser tab. We do not use persistent cookies for this tool, and your specific assessment answers are never transmitted to or stored on our servers.';
 
 function screenEmail() {
   return `

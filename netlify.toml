@@ -36,3 +36,8 @@
   for = "/downloads/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/is-it-time-assessment.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"

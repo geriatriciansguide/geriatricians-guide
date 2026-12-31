@@ -1,0 +1,13 @@
+---
+/* A swipe post from Instagram, as plain images on this site. */
+import { INSTAGRAM_URL } from '../data/site';
+interface Props { folder: string; slides: string[] }
+const { folder, slides } = Astro.props;
+---
+<section class="swipe" aria-labelledby="swipe-title">
+  <h2 id="swipe-title">The short version</h2>
+  <ul class="swipe__slides" tabindex="0" aria-label="Slides, scroll sideways to see them all">
+    {slides.map((alt, i) => <li><img src={`/images/swipes/${folder}/${i + 1}.webp`} alt={alt} width="760" height="950" loading="lazy" /></li>)}
+  </ul>
+  <p>Swipe for more. I post guides like this one on Instagram at <a class="prose-link" href={INSTAGRAM_URL}>@geriatriciansguide</a>.</p>
+</section>

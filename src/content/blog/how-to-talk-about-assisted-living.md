@@ -1,5 +1,6 @@
 ---
 title: "How to Talk to a Parent About Assisted Living (and What to Say When They Say No)"
+searchTitle: "How to Talk to a Parent About Assisted Living"
 slug: "how-to-talk-about-assisted-living"
 pubDate: 2026-12-30
 description: "How to talk about assisted living with a parent: a geriatrician’s opening lines, lines that backfire, and what to say to the 8 most common objections."
@@ -32,11 +33,11 @@ Three things can make it go better.
 
 **Talk with the other people involved first.** That might be siblings, a spouse, other relatives, or a close friend who helps care for your loved one. Try to agree on what you're asking for before anyone sits down with them. If you disagree in the moment, the conversation can turn to that instead. (Chapter 8 of [*The Long Road*](/the-long-road) covers making this decision with more than one person involved.)
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Want help preparing?** The free [Starting the Conversation](/starting-the-conversation) guide covers it in six short steps.
 
-</aside>
+</div>
 
 ## What exactly can I say to start?
 

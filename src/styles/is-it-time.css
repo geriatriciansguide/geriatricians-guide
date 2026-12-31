@@ -54,6 +54,8 @@
 }
 .iit-section-label::after { content: ""; flex: 1; height: 1px; background: var(--hairline); }
 
+.iit-section-label--start { margin: 32px 0 14px; }
+
 .iit-note {
   font-family: var(--font-sans); font-weight: 400; font-size: 19px;
   color: var(--ink); line-height: 1.8; margin-bottom: 22px; text-wrap: pretty;
