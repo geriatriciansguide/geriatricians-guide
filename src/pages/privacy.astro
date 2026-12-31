@@ -1,12 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { LEGAL_LAST_MODIFIED } from '../data/site';
+import { PRIVACY_LAST_MODIFIED } from '../data/site';
 ---
 <BaseLayout title="Privacy Policy | The Geriatrician’s Guide" description="What The Geriatrician’s Guide collects, why, who processes it, and the choices you have.">
   <div class="sheet legal">
 <p class="legal__eyebrow">LEGAL</p>
 <h1>Privacy Policy</h1>
-<p class="legal__meta">Last modified: {LEGAL_LAST_MODIFIED}</p>
+<p class="legal__meta">Last modified: {PRIVACY_LAST_MODIFIED}</p>
 <div class="legal__rule"></div>
 
 <h2>Section 1: Overview and Core Separation from Clinical Health Records</h2>
@@ -39,16 +39,18 @@ import { LEGAL_LAST_MODIFIED } from '../data/site';
 <li>Delivering administrative updates, guides, and educational rubrics you have requested.</li>
 <li>Sending promotional newsletters and marketing communications via Kit, subject to your explicit right to opt out at any time.</li>
 <li>Responding to messages you send us by email.</li>
+<li>Measuring and improving how the Websites are used, through privacy-focused, cookieless website analytics.</li>
 </ul>
 
 <h2>Section 5: Disclosures to Third Parties</h2>
-<p>The Geriatrician&rsquo;s Guide LLC does not sell, lease, or trade user data to third-party data brokers. Personal data is shared exclusively with authorized third-party service providers acting as data processors under binding corporate contracts. These include:</p>
+<p>The Geriatrician&rsquo;s Guide LLC does not sell, lease, or trade user data to third-party data brokers. Personal data is shared exclusively with authorized third-party service providers. Some act as our data processors under binding corporate contracts. Others, such as Stripe and Link, use information under their own terms and privacy policies. The providers include:</p>
 <ul>
 <li><b>Kit:</b> For the secure processing, segmentation, and delivery of our email newsletters and digital guides. When you buy an ebook, your purchase information, such as your name, email address, and the product you bought, is also shared with Kit through Stripe&rsquo;s integration so that we can tag your purchase and deliver your ebook.</li>
 <li><b>Stripe and Link (Merchant of Record):</b> For the secure processing of payments and taxes on our digital product sales. Stripe and Link collect and use your payment information under their own terms and privacy policies.</li>
+<li><b>Cloudflare (Web Analytics):</b> For cookieless website analytics, such as which pages are visited, the page a visitor came from, browser type, and page speed. We do not use it on the &quot;Is It Time?&quot; assessment pages.</li>
 <li><b>Website Hosting Providers:</b> To maintain the operational functionality of the website.</li>
 </ul>
-<p>All processors are contractually restricted from using user data for any purpose outside the explicit service boundaries defined by the Company.</p>
+<p>Providers that act as our data processors are contractually restricted from using user data for any purpose outside the explicit service boundaries defined by the Company.</p>
 
 <h2>Section 6: Consumer Rights and Opt-Out Framework</h2>
 <p>Users possess specific rights regarding their personal data:</p>
@@ -62,7 +64,7 @@ import { LEGAL_LAST_MODIFIED } from '../data/site';
 
 <div class="legal__contact">
 <p><b>Contact Us:</b><br>The Geriatrician&rsquo;s Guide LLC<br>By e-mail: <a href="mailto:dr.genualdi@geriatriciansguide.com">dr.genualdi@geriatriciansguide.com</a></p>
-<p class="legal__copy">Copyright &copy; 2026 The Geriatrician&rsquo;s Guide LLC<br>Effective Date: December 15, 2026. Last Modified: {LEGAL_LAST_MODIFIED}</p>
+<p class="legal__copy">Copyright &copy; 2026 The Geriatrician&rsquo;s Guide LLC<br>Effective Date: December 15, 2026. Last Modified: {PRIVACY_LAST_MODIFIED}</p>
 </div>
   </div>
 </BaseLayout>

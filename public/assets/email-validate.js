@@ -125,20 +125,15 @@
       .then(function (d) {
         /* Kit's bot guard: the signup is held until the person confirms on Kit's check page.
            Nothing is subscribed until they do, so send them there (or hand the URL back). */
-        if (d && d.status === 'quarantined' && d.url) { guard(d.url, done, function () { reset(); show(form, 'Signup not finished. Submit again when you are ready.'); }, failed); return; }
+        if (d && d.status === 'quarantined' && d.url) { guard(d.url, onSuccess, function () { reset(); show(form, 'Signup not finished. Submit again when you are ready.'); }, failed); return; }
         if (d && d.status && d.status !== 'success') throw 0;
-        done();
+        onSuccess();
       })
       .catch(failed);
     function failed() {
       reset();
       if (onFail) return onFail();
       show(form, 'Your email did not go through. Try again in a few minutes, or write to dr.genualdi@geriatriciansguide.com and I will send it to you.');
-    }
-    /* Count the signup by form name only. The address never goes to analytics. */
-    function done() {
-      try { if (window.plausible && form.dataset.track) window.plausible('Signup', { props: { form: form.dataset.track } }); } catch (x) {}
-      onSuccess();
     }
     function reset() { if (b) { b.disabled = false; b.innerHTML = label; } }
   };
