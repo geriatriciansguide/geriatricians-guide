@@ -8,6 +8,9 @@ import { livePosts } from '../lib/blog';
 const FEATURED = ['placement-agency-vs-care-manager', 'does-medicare-cover-assisted-living'];
 const posts = await livePosts();
 const articles = FEATURED.flatMap((slug) => posts.filter((p) => p.slug === slug));
+/* Only the Instagram bio points here, so every sign-up link says so. The form sends the page
+   address to Kit, which saves the tag with the sign-up if it is still in the address then. */
+const fromInstagram = (path: string) => path.replace(/(#.*)?$/, (hash) => `?utm_source=instagram&utm_medium=social${hash}`);
 const free = [
   { href: '/is-it-time', name: 'Is It Time?', text: 'Ten questions and a plain answer about what to do next.' },
   ...liveMagnets.map((m) => ({ href: `/${m.slug}`, name: m.name, text: m.card })),
@@ -19,14 +22,14 @@ const free = [
     <div class="links">
       <h1>Free tools and articles from a geriatrician</h1>
       <h2 class="eyebrow">Free downloads and assessment</h2>
-      <ul>{free.map((l) => <li><a href={l.href}><b>{l.name}</b><span>{l.text}</span></a></li>)}</ul>
+      <ul>{free.map((l) => <li><a href={fromInstagram(l.href)}><b>{l.name}</b><span>{l.text}</span></a></li>)}</ul>
       <h2 class="eyebrow">From the posts</h2>
       <ul>
         {articles.map((p) => <li><a href={`/blog/${p.slug}`}><b>{p.data.title}</b></a></li>)}
         <li><a href="/blog"><b>All articles</b></a></li>
       </ul>
       <h2 class="eyebrow">The complete guide</h2>
-      <ul><li><a href="/the-long-road"><b>The Long Road</b><span>41 chapters, from the first signs through hospice.</span></a></li></ul>
+      <ul><li><a href={fromInstagram("/the-long-road")}><b>The Long Road</b><span>41 chapters, from the first signs through hospice.</span></a></li></ul>
       <p style="margin-top: 32px; font-size: 17px">No placement commissions. No facility money. Ever.<br />Content is for general education only, not medical advice.</p>
     </div>
   </section>
