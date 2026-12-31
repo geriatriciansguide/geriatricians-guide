@@ -99,7 +99,7 @@ Whichever kind of help you choose, knowing who pays for it lets you put the advi
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Not sure whether it’s time to move at all?</p>
 
-The free **Is It Time?** assessment is ten questions across safety, cognition, daily living, and your own sustainability, with a plain next step at the end.
+The free **Is It Time?** assessment is ten questions across safety, cognition, daily living, and your own sustainability, with a plain next step at the end. It isn't a diagnosis. It's a starting point for a conversation with their doctor.
 
 <p><a class="btn btn--on-dark" href="/is-it-time">Take the Is It Time? assessment</a></p>
 
