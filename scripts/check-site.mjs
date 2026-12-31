@@ -24,7 +24,7 @@ for (const [url, text] of Object.entries(html)) {
   if (!image || !fs.existsSync(root + image)) say(`share image missing: ${image}`);
   for (const [, href] of text.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (!/^[/#]/.test(href) || href === '#') continue;
-    const [target, anchor] = href.replace(/&#38;|&amp;/g, '&').split('#');
+    const [target, anchor] = href.replace(/&#38;|&amp;/g, '&').replace(/\?[^#]*/, '').split('#');
     const to = target === '' ? url : target.replace(/(.)\/$/, '$1');
     if (!(to in html)) {
       if (redirects.has(to)) say(`links to a redirect: ${href}`);
