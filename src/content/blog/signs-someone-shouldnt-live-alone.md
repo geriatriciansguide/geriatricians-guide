@@ -42,11 +42,11 @@ This takes many forms. I've seen a week's worth of pills carried in a paper groc
 
 The risk climbs with the number of medications. Taking five or more at once, which we call polypharmacy, is linked to more falls. Some drugs, including sedatives and sleep aids, can cause falls or confusion on their own. The next step is to get the full list in front of their doctor or pharmacist, who can decide what's still needed and how to change anything safely. The free [Medication Audit Kit](/medication-audit) has a sheet for that list and the questions to bring with it.
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Recognize one of these?** Call their doctor this week, or today if it came on suddenly. The free [Is It Time? assessment](/is-it-time) can help you see the rest of the picture.
 
-</aside>
+</div>
 
 ## Which signs mean it's time for a closer look?
 

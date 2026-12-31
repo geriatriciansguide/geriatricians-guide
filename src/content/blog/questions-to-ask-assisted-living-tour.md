@@ -1,5 +1,6 @@
 ---
 title: "16 Questions to Ask on an Assisted Living Tour, From a Geriatrician"
+searchTitle: "16 Questions to Ask on an Assisted Living Tour"
 slug: "questions-to-ask-assisted-living-tour"
 pubDate: 2026-12-30
 description: "A geriatrician’s 16 questions to ask on an assisted living tour: overnight staffing, medications, falls, the real cost, and when a resident must leave."
@@ -88,11 +89,11 @@ You'll see the dining room on the tour, and you may be offered lunch. Say yes if
 
 **"Who would notice if my loved one started losing weight, and what happens next?"** Unintended weight loss is often an early sign that something has gone wrong: a new illness, a swallowing problem, depression, or a medication side effect. It's easy to catch when residents are weighed on a regular schedule, and easy to miss when they aren't, so ask what the routine is.
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Touring this week?** The free [Tour Day Kit](/tour-kit) has all 57 of my questions, plus a pocket card to carry in and a scorecard for afterward.
 
-</aside>
+</div>
 
 ## What should I ask about falls and emergencies?
 

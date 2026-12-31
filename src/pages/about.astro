@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
+import { INSTAGRAM_URL } from '../data/site';
 
 const title = 'About Michael D. Genualdi, MD | The Geriatrician’s Guide';
 const description = 'Michael D. Genualdi, MD, is Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine. Why he wrote this guide, and who doesn’t pay for it.';
@@ -25,6 +26,13 @@ const description = 'Michael D. Genualdi, MD, is Board-Certified in Internal Med
 
       <h2>Who pays for this</h2>
       <p>I do not accept commissions, referral fees, or sponsorships from senior living operators or placement services. Not now, not later. The Geriatrician&rsquo;s Guide is supported by one thing, which is people buying the book. When I tell you what to ask on a tour, the only interest I&rsquo;m serving is your loved one&rsquo;s.</p>
+
+      <h2>Checking my credentials</h2>
+      <p>The American Board of Internal Medicine lets anyone <a class="prose-link" href="https://www.abim.org/verify-physician">look up a physician&rsquo;s certification</a>. Search for Michael Genualdi and you&rsquo;ll see internal medicine and geriatric medicine. I&rsquo;d do the same for any physician giving advice online.</p>
+
+      <h2>On Instagram</h2>
+      <p>I post short, practical swipe-through guides at <a class="prose-link" href={INSTAGRAM_URL}>@geriatriciansguide</a>: what to ask on a tour, what to say to a loved one, what Medicare does and doesn&rsquo;t pay for. They&rsquo;re made to be saved, or sent to whoever is helping you.</p>
+
       <p><a class="btn btn--primary" href="/#free-tools">Start with a free tool <Icon name="arrow" /></a></p>
       <p>Or read <a class="prose-link" href="/the-long-road#free-chapter">a free chapter of <em>The Long Road</em></a> on what senior care actually costs.</p>
     </div>

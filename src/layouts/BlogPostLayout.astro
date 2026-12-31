@@ -1,13 +1,15 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Icon from '../components/Icon.astro';
+import Swipe from '../components/Swipe.astro';
+import { swipes } from '../data/swipes';
 import { topicByName } from '../data/topics';
 import { updatedLabel, type Post } from '../lib/blog';
 import { article, breadcrumbs, collection, faqPage } from '../lib/schema';
 
 interface Props { post: Post; related: Post[]; topicIsLive: boolean; all: Post[] }
 const { post, related, topicIsLive, all } = Astro.props;
-const { title, description, pubDate, updated, lead, faq, hub } = post.data;
+const { title, searchTitle = title, description, pubDate, updated, lead, faq, hub } = post.data;
 const topic = topicByName(post.data.topic);
 const path = `/blog/${post.slug}`;
 const topicPath = topic && `/blog/topic/${topic.slug}`;
@@ -17,8 +19,9 @@ const schema: Record<string, unknown>[] = [
 ];
 if (hub) schema.push(collection({ name: title, description, path, items: all.filter((p) => !p.data.hub).map((p) => ({ title: p.data.title, path: `/blog/${p.slug}` })) }));
 if (faq.length) schema.push(faqPage(faq));
-/* Google shows about 60 characters, so long headlines go without the site name. */
-const pageTitle = title.length > 45 ? title : `${title} | The Geriatrician’s Guide`;
+/* Google shows about 60 characters, so the site name goes on only when it fits. */
+const withSite = `${searchTitle} | The Geriatrician’s Guide`;
+const pageTitle = withSite.length > 60 ? searchTitle : withSite;
 ---
 <BaseLayout title={pageTitle} description={description} schema={schema} ogType="article">
 <div class="article">
@@ -38,6 +41,7 @@ const pageTitle = title.length > 45 ? title : `${title} | The Geriatrician’s G
       {lead && <p class="article__sub">{lead}</p>}
       <slot />
     </div>
+    {swipes[post.slug] && <Swipe {...swipes[post.slug]} />}
     <div class="article__end">
       <div class="author-card"><img src="/images/author-profile.webp" alt="" width="192" height="192" loading="lazy" /><div><p class="eyebrow">About the author</p><p>The Geriatrician&rsquo;s Guide is founded and edited by <b>Michael D. Genualdi, MD</b>, Board-Certified in Internal Medicine and Geriatric Medicine by the American Board of Internal Medicine. After completing his residency and fellowship training at Stanford, he spent years caring for older adults across the full range of care settings &mdash; including serving as medical director of a primary care practice embedded in dozens of senior living communities. He built this resource to share what that experience has taught him, so people can care for a loved one with confidence instead of guesswork. The Geriatrician&rsquo;s Guide does not accept compensation of any kind from senior living operators, placement services, or referral networks.</p></div></div>
       {related.length > 0 && (

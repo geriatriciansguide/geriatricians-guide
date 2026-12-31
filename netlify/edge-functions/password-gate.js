@@ -2,12 +2,15 @@
 // address (deploy previews, the netlify.app address) asks for the review password and
 // stays out of search results.
 const PUBLIC_HOSTS = ["www.geriatriciansguide.com", "geriatriciansguide.com"];
-const PASSWORD = "ggreview2026";
+/* This code is public, so it holds only a fingerprint of the password, never the password itself.
+   To change it: pick a long random password, then set CHECK to the output of
+   node -e 'const h=(s)=>crypto.createHash("sha256").update(s).digest("hex");console.log(h(h("tgg-gate:"+process.argv[1])))' <password> */
+const CHECK = "fc2a3fe2e0259853aff0563b823a54655ee56cb840cca3a80c96c50d700e2596";
 const COOKIE = "tgg_gate";
 const MAX_AGE = 60 * 60 * 24 * 30; // stay signed in for 30 days
 
-async function tokenFor(pw) {
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("tgg-gate:" + pw));
+async function sha256(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
@@ -67,14 +70,14 @@ export default async (request, context) => {
   const url = new URL(request.url);
   if (PUBLIC_HOSTS.includes(url.hostname)) return context.next();
 
-  const token = await tokenFor(PASSWORD);
-
-  if (context.cookies.get(COOKIE) === token) return context.next();
+  const cookie = context.cookies.get(COOKIE);
+  if (cookie && (await sha256(cookie)) === CHECK) return context.next();
 
   if (request.method === "POST" && url.pathname === "/__gate") {
     const form = await request.formData();
     const next = safeNext(form.get("next"));
-    if (form.get("password") === PASSWORD) {
+    const token = await sha256("tgg-gate:" + String(form.get("password") ?? "").trim());
+    if ((await sha256(token)) === CHECK) {
       return new Response(null, {
         status: 303,
         headers: {

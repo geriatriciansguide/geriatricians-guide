@@ -1,5 +1,6 @@
 ---
 title: "Senior Living Placement Agency vs. Geriatric Care Manager: Who Works for You"
+searchTitle: "Placement Agency vs. Care Manager: Who Works for You"
 slug: "placement-agency-vs-care-manager"
 pubDate: 2026-12-30
 description: "A senior living placement agency is paid by the communities it recommends. A geriatrician explains how that works, and when to hire a care manager instead."
@@ -41,6 +42,12 @@ The subject has had national attention, too. In 2024, the chairman of the U.S. S
 
 > **What I've seen:** I've reviewed plenty of "matched" lists with people. They almost always assume the list was filtered for quality and safety. What it usually tells you is which communities have a contract. I've watched people tour a beautiful building near the top of their budget, fall a little in love, and never learn that two communities down the road (cheaper, better staffed, with a cleaner inspection record) weren't on the list. The list can still be a good start. It helps to know it's a partial map.
 
+<div class="post-tool">
+
+**Already have a list?** The free [Tour Day Kit](/tour-kit) covers what to look up before a visit, 57 questions to ask, and a scorecard for comparing communities.
+
+</div>
+
 ## How do I vet a community myself?
 
 It's easy to assume that every community on a "matched" list has been checked for quality. A few states require a basic check: Washington, for example, [makes agencies look up](https://app.leg.wa.gov/RCW/default.aspx?cite=18.330.070) a community's enforcement status and tell you the result. Elsewhere, ask the advisor what they review before adding a community, and when they last looked. Then look for yourself: the record is public in most states and free to read.
@@ -49,12 +56,6 @@ It's easy to assume that every community on a "matched" list has been checked fo
 - **Find out who owns and operates it.** The name on the sign is often not the company in charge. Ask who holds the license and who manages the building day to day, then search the state's records for the other communities they run. Medicare-certified nursing homes carry a federal star rating and inspection history on the government's [Care Compare](https://www.medicare.gov/care-compare/) site. Assisted living isn't on it at all, because these communities are licensed by the state rather than certified by Medicare, so the record is thinner and varies by where you live, though most states let you search findings by operator and not only by building.
 
 If something in the record worries you, ask about it on the tour. The whole exercise takes an afternoon. (For the tour itself, [Questions to Ask on an Assisted Living Tour](/blog/questions-to-ask-assisted-living-tour) covers what to ask once you’re inside the building, and [Assisted Living Red Flags](/blog/assisted-living-red-flags) covers what to notice while you're there.)
-
-<aside class="post-tool" aria-label="Free tool">
-
-**Doing your own vetting?** The free [Tour Day Kit](/tour-kit) covers what to look up before a visit, 57 questions to ask, and a scorecard for comparing communities.
-
-</aside>
 
 ## What is a geriatric care manager?
 

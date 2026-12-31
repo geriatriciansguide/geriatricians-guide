@@ -5,6 +5,8 @@ const blog = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    /* A shorter title for search results and browser tabs. The headline on the page stays `title`. */
+    searchTitle: z.string().max(60).optional(),
     /* The release date. The article appears on the site that morning, Pacific time. */
     pubDate: z.date(),
     updated: z.date().optional(),

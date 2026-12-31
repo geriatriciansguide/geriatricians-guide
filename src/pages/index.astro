@@ -9,7 +9,7 @@ const description = 'Free tools and a complete guide from a geriatrician: when i
 const posts = await livePosts();
 const hub = posts.find((p) => p.slug === HUB_SLUG);
 const recent = articlesOnly(posts).slice(0, 4);
-const isItTime = { slug: 'is-it-time', name: 'Is It Time?', cardLabel: 'Is it time?', card: 'Ten questions on safety, memory, daily tasks, and caregiver strain. You get a plain answer: what to do next.', kind: 'Free assessment' };
+const isItTime = { slug: 'is-it-time', name: 'Is It Time?', cardLabel: 'Is it time?', card: 'Ten questions on safety, memory, daily tasks, and caregiver strain. You get a plain answer: what to do next. You’ll need an email to see your results.', kind: 'Free assessment' };
 const tools = [isItTime, ...liveMagnets];
 ---
 <BaseLayout title={title} description={description}>

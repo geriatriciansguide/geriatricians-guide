@@ -1,5 +1,6 @@
 ---
 title: "Assisted Living Red Flags: What Does a Geriatrician Notice on a Tour?"
+searchTitle: "Assisted Living Red Flags a Geriatrician Looks For"
 slug: "assisted-living-red-flags"
 pubDate: 2026-12-30
 description: "The assisted living red flags a geriatrician notices on a tour, and the good signs, that you can see for yourself before anyone answers a question."
@@ -68,11 +69,11 @@ Then ask about the people in charge. How long has the executive director been he
 
 Ask about ownership as well: "Has the community changed owners or management recently, or is a change planned?" New owners can bring improvements. They can also change staffing, fees, or who can stay, so ask what residents have been told.
 
-<aside class="post-tool" aria-label="Free tool">
+<div class="post-tool">
 
 **Taking a tour soon?** The free [Tour Day Kit](/tour-kit) puts what to watch for on a card that fits in your pocket.
 
-</aside>
+</div>
 
 ## Which parts of the building should you ask to see?
 

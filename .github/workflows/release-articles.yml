@@ -26,3 +26,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Release scheduled article"
           git push
+      # GitHub turns off scheduled jobs after 60 days without a commit in a public repository.
+      - name: Keep the schedule on during quiet stretches
+        run: |
+          [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -lt $((45 * 86400)) ] && exit 0
+          date -u +%F > .github/last-keepalive
+          git add .github/last-keepalive
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Keep scheduled publishing on"
+          git push

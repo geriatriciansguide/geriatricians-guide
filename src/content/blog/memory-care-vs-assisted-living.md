@@ -52,6 +52,12 @@ Memory care is designed for people living with Alzheimer's disease, another form
 
 **The environment should help with confusion.** Good memory care is designed with simplified layouts, looped hallways that bring a resident back to a familiar place, visual cues, contrast for failing vision, and secured outdoor space, along with activities that fit each resident's abilities. Not every community has all of this, so look for it when you visit.
 
+<div class="post-tool">
+
+**Going to see one?** The free [Tour Day Kit](/tour-kit) includes the memory care questions I'd ask on the unit.
+
+</div>
+
 ## How do the costs compare?
 
 The national median for assisted living is about $6,200 a month ([CareScout's 2025 survey](https://www.carescout.com/cost-of-care)). Recent national estimates for memory care run from about $6,700 to $8,600 a month. Memory care usually costs more because of the secured setting, the specialized training, and the additional staff. Both figures vary a lot by location and by how much care a person needs.<!--if:memory-care-cost--> ([How Much Does Memory Care Cost?](/blog/memory-care-cost) breaks the numbers down.)<!--/if-->
@@ -76,12 +82,6 @@ A clinician should help you make this call, because it turns on cognition and sa
 - **What is likely to change?** Alzheimer's disease and most other dementias progress. Look for a community that can care for your loved one as their needs grow. That's different from moving into memory care before it's needed.
 
 Some communities offer both levels and can move a resident from one to the other as needs change, which can spare a move across town. It can also help a couple who need different levels of care stay close. [Questions to Ask on an Assisted Living Tour](/blog/questions-to-ask-assisted-living-tour) has more to ask about.
-
-<aside class="post-tool" aria-label="Free tool">
-
-**Going to see one?** The free [Tour Day Kit](/tour-kit) includes the memory care questions I'd ask on the unit.
-
-</aside>
 
 ## What are the two most common mistakes?
 

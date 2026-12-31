@@ -4,6 +4,7 @@
  */
 export const SITE = 'https://www.geriatriciansguide.com';
 export const SITE_NAME = 'The Geriatrician’s Guide';
+export const INSTAGRAM_URL = 'https://www.instagram.com/geriatriciansguide/';
 
 /*
  * Cloudflare Web Analytics (free, cookieless). In Cloudflare: Web Analytics > Manage site.
