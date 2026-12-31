@@ -1,6 +1,8 @@
 /*
- * The buy link for The Long Road: the live Stripe Payment Link (Managed Payments).
- * Every buy button uses it. After payment, Stripe sends the buyer to
+ * Every buy button links to /buy. The rules in public/_redirects send visitors in the
+ * United States and its territories on to the live Stripe Payment Link (Managed Payments),
+ * and everyone else to /the-long-road/us-only, because the Terms limit sales to the U.S.
+ * To change the Stripe link, edit public/_redirects. After payment, Stripe sends the buyer to
  * https://www.geriatriciansguide.com/the-long-road/order-complete
  */
-export const CHECKOUT_URL = 'https://buy.stripe.com/eVq6oB7BcfkD7Xy8Cs1B600';
+export const CHECKOUT_URL = '/buy';

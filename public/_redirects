@@ -7,3 +7,6 @@
 # An earlier address for the medication kit, used in emails already sent.
 /medication-kit         /medication-audit         301
 /medication-kit/thanks  /medication-audit/thanks  301
+# Buy buttons. U.S. visitors go to the Stripe checkout; everyone else sees the U.S.-only page.
+/buy  https://buy.stripe.com/eVq6oB7BcfkD7Xy8Cs1B600  302  Country=us,pr,gu,vi,as,mp
+/buy  /the-long-road/us-only                          302

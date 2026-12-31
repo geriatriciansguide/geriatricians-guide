@@ -27,6 +27,7 @@ for (const [url, text] of Object.entries(html)) {
     const [target, anchor] = href.replace(/&#38;|&amp;/g, '&').replace(/\?[^#]*/, '').split('#');
     const to = target === '' ? url : target.replace(/(.)\/$/, '$1');
     if (!(to in html)) {
+      if (to === '/buy' && redirects.has(to)) continue; // sends buyers to Stripe by country
       if (redirects.has(to)) say(`links to a redirect: ${href}`);
       else if (!fs.existsSync(root + to) || fs.statSync(root + to).isDirectory()) say(`broken link: ${href}`);
     } else if (anchor && !html[to].includes(`id="${anchor}"`)) say(`missing anchor: ${href}`);
