@@ -223,7 +223,7 @@ main:focus { outline: none; }
 .buy-box__price span { font-family: var(--font-sans); font-weight: 400; font-size: 17px; color: var(--muted); }
 .buy-box .btn { width: 100%; }
 .buy-agree { margin-bottom: 14px; font-size: 16px; line-height: 1.6; color: var(--muted); }
-.buy-terms { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--hairline); font-weight: 300; font-size: 15px; line-height: 1.7; color: var(--faint); }
+.buy-terms { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.6; color: var(--muted); }
 
 /* ---- Home ---- */
 .hero { background: var(--midnight); padding: clamp(40px, 6vw, 80px) var(--pad-x) clamp(48px, 5.5vw, 72px); }
