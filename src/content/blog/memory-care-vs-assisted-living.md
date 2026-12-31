@@ -70,7 +70,7 @@ With dementia, a person may not be able to see what has changed. They believe wh
 
 A clinician should help you make this call, because it turns on cognition and safety, and someone can seem very well on a good afternoon. Timing matters too. If the confusion appeared or got much worse over hours or days, or during a hospital stay, it may be delirium, which has a physical cause and often improves with treatment. Get that evaluated right away, and don't choose a long-term setting based on how your loved one is that week. Once things are stable, these are the questions that point the way:
 
-- **Can your loved one stay safe in an unlocked building?** Any history of wandering, getting lost, or not recognizing where they are leans toward memory care. (Leaving the stove on is a reason not to live alone. By itself, it isn't a reason for a locked door.)
+- **Can your loved one stay safe in an unlocked building?** Any history of wandering, getting lost, or not recognizing where they are is a reason to ask their doctor about memory care. (Leaving the stove on is a reason not to live alone. By itself, it isn't a reason for a locked door.)
 - **Can they direct their own day?** Someone who can't reliably find the dining room, follow a schedule, or call for help when they need it is asking more of assisted living than it's built to give.
 - **Would they know what to do in an emergency?** This is the most important question. If a fire alarm went off, would they recognize it and leave, or follow directions? Memory care is staffed for people who may not.
 - **What is likely to change?** Alzheimer's disease and most other dementias progress. Look for a community that can care for your loved one as their needs grow. That's different from moving into memory care before it's needed.
@@ -106,6 +106,6 @@ The free **Tour Day Kit** has a full memory care section: how the unit is secure
 
 </aside>
 
-Still working out whether it's time for a change at all? The free **Is It Time?** assessment is ten questions with a plain next step at the end. [Take the assessment.](/is-it-time)
+Still working out whether it's time for a change at all? The free **Is It Time?** assessment is ten questions with a plain next step at the end. It isn't a diagnosis. It's a starting point for a conversation with their doctor. [Take the assessment.](/is-it-time)
 
 Choosing the right setting is one of the first important decisions for someone living with dementia. [*The Long Road: A Geriatrician’s Complete Guide to Senior Care Decisions*](/the-long-road) covers what comes next: how to respond when behavior starts changing, who does what on a dementia care team, how to stay connected as your loved one changes, and the end-of-life planning that dementia specifically requires.

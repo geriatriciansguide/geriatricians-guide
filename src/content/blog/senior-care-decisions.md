@@ -169,7 +169,7 @@ What it will do is help you ask useful questions, understand how pricing and cov
 <aside class="post-cta" aria-label="Free tool">
 <p class="post-cta__title">Not sure where you are on this road?</p>
 
-One of the most common places to be stuck is not knowing whether it's actually time to act. My free **Is It Time?** assessment is ten questions across safety, cognition, daily living, and your own sustainability. It ends with one plain next step: call the doctor this week, start planning, keep watching, or not yet. It also gives you something concrete to compare with someone else who knows your loved one.
+One of the most common places to be stuck is not knowing whether it's actually time to act. My free **Is It Time?** assessment is ten questions across safety, cognition, daily living, and your own sustainability. It isn't a diagnosis. It's a starting point for a conversation with their doctor. It ends with one plain next step: call the doctor this week, start planning, keep watching, or not yet. It also gives you something concrete to compare with someone else who knows your loved one.
 
 <p><a class="btn btn--on-dark" href="/is-it-time">Take the assessment</a></p>
 
