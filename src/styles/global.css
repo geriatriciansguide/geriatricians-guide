@@ -307,6 +307,14 @@ main:focus { outline: none; }
 .parts__ch { font-size: 16px; color: var(--faint); }
 .parts h3 { font-size: 23px; line-height: 1.3; }
 .parts p { margin-top: 6px; font-size: 17px; line-height: 1.7; color: var(--muted); }
+.chapter-list { margin-top: 10px; font-size: 17px; }
+.chapter-list summary { padding: 8px 0; font-weight: 600; color: var(--label); cursor: pointer; }
+.chapter-list ol { margin: 4px 0 6px; padding-left: 34px; }
+.chapter-list li { padding: 5px 0 5px 4px; line-height: 1.55; }
+.start-list { margin-top: 16px; }
+.start-list > div { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--hairline); line-height: 1.55; }
+.start-list dt { font-weight: 600; }
+@media (max-width: 600px) { .start-list > div { grid-template-columns: 1fr; } }
 .buy-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; padding: clamp(28px, 4vw, 44px); background: var(--raised); border-top: 4px solid var(--terra); border-radius: var(--radius); box-shadow: var(--shadow-card); }
 .buy-panel h2 { font-size: 28px; line-height: 1.25; }
 .buy-panel .dash-list { font-size: 17px; }
