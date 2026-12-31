@@ -20,7 +20,7 @@ To see the site as it will look on a later date: `PREVIEW_DATE=2027-03-01 npm ru
 | What | Where |
 | --- | --- |
 | Buy link | `src/data/checkout.ts` |
-| Plausible script, Search Console code | `src/data/site.ts` |
+| Cloudflare analytics token, Search Console code | `src/data/site.ts` |
 | Free tools (landing and thank-you pages) | `src/data/magnets.ts` |
 | Topics | `src/data/topics.ts` |
 | Articles | `src/content/blog/*.md` |

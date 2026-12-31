@@ -6,10 +6,10 @@ export const SITE = 'https://www.geriatriciansguide.com';
 export const SITE_NAME = 'The Geriatrician’s Guide';
 
 /*
- * Plausible (cookieless analytics). In Plausible: Site settings > Site installation.
- * Paste the script address from the snippet, e.g. https://plausible.io/js/pa-XXXXXXXX.js
+ * Cloudflare Web Analytics (free, cookieless). In Cloudflare: Web Analytics > Manage site.
+ * Paste only the token from the snippet. The Privacy Policy names this tool, so change both together.
  */
-export const PLAUSIBLE_SRC = '';
+export const CLOUDFLARE_ANALYTICS_TOKEN = 'ed5a575042f04706a3d9ef4b23e24fee';
 
 /*
  * Google Search Console. Only needed if the domain is verified with an HTML tag
