@@ -18,6 +18,71 @@ const parts = [
   { n: 'Coda', ch: 'Ch. 41', title: 'Sustaining Yourself Over the Long Road', text: 'Respite, paid help, and the permission most caregivers never give themselves.' },
 ];
 
+/* Chapter titles exactly as printed in the book. The Coda is a single chapter, already named above. */
+const chapters: Record<string, { start: number; titles: string[] }> = {
+  I: { start: 1, titles: [
+    'The Decision No One Wants to Make',
+    'What “Aging in Place” Really Means, and When It Stops Working',
+    'How to Actually See What’s Happening',
+    'Is It Time? Interpreting the Evidence',
+    'Urgent or Not: Do You Have Three Weeks or Six Months?',
+    'The Levels of Care',
+    'When You’re Met With Resistance',
+    'Making This Decision Together',
+    'Getting the Legal Documents in Place',
+    'Geography, Proximity, and the Move-Closer Tradeoff',
+  ] },
+  II: { start: 11, titles: [
+    'What Senior Care Actually Costs',
+    'The Insurance Landscape: Medicare, Medicaid, and What Each One Is For',
+    'Medicaid Planning Before Resources Are Exhausted',
+    'How Long-Term Care Insurance Works, and Its Pitfalls',
+    'Veterans Benefits for Senior Care',
+    'The House: Selling, Renting, and Bridge Funding',
+    'Continuing Care Retirement Communities (CCRCs): What You’re Really Buying',
+    'Putting It Together: Building a Funding Plan That Lasts',
+  ] },
+  III: { start: 19, titles: [
+    'How to Tour Well',
+    'What to Look For',
+    'The Contract and the Decision',
+  ] },
+  IV: { start: 22, titles: [
+    'The First 90 Days',
+    'Who’s the Doctor Now? Medical Care After the Move',
+    'Reading a Care Plan and Showing Up to Care Conferences',
+    'Medication Management in a Community',
+    'Monitoring Health From a Distance',
+    'Hospitalizations and the Return',
+    'Recognizing Decline and When Care Needs to Increase',
+    'Recognizing and Reporting Suspected Neglect or Abuse',
+    'When a Placement Stops Working',
+  ] },
+  V: { start: 31, titles: [
+    'Understanding the Types and Stages of Dementia',
+    'Approaching Changing Behaviors',
+    'Staying Connected as Your Loved One Changes',
+    'Choosing a Memory Care Community',
+    'The Care Team: Who Does What in Dementia Care',
+    'End-of-Life Planning Specific to Dementia',
+  ] },
+  VI: { start: 37, titles: [
+    'The Goals-of-Care Conversation',
+    'Palliative Care vs. Hospice',
+    'How Hospice Works in a Community',
+    'What a Good Death Looks Like',
+  ] },
+};
+
+/* From the book's own "Where are you on the road?" page. */
+const starts = [
+  { when: 'You’re worried, but there’s no crisis yet', where: 'Chapters 1 through 6' },
+  { when: 'A hospital wants an answer in days', where: 'Chapters 5, 6, 11, and 12, in that order' },
+  { when: 'You’re touring and comparing communities', where: 'Part II for the money, then Part III' },
+  { when: 'Your loved one has already moved', where: 'Part IV' },
+  { when: 'You’re facing dementia or the end of life', where: 'Part V, then Part VI' },
+];
+
 const inside = [
   'What senior living actually costs: the base rate on the brochure, the care-level fees that rarely come up on the tour, and how the number climbs as needs change.',
   'Whether you have three weeks or six months to decide, and how to tell, so one bad afternoon doesn’t force the choice before you’re ready.',
@@ -63,12 +128,17 @@ const faq = [
     </div>
 
     <div class="book-section">
+      <h2 class="section-head">Where to open it first</h2>
+      <dl class="start-list">{starts.map((x) => <div><dt>{x.when}</dt><dd>{x.where}</dd></div>)}</dl>
+    </div>
+
+    <div class="book-section">
       <h2 class="section-head">What you&rsquo;ll find inside</h2>
       <ul class="dash-list">{inside.map((t) => <li>{t}</li>)}</ul>
       <figure class="look-inside">
-        <img src="/images/inside-3.webp" alt="A page from Chapter 11: the story of a patient whose monthly bill rose by thousands of dollars within eighteen months" width="760" height="984" loading="lazy" />
-        <img src="/images/inside-4.webp" alt="A page from Chapter 11 comparing all-inclusive pricing with a base rate plus care-level fees" width="760" height="984" loading="lazy" />
-        <figcaption>Two pages from Chapter 11, which you can read free below.</figcaption>
+        <a href="/images/inside-3-large.webp"><img src="/images/inside-3.webp" alt="A page from Chapter 11: the story of a patient whose monthly bill rose by thousands of dollars within eighteen months" width="760" height="984" loading="lazy" /></a>
+        <a href="/images/inside-4-large.webp"><img src="/images/inside-4.webp" alt="A page from Chapter 11 comparing all-inclusive pricing with a base rate plus care-level fees" width="760" height="984" loading="lazy" /></a>
+        <figcaption>Two pages from Chapter 11. Select a page to read it at full size, or <a class="prose-link" href="#free-chapter">get the whole chapter free</a>.</figcaption>
       </figure>
     </div>
 
@@ -76,9 +146,21 @@ const faq = [
       <h2 class="section-head">How it&rsquo;s organized</h2>
       <ol class="parts">
         {parts.map((p) => (
-          <li><div class="parts__rail"><span class="parts__num">{p.n}</span><span class="parts__ch">{p.ch}</span></div><div><h3>{p.title}</h3><p>{p.text}</p></div></li>
+          <li><div class="parts__rail"><span class="parts__num">{p.n}</span><span class="parts__ch">{p.ch}</span></div><div><h3>{p.title}</h3><p>{p.text}</p>
+            {chapters[p.n] && (
+              <details class="chapter-list">
+                <summary>See the {chapters[p.n].titles.length} chapters</summary>
+                <ol start={chapters[p.n].start}>{chapters[p.n].titles.map((t) => <li>{t}</li>)}</ol>
+              </details>
+            )}</div></li>
         ))}
       </ol>
+    </div>
+
+    <div class="book-section">
+      <h2 class="section-head">What the $97 pays for</h2>
+      <p>One book that covers the whole decision: whether it&rsquo;s time, what it will cost, how to choose, and what to do after the move. A geriatrician wrote it, and readers are the only ones who pay for it.</p>
+      <p>For scale, assisted living runs around $6,200 a month at the national median. The eight chapters on money are there so you can see the full number before you sign, not a year later.</p>
     </div>
 
     <div class="book-section" id="buy">
