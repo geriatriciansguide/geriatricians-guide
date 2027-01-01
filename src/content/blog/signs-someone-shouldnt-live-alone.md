@@ -12,6 +12,7 @@ faq:
     a: "These signs are serious too. The difference is that they usually build over weeks or months, so you have time to look carefully and involve their doctor. They tend to show up together and rarely improve on their own. Once you’re seeing two or three, in more than one part of daily life, it’s time to make a plan."
   - q: "How do I weigh what I’m seeing?"
     a: "When small signs add up, what you may be seeing is frailty: a loss of the reserve a person needs to recover from a setback. A frail older adult and a robust one can look similar over an afternoon visit. The difference shows after an infection or a fall, when one recovers and the other never fully does. So along with asking whether the living situation works today, ask what would happen after one bad week."
+summary: "Decline usually builds across several areas at once, so don't wait for one dramatic event. A fall, something dangerous going unnoticed at home, getting lost somewhere familiar, and unmanaged medications are each reason enough to act now. Other signs call for a closer look, and weighing them together shows whether it's time."
 ---
 
 The signs someone shouldn't live alone anymore are almost always there before the crisis. The trouble is that they arrive slowly, one at a time, and each on its own is easy to explain away.

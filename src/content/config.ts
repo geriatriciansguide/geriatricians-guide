@@ -19,6 +19,12 @@ const blog = defineCollection({
     /* Position among articles released on the same day. */
     order: z.number().default(50),
     lead: z.string().optional(),
+    /* A two-to-three sentence direct answer, shown in a "Short answer" box at the top of the article and
+       published as the article's abstract. Leave it off an article that already opens with its answer. */
+    summary: z.string().optional(),
+    /* Set only after Dr. Genualdi has actually reviewed the article. Adds "Reviewed by" on the page and
+       reviewedBy / lastReviewed in the page markup. Not set on anything until he confirms. */
+    reviewed: z.date().optional(),
     related: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),

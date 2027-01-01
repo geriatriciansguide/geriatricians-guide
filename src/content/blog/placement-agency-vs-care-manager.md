@@ -17,6 +17,7 @@ faq:
     a: "A geriatric care manager (you’ll also see the title aging life care professional) is usually a nurse or social worker with specialized training in aging. The main difference is who pays: you pay them, so they work for you."
   - q: "Which one do you actually need?"
     a: "It depends on where you are. If you mostly need a quick list of nearby communities to start touring, a placement service can save you a lot of legwork. Plan to do your own check on safety and quality. If the situation is complicated (dementia, conflicting family opinions, an unclear whether-to-move-at-all question, a medically fragile person, a need for someone to coordinate over months), a geriatric care manager’s independent, paid-by-you judgment is usually worth what it costs."
+summary: "A senior living placement agency is free to you because the community pays it a commission when someone moves in, so its list is a partial map, not a quality-filtered one. A geriatric care manager is paid by you and works for you. Ask any advisor how they're paid, and set your budget before the first call."
 ---
 
 When you start looking for senior care, help appears fast. You fill out one form, and within minutes a friendly advisor from a senior living placement agency calls. They listen, they sympathize, and they send you a short list of communities to tour. It costs you nothing.

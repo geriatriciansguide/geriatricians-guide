@@ -15,6 +15,7 @@ faq:
     a: "Sometimes it ends in tears or someone leaving the room. How you leave matters as much as what you said."
   - q: "What if a parent flatly refuses assisted living?"
     a: "An adult who understands a decision and its risks has the right to make it, even when you would choose differently. You can still tell them what worries you: “I wish you could stay here just as things are. I worry about what would happen if you fell again and no one was here. Could we work out a way to make it safer?” Then give them room to answer. A longtime doctor or an old friend can sometimes help, too."
+summary: "Aim for a first conversation that only opens the subject and leaves room for a second. Start with what you've noticed and how it's sitting with you, ask how things look from their side, and find out what they're protecting, often the house, their independence, or not being a burden. Pick a calm moment, agree with siblings first, and avoid a hospital stay."
 ---
 
 If you need to talk with a parent about assisted living and you're dreading it, you're in good company. It's one of the hardest conversations there is, and most people go in hoping to come out with an agreement. A smaller goal works better. The first conversation only has to open the subject and leave room for a second one.

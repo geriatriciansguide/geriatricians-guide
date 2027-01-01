@@ -415,6 +415,9 @@ main:focus { outline: none; }
 .post-cta__title { font-family: var(--font-serif); font-weight: 500; font-size: 27px; line-height: 1.3; }
 .post-cta strong { color: var(--golden); }
 .post-cta .btn { text-decoration: none; }
+.short-answer { padding: 18px 24px; background: var(--midnight-tint); border-left: 4px solid var(--terra); border-radius: var(--radius); font-size: 18px; line-height: 1.6; }
+.short-answer .eyebrow { margin-bottom: 6px; }
+.short-answer p:last-child { margin: 0; }
 .post-tool { margin: 34px 0; padding: 18px 24px; background: var(--midnight-tint); border: 1px solid var(--hairline); border-radius: var(--radius); font-size: 17px; line-height: 1.6; }
 /* A swipe post under its article: sideways scrolling, one and a bit slides showing on a phone. */
 .swipe { margin-top: 44px; }

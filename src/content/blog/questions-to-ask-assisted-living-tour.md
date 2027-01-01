@@ -27,6 +27,7 @@ faq:
     a: "Some of the most useful information on a tour isn’t spoken: the smell, whether residents are engaged, and the corners off the route. Assisted Living Red Flags walks through how I read them."
   - q: "What should I do after the tour?"
     a: "Before you leave, ask for the names of the executive director and whoever oversees resident care. That person can often answer the clinical questions a tour guide can’t, and it’s easier to meet them on a pleasant afternoon than in the middle of a problem."
+summary: "Ask about overnight staffing, who the most clinically trained person on site is by day and by night, what happens when a resident falls, the full monthly cost for your loved one's needs, and what changes would mean moving out. Go at an off-peak time, because a tour shows a Tuesday at 11 a.m. and your loved one will also live there on a Saturday night."
 ---
 
 If you're touring assisted living communities for someone you love, you're probably trying to learn a lot in about an hour. The visit will show you the dining room, the activities calendar, and an apartment or two. Those matter. As a geriatrician who has cared for people inside these communities, I'd want to know a few other things as well, and most of them only come up if you ask.
