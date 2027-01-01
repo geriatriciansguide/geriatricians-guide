@@ -9,12 +9,12 @@ import { article, breadcrumbs, collection, faqPage } from '../lib/schema';
 
 interface Props { post: Post; related: Post[]; topicIsLive: boolean; all: Post[] }
 const { post, related, topicIsLive, all } = Astro.props;
-const { title, searchTitle = title, description, pubDate, updated, lead, faq, hub } = post.data;
+const { title, searchTitle = title, description, pubDate, updated, lead, faq, hub, summary, reviewed } = post.data;
 const topic = topicByName(post.data.topic);
 const path = `/blog/${post.slug}`;
 const topicPath = topic && `/blog/topic/${topic.slug}`;
 const schema: Record<string, unknown>[] = [
-  article({ title, description, path, published: pubDate, updated, section: topic?.name }),
+  article({ title, description, path, published: pubDate, updated, section: topic?.name, summary, reviewed }),
   breadcrumbs([{ name: 'Articles', path: '/blog' }, ...(topic && topicIsLive ? [{ name: topic.name, path: topicPath! }] : []), { name: title, path }]),
 ];
 if (hub) schema.push(collection({ name: title, description, path, items: all.filter((p) => !p.data.hub).map((p) => ({ title: p.data.title, path: `/blog/${p.slug}` })) }));
@@ -35,10 +35,11 @@ const pageTitle = withSite.length > 60 ? searchTitle : withSite;
         </ol></nav>
       </div>
       <h1 class="article__title">{title}</h1>
-      <p class="article__meta">By <a href="/about">Michael D. Genualdi, MD</a> &middot; {updatedLabel(post)}</p>
+      <p class="article__meta">By <a href="/about">Michael D. Genualdi, MD</a> &middot; {updatedLabel(post)}{reviewed && <> &middot; Reviewed by Dr. Genualdi, {reviewed.toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' })}</>}</p>
     </header>
     <div class="post-body">
       {lead && <p class="article__sub">{lead}</p>}
+      {summary && <div class="short-answer"><p class="eyebrow">Short answer</p><p>{summary}</p></div>}
       <slot />
     </div>
     {swipes[post.slug] && <Swipe {...swipes[post.slug]} />}

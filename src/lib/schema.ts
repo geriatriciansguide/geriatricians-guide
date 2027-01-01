@@ -18,7 +18,7 @@ export const faqPage = (faq: { q: string; a: string }[]) => ({
   mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 });
 
-export const article = (a: { title: string; description: string; path: string; published: Date; updated?: Date; section?: string }) => ({
+export const article = (a: { title: string; description: string; path: string; published: Date; updated?: Date; section?: string; summary?: string; reviewed?: Date }) => ({
   '@type': 'Article',
   '@id': `${absolute(a.path)}#article`,
   headline: a.title,
@@ -30,7 +30,10 @@ export const article = (a: { title: string; description: string; path: string; p
   author: { '@id': PERSON_ID },
   publisher: { '@id': ORG_ID },
   isPartOf: { '@id': SITE_ID },
-  mainEntityOfPage: absolute(a.path),
+  ...(a.summary ? { abstract: a.summary } : {}),
+  mainEntityOfPage: a.reviewed
+    ? { '@type': 'MedicalWebPage', '@id': absolute(a.path), url: absolute(a.path), reviewedBy: { '@id': PERSON_ID }, lastReviewed: iso(a.reviewed) }
+    : absolute(a.path),
   inLanguage: 'en-US',
 });
 
